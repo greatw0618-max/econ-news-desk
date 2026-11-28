@@ -19132,5 +19132,45 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261129-0127-1",
+  "createdAt": "2026-11-28T16:27:00.000Z",
+  "date": "2026-11-29",
+  "slot": "01시",
+  "category": "미국 증시",
+  "topic": "美 블랙프라이데이 온라인 소비 131억달러 사상 최고(+11%, 어도비 애널리틱스·Investing.com·Reuters), 다음 체크 사이버먼데이 11/30 / 블프 단축장 나스닥 +2.31%",
+  "imageTitle": "블프 온라인, 또 신기록",
+  "imageHighlight": "신기록",
+  "imageData": "美 블랙프라이데이 온라인 소비 131억 달러 (+11%, 어도비 집계)",
+  "body": "미국 블랙프라이데이, 온라인에서 또 신기록 나왔음 🛒\n\n1) 어도비 애널리틱스 집계로 美 블랙프라이데이 온라인 소비가 131억 달러를 기록했다고 함 (지금 환율로 약 17조 원대)\n2) 11% 늘어난 수치로 사상 최고치임. 집계 전에 나온 \"130억 달러 넘을 것\"이라는 예측도 넘겼음\n3) 같은 날 美 증시도 단축장에서 나스닥 +2.31%, S&P500 +1.60%로 마감했음\n\n블랙프라이데이가 뭐냐면!\n미국 추수감사절 다음 날 금요일임. 연말 쇼핑 시즌이 시작되는 날이라 미국 소비 체력을 가늠하는 첫 숫자로 봄\n\n4) 다음 체크는 사이버먼데이(미국 시간 11/30 월요일). 온라인 할인이 몰리는 날이라 이 숫자까지 보면 연말 소비 흐름이 더 또렷해짐\n\n그래서 우리랑 무슨 상관이냐 ⭐\n미국은 소비 비중이 큰 경제라, 금리 부담이 커진 상황에서도 지갑이 열렸다는 건 경기 둔화 걱정을 덜어주는 신호임\n단, 온라인 매출만 따로 본 숫자이고 할인·가격 상승 효과가 섞여 있을 수 있음\n\n개미일수록 쇼핑 지표 하나로 방향을 단정하지 말고, 사이버먼데이와 다음 주 고용지표까지 확인한 뒤 흐름에 올라타는 게 안정적일 듯\n\n📌 본 글은 정보 공유 목적이며 투자 권유가 아닙니다. 투자 판단과 책임은 본인에게 있습니다.",
+  "sources": [
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/black-friday-online-shopping-rises-to-131-billion-in-the-us-adobe-analytics-data-shows-5054328"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/us-black-friday-online-sales-set-to-exceed-13-billion-adobe-predicts-5054063"
+   },
+   {
+    "name": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNTJIWUpidWRfdHdlYTBGRHFseHBGSm9rQnVTNzBfSGhZQnBnUFJFRVE2TDlCM3JSNEpieHJISnBhNDVsODZxYTktRjRrLVc1OFB1VnhWd0h4UktMa0JwSzBQdGlsUFU1RnRJWFdXMVJUWnBxcVdkdjltS1kyajFpSHE3RkhCZFM4aVlIQkJBVGFWWU9jblFFUXB1bGg3UlZ6SU85VTh2R09KWGNKWnBfZ3BjdnZXZ0FXdWx5UUZsSVBwUzNvSVFGaTZvZURqTnVIWGow?oc=5"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://content-media.investing.com/trkd-images/LYNXMPEMAR09W_L.jpg",
+    "source": "Investing.com"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① \"미국 블랙프라이데이, 온라인에서 또 신기록 나왔음 🛒\" ② \"금리 올라도 미국인 지갑은 열렸음 👀\" ③ \"하루 만에 17조 원… 미국 블프 숫자 나왔음 🔥\"",
+   "131억 달러·+11%는 어도비 애널리틱스 집계(Investing.com·Reuters). 전년 대비 기준인지 원문 확인",
+   "원화 환산(약 17조 원대)은 시세표 환율 1,333.9원 기준",
+   "사이버먼데이 날짜(미국 시간 11/30) 확인"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
