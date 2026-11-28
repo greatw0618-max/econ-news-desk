@@ -19259,5 +19259,112 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261129-0727-1",
+  "createdAt": "2026-11-28T22:27:00.000Z",
+  "date": "2026-11-29",
+  "slot": "07시",
+  "category": "코인",
+  "topic": "[후속] WLFI 사태 '제2의 루나' 공포 — 하루 새 50%+ 급락·사상 최저, 월드리버티는 바이낸스 매도 탓(CNBC), CTO 공동창업 프로토콜 대출 떠받치기 의혹(The Block), 저스틴 선 상폐·조사 요구(블록미디어), 루나 사태 설명 / 공포탐욕 10",
+  "imageTitle": "WLFI, 제2의 루나?",
+  "imageHighlight": "루나",
+  "imageData": "WLFI 하루 새 -50% 이상 · 공포탐욕 10 · BTC 59,287달러(-0.97%)",
+  "body": "트럼프 일가 코인 폭락, 진짜 루나처럼 갈까? 😱\n\n1) 트럼프 일가가 참여한 월드 리버티 파이낸셜(WLFI) 코인이 하루 새 50% 넘게 빠지며 사상 최저가를 찍었음\n2) 월드 리버티 측은 바이낸스에서 쏟아진 대량 매도를 원인으로 지목했다고 함\n3) 거기에 프로젝트가 자기 CTO가 공동 창업한 디파이 프로토콜의 대출을 떠받치고 있었다는 의혹까지 나옴\n4) 1달러에 고정돼야 할 스테이블코인 USD1도 한때 1달러 아래로 흔들렸음\n5) 트론 창업자 저스틴 선은 WLFI·USD1 즉시 상장폐지와 규제당국 조사를 요구했음\n\n루나 사태가 뭐냐면!\n2022년 5월, 1달러에 묶여 있어야 할 스테이블코인 UST가 고정이 깨지면서 짝꿍 코인 루나까지 사실상 0원이 된 사건임. 코인 시장 전체가 같이 무너졌음\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 지금 시장은 공포탐욕 지수 10, '극단적 공포' 구간임\n→ 이런 때 스테이블코인이 흔들린다는 소식은 비트코인·알트까지 심리를 더 얼어붙게 만들 수 있음\n→ 관건은 USD1이 1달러를 계속 지키느냐, 그리고 규제당국이 움직이느냐임\n\n개미일수록 '반토막 났으니 싸다'로 바로 들어가기보다, 고정이 다시 확인되고 거래가 진정되는 걸 본 뒤 판단하는 게 안정적일 듯\n\n📌 정보 제공 목적이며 투자 권유가 아닙니다. 투자 판단과 책임은 본인에게 있습니다.",
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html"
+   },
+   {
+    "name": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261129003800091"
+   },
+   {
+    "name": "The Block",
+    "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602"
+   },
+   {
+    "name": "블록미디어",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WY1BGaEZraEN3U3Z1bHExOFdxQzFBT2tYSldCc0duRHctck5MeWxlVlJGUVNuTW91WXJmSEpmWnFWTzhUNFl0LW82a2licmtOdWlhS1IyNTk?oc=5"
+   },
+   {
+    "name": "크립토 토마토 (유튜브)",
+    "url": "https://www.youtube.com/watch?v=tMCJICXmo4Q"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://img.yna.co.kr/photo/ap/2026/11/27/PAP20261127142001009_P2.jpg",
+    "source": "연합뉴스"
+   },
+   {
+    "url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/GettyImages-2229940199.jpg",
+    "source": "The Block"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 트럼프 일가 코인 폭락, 진짜 루나처럼 갈까? 😱 ② 하루 만에 반토막, 시장이 '루나'를 떠올린 이유 👀 ③ 1달러 코인까지 흔들렸음… WLFI 이틀째 🔥",
+   "WLFI 현재가 올리기 전 재확인(어제 0.0191달러 -53.86% 보도)",
+   "USD1 현재 시세 확인(어제 0.94~0.996달러 디페깅 후 0.99달러대 회복 보도)",
+   "'CTO 공동창업 프로토콜 대출' 내용은 해외 단독 보도(The Block)",
+   "'바이낸스 탓' 주장은 해외 단독 보도(CNBC)",
+   "자막 못 가져옴 — 영상은 제목 기준 반영, 루나 비교는 비유이며 같은 구조라는 근거 없음",
+   "최근 24시간 WLFI 글 2개(1527-1, 1727-2)와 겹치지 않게 '루나 공포'·바이낸스 공방 중심 후속"
+  ],
+  "videos": [
+   "tMCJICXmo4Q"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "20261129-0727-2",
+  "createdAt": "2026-11-28T22:27:00.000Z",
+  "date": "2026-11-29",
+  "slot": "07시",
+  "category": "국내 증시",
+  "topic": "[후속] 증안펀드 20조원까지 확대 검토 — 29일 약정사 회동·출자 여력 점검, 5대 금융 그룹별 최대 2조(연합뉴스), 씨티 최대 40조·12월 1~2조 투입 전망(세계일보), 공매도 금지엔 당국 난색 / 코스피 4,915.68(+4.34%)",
+  "imageTitle": "증안펀드, 20조까지 커지나",
+  "imageHighlight": "20조",
+  "imageData": "현재 약정 10조7600억 → 5대 금융 최대 2조씩 검토 · 코스피 4,915.68(+4.34%)",
+  "body": "코스피 받칠 '실탄', 두 배로 커질 수도 있음 👀\n\n1) 금융권이 오늘(29일) 10조원대 증권시장안정펀드(증안펀드) 약정사 회동을 열고 출자 여력을 점검함\n2) 5대 금융그룹은 그룹별 출자 약정을 최대 2조원으로 늘리는 방안을 검토 중이라 펀드가 20조원까지 커질 수 있다는 보도가 나왔음\n3) 씨티는 최대 40조원까지 확대 가능하고, 이르면 12월에 1~2조원이 투입될 수 있다고 봤다고 함\n4) 다만 개인투자자들이 요구한 공매도 금지에는 당국이 난색을 보이고 있음\n\n증안펀드가 뭐냐면!\n증시가 크게 흔들릴 때 금융회사들이 돈을 모아 주식을 사 주는 '시장 받침대' 펀드임\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 지수 아래쪽을 받쳐 주는 수급이 생기면 급락 공포는 줄어들 수 있음\n→ 하지만 받침대는 하락을 늦추는 역할이지, 추세를 바꾸는 건 결국 실적과 금리·해외 변수임\n→ 이번 주 젠슨 황 美 상원 청문회, 美 고용지표가 같이 나오니 투입 규모·시점 발표와 함께 봐야 함\n\n개미일수록 '정부가 받쳐 주니까'로 한 번에 들어가기보다, 실제 투입 시점과 지수 반응을 확인하고 나눠서 대응하는 게 안정적일 듯\n\n📌 정보 제공 목적이며 투자 권유가 아닙니다. 투자 판단과 책임은 본인에게 있습니다.",
+  "sources": [
+   {
+    "name": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261128040900002"
+   },
+   {
+    "name": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261128037400002"
+   },
+   {
+    "name": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261128040600002"
+   },
+   {
+    "name": "세계일보",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnNFBCeWM5cWxlSlVXRUJLamd5Q1BDcDhnbzRIZ01uY2pJQkJpX2ZucXpycUd5SjdKa2h6emwwSjRSV2NxQ29peEFBd2dVQUpEVVV4cDljd1J5SlozOHNSYkdKbWJ1ODVLbUQ40gFUQVVfeXFMTjZUN0JIN3o3RThvaWVkeWtaX2cyQ3ZBSUJDZ3J2MXI0MVZ6UnVPTTFLcGZaemdQUXYzaFpKV1VaUUNldEJaWXZNUjhoOEZHQUh2VktZ?oc=5"
+   },
+   {
+    "name": "경북매일",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BZGM3dzlXWk1hQnYydGVOa29nLUlXVXFKWFAtYnhjcEJkUmZPeWdtRHpjS0JMTjVaZTJ5ZVF2YnBkVGhIb2dvaVdzTVhZUk9KRGZtd29SNE9mUQ?oc=5"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://img.yna.co.kr/photo/yna/YH/2026/11/27/PYH2026112712590001300_P2.jpg",
+    "source": "연합뉴스"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 코스피 받칠 '실탄', 두 배로 커질 수도 있음 👀 ② 10조 → 20조? 증안펀드 판이 커진다 🔥 ③ 개미들이 기다린 받침대, 언제 들어오냐면 👀",
+   "20조 확대는 '검토' 단계(연합뉴스) — 확정 표현 쓰지 말 것",
+   "씨티 최대 40조·12월 1~2조 투입은 단독 출처(세계일보)",
+   "10조7600억 약정액은 경북매일 제목 기준",
+   "오늘(29일) 회동 결과가 나오면 본문 갱신",
+   "어제 1727-3(다음 주 예고)과 겹치지 않게 규모 확대·씨티 전망 중심 후속"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
