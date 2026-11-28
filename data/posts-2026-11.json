@@ -19029,5 +19029,62 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261128-2127-1",
+  "createdAt": "2026-11-28T12:27:00.000Z",
+  "date": "2026-11-28",
+  "slot": "21시",
+  "category": "국내 증시",
+  "topic": "개인투자자 서울역 촛불집회 — 코스피 고점 대비 47.6% 하락(경북매일)·5천선 붕괴, 공매도 한시 금지·증시 정상화 대책 촉구(연합뉴스·헤럴드경제·강원도민일보 등), 한투연 \"고통받는 국민 1천만명\" / 코스피 4,915.68(+4.34%)·11/30 금융권 긴급회의",
+  "imageTitle": "반토막 코스피, 개미 촛불 들었다",
+  "imageHighlight": "촛불",
+  "imageData": "코스피 4,915.68 (+4.34%, 11/27 마감) · 고점 대비 약 -47.6%",
+  "body": "코스피가 고점 대비 거의 반토막 나자, 개미들이 서울역에 촛불 들고 모였음 😱\n\n1) 28일 저녁 개인투자자들이 서울역에서 촛불집회를 열었음\n→ 요구는 \"증시 정상화 대책 마련\", 그중 핵심은 공매도 한시 금지\n\n2) 배경은 숫자로 보면 바로 나옴\n→ 코스피 고점 대비 약 47.6% 하락했다는 보도, 5,000선도 깨진 상태\n→ 27일 코스피 4,915.68(+4.34%)로 반등 마감했지만 여전히 5천 아래임\n\n3) 공매도가 뭐냐면!\n→ 주식을 빌려서 먼저 팔고, 나중에 싸게 사서 갚는 거래임\n→ 주가가 떨어져야 돈을 버니까, 하락장에선 \"하락을 더 키운다\"는 불만이 나옴\n\n4) 한국투자자연합회(한투연)는 \"주식으로 고통받는 국민이 1천만 명\"이라며 정부 대책을 촉구했음\n→ 개미 10명 중 7명이 손실 중이라는 설문 보도도 같이 나옴\n\n5) 다음 주 30일엔 금융권 긴급회의가 예정돼 있음\n→ 10조원 규모 증시안정펀드 가동 방안이 논의될 전망\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 공매도 금지나 증안펀드는 \"단기 반등 재료\"가 될 수 있음\n→ 단, 과거에도 공매도 금지 직후 반짝 오르고 다시 밀린 적이 있어서, 정책 하나로 추세가 바뀐다고 보긴 어려움\n→ 실제로 정책이 나올지는 아직 \"요구·논의\" 단계라는 점도 기억하자\n\n개미일수록 정책 뉴스 하나에 몰빵하기보다, 발표 후 반응과 추세가 확인된 뒤 나눠서 대응하는 게 안정적일 듯\n\n📌 투자 권유 아님. 본인 판단과 책임 하에 투자하세요.",
+  "sources": [
+   {
+    "name": "싱글리스트",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5CZ0V0V1VaS0VvWWJKRjJvT3UzZHkwMmlNV2xveXhZUUhqVGlNdmlMTUh6NjBHanhKdkVSUEkwTkk4UEhzWUhaSXBIdGh3RjhwMlFRMV94eEtlR3JDOHRnZ2ZhVTBBZw?oc=5"
+   },
+   {
+    "name": "공감신문",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BbnVCUGRHSE0yS2xNdU9icG1mZERVNE1udUtDemxiOHdFNEJFa2lxRFp1ZzUtYzVKMWw4YVB5M2pzTW95RjNXSG5WbzZJeEVwdVFpelBnNWhvY29ON2RBbV9VaXlkc0It?oc=5"
+   },
+   {
+    "name": "진일보 | 전남일보",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0SWRuMFhCUkxOQnpZYmJmOFBXNkk4cm9Rc0FWSzJyT0FONGIwd3RBalprTlBVSTlaakNvOEZ5c3Z0ZlZWZmJ4RW5SWlhrMTNJSThGMXVVckRsTkxzM3V2S1ZtUXhXU1kyM0FrOWVyQQ?oc=5"
+   },
+   {
+    "name": "강원도민일보",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXYjE4WFN2TDNpZmIwNGFJSE5DLTdidE9vUmtrUGRUcmotYWxmTVNNVHFlSWRQMzdmRG5Fb24zdUhxYUJrVVVsYWVNSW1iVW5XZ1pKNW00QVhmT2JhMnN5Y2RXWHpDN3BG?oc=5"
+   },
+   {
+    "name": "경북매일",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40N0Z3T1Bac0JfTTdnSDAxUlc0MERKN1lyUjh0SXRPRjlkMHdnYmVOdGhiV3A0blZwbjh6Y2ZIc1JMSnVCVWRBM2JDRktjZVNEWGxidmlfbmlBQQ?oc=5"
+   },
+   {
+    "name": "헤럴드경제",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83Nmp3QlBObW1NbEpwVU9QZzVDRDJ6bHNlVzdzMDNKTkRsZjE0cVhUVGJLOC1idUNqTmdScnF2c2F0V3U4bFVjVENmWmxpSXVQRktJRVJn?oc=5"
+   },
+   {
+    "name": "재경일보",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE16dUlsU1lIOEdQQUtYOVlSZU45d0IzTXA0VmFoLW9JNGV4XzdKbjVpa3BMTkc3RVE5ekl1VXdRNkd3aWZWRnJLX2UtUQ?oc=5"
+   },
+   {
+    "name": "머니투데이",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hTUpkOFRFcUNPTW1XNFUxbElTOUUtZy0yb2tldGt4NnUyNVNZZGo2aDZ2RXp5SmFmN29YOUwtTmpjaUNNaW1PTW5yUTdTMUtER0lPWlA4eXVFVEVuZE41d2oxMUhxeGxhb3Mw0gFwQVVfeXFMTXNjVzRZWWxnQlVmVHFyX1JxSzV2Y3pKbVhKUU93OXB4VDRvRlp1QlhYalB0Q1ZBMDdQTXJlNDNyTEdIYlZuVnRMVlpHSkYtN1lfTFJ0SlVnT0ZJS0lmZEVOQ2RrdzJnSkRreWVGcnpCUA?oc=5"
+   }
+  ],
+  "images": [],
+  "checks": [
+   "첫 줄 후보: ① 코스피가 고점 대비 거의 반토막 나자, 개미들이 서울역에 촛불 들고 모였음 😱 ② \"공매도 금지하라\" 개미들이 거리로 나왔음 🔥 ③ 코스피 반토막에 결국 촛불집회까지 나왔음 👀",
+   "고점 대비 47.6% 하락은 경북매일 제목 기준(단독 출처), 고점 시점·기준 확인 필요",
+   "\"개미 10명 중 7명 손실\"은 머니투데이 설문 보도 기준, 설문 주체 확인 필요",
+   "11/30 금융권 긴급회의·10조 증안펀드는 이전 회차(20261128-1727-3) 보도 기준, 확정 아님(\"전망\"으로 표기)",
+   "집회 규모(참가 인원)는 제목에 없음 — 본문 확인 후 추가 여부 판단",
+   "과거 공매도 금지 후 흐름 언급은 일반론, 구체 수치 넣지 말 것"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
