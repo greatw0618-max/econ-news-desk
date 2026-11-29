@@ -19567,5 +19567,85 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261129-1327-1",
+  "createdAt": "2026-11-29T04:27:00.000Z",
+  "date": "2026-11-29",
+  "slot": "13시",
+  "category": "국내 증시",
+  "topic": "거래소 상장폐지 기준 완화 — 시총 미달이어도 코스피 법인세차감전계속사업이익 30억·코스닥 10억 이상이면 상폐·관리종목 면제, 동전주 상폐 문턱도 낮춤, 내년부터 시행(연합뉴스·한국경제·이데일리·뉴시스 등 10곳), 법원 제동 두 달 만",
+  "imageTitle": "시총 작아도 돈 벌면 상폐 면제",
+  "imageHighlight": "상폐 면제",
+  "imageData": "이익 기준 · 코스피 30억 / 코스닥 10억 · 내년부터",
+  "body": "내 종목, 시총 줄어서 상장폐지될까 걱정했다면? 👀\n\n1) 한국거래소가 상장폐지 요건을 완화하기로 했음\n2) 시가총액이 기준에 못 미쳐도, 돈을 일정 수준 이상 버는 회사는 퇴출을 면하게 해준다는 것\n3) 기준은 코스피 30억 원, 코스닥 10억 원 이상 이익(법인세 내기 전 계속사업이익)\n4) 이런 흑자 기업은 관리종목 지정도 면제되고, 주가가 아주 낮은 '동전주' 상폐 문턱도 낮춘다고 함\n5) 내년부터 적용 예정. 시총 기준 상폐 규정에 법원이 제동을 건 지 두 달 만에 나온 손질임\n\n관리종목이 뭐냐면!\n→ 상장폐지 직전 단계의 '경고 딱지'. 지정되면 신용거래가 막히고 투자자들이 피하는 경우가 많음\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 코스피가 고점 대비 반토막 나면서 주가만 빠지고 실적은 멀쩡한 회사도 시총 기준에 걸릴 위험이 커졌던 상황\n→ 이제는 '시총만'이 아니라 '시총+이익'으로 보겠다는 것\n→ 반대로 시총도 작고 적자인 회사는 여전히 퇴출 대상이라, 옥석 가리기는 더 분명해질 수 있음\n\n개미 입장에선 '상폐 면제' 뉴스만 보고 소형주에 들어가기보다, 그 회사가 실제로 이익 기준을 넘는지 실적부터 확인하는 게 안전할 듯\n\n📌 정보 제공 목적이며 특정 종목 투자 권유가 아닙니다. 투자 판단과 책임은 본인에게 있습니다.",
+  "sources": [
+   {
+    "name": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261129026200008"
+   },
+   {
+    "name": "한국경제",
+    "url": "https://www.hankyung.com/article/2026112968037"
+   },
+   {
+    "name": "이데일리",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcGNod0IyZXZwb2JXZExESW5vRGxjaV92dXFCeU10N2h3bVRqT0VFOXZLcU4wbDJ0MmJ4aGtZQm4tZ2RNMW1UMUY4cy1ST1d4NFU0ak5Sdjl2b21odm5HYWlsQUotb1JVN1ZqYzBISE9BbVZJdkFaZGUyMExDMkhfeg?oc=5"
+   },
+   {
+    "name": "머니투데이",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CeUhxUFNZMXF4NWxfZHV6YlRRVHZMTDY5aVNCUk1PU3Z5OVZIRkstZlFETUhSLWo3MjJiSmVtTEoybkVYT0NhVHZFYWFlMHZsYXYxWjFGMno5UTZCWWZxTzB2MUxpaVQ5YVhGaGdQc3hlbWdwQnfSAXtBVV95cUxQVDZPOHZVUUpjc19wUXVDZ2lwSW1VX1UzSkVRbThkZ2U1YVF4ZXZ2cVdhdVRjRUI3Q0hqY3ZrSFJGMXZmeFB6M1JPY2dGMnQ5SkFPRGhxZ0tfVFJnWEhhcEhpdGxacUEtZDVMNFZwN0l2MEVJVko5MEdDZ1U?oc=5"
+   },
+   {
+    "name": "KB Think",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGc0hKUGtVdzNfT29hbm5GV09HbUJfLUU4VWFyREtLckZXV0NqVE81UTJ5NmhSM3dQVUljd0w2UGJ2WDVua2xTZG0xZjlhaW1Tc2ZFQzJqWV9aaklydzhNTXdKa2c4QUJFWGdHUGJzRXozZw?oc=5"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://img.yna.co.kr/photo/cms/2026/06/25/83/PCM20260625000183990_P2.jpg",
+    "source": "연합뉴스"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 내 종목, 시총 줄어서 상장폐지될까 걱정했다면? 👀 ② 반토막 증시에 상폐 룰이 바뀐다 🔥 ③ 시총 작아도 돈만 벌면 안 쫓겨난다? 👀",
+   "정확한 시행 시점(내년 언제부터)과 동전주 기준 세부 수치는 기사 본문으로 확인",
+   "\"법원 제동 두 달 만\"은 KB Think 제목 기준 — 어떤 소송이었는지 확인 후 필요하면 보강"
+  ],
+  "videos": [],
+  "status": "draft"
+ },
+ {
+  "id": "20261129-1327-2",
+  "createdAt": "2026-11-29T04:27:00.000Z",
+  "date": "2026-11-29",
+  "slot": "13시",
+  "category": "거시경제·금리",
+  "topic": "美 유나이티드 피델리티 뱅크(인디애나 에반스빌) 파산 — 2024년 이후 최대 美 은행 파산(CNBC), FDIC 압류·퍼스트 시티즌스가 예금·자산 인수 / 영상: 자산 59억달러·올해 8번째, 상업용 부동산 대출 부실 / 금 +3.75%, BTC 59,252달러",
+  "imageTitle": "美 은행 또 파산, 2년 만 최대",
+  "imageHighlight": "파산",
+  "imageData": "United Fidelity Bank · 2024년 이후 최대 · 금 +3.75%",
+  "body": "조용한 주말인 줄 알았는데, 미국 은행이 또 하나 넘어갔음 😱\n\n1) 미국 인디애나주의 '유나이티드 피델리티 뱅크'가 파산해 예금보험공사(FDIC)에 넘어갔음\n2) 2024년 이후 미국에서 가장 큰 규모의 은행 파산이라고 함\n3) 예금과 자산은 전부 퍼스트 시티즌스 은행이 넘겨받기로 했음. 예금자는 그대로 거래 가능\n4) 대형 은행이 아니라 지역 은행이라 당장 '금융위기'로 번질 단계는 아님. 다만 올해 문 닫은 소형 은행이 이번이 처음이 아니라는 점이 신경 쓰이는 부분\n\nFDIC가 뭐냐면!\n→ 미국판 예금보험공사. 은행이 망하면 예금을 보호하고, 다른 은행에 넘기는 정리 작업을 맡음\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 지역 은행들은 상업용 부동산 대출이 많아서, 금리가 높게 유지될수록 부실 위험이 커지는 구조\n→ 연준이 12월 금리 인상 쪽으로 기운 상황에서 은행 파산이 이어지면 \"긴축을 계속할 수 있냐\"는 논쟁이 다시 붙을 수 있음\n→ 2023년 실리콘밸리은행(SVB) 사태 때는 금과 비트코인이 '피난처'로 주목받았음. 지금 금은 하루 +3.75%로 강했지만, 비트코인은 59,252달러로 아직 6만 달러 아래에 머물러 있음\n\n개미 입장에선 '은행 위기 = 코인 호재' 같은 공식에 바로 베팅하기보다, 연준 반응과 추가 파산 여부가 확인된 뒤 방향을 보는 게 안정적일 듯\n\n📌 정보 제공 목적이며 투자 권유가 아닙니다. 투자 판단과 책임은 본인에게 있습니다.",
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html"
+   },
+   {
+    "name": "크립토 토마토 (유튜브)",
+    "url": "https://www.youtube.com/watch?v=tMCJICXmo4Q"
+   }
+  ],
+  "images": [],
+  "checks": [
+   "첫 줄 후보: ① 조용한 주말인 줄 알았는데, 미국 은행이 또 하나 넘어갔음 😱 ② 2년 만에 가장 큰 美 은행 파산 🔥 ③ SVB 악몽 다시 오나? 👀",
+   "해외 단독 보도(CNBC) — 은행 자산 규모·\"2024년 이후 최대\"는 CNBC 제목 기준",
+   "자산 59억달러·올해 8번째 파산·상업용 부동산 대출 부실 원인·연준 220억달러 유동성 공급은 영상 출처 수치, 기사 확인 필요 (본문에는 \"처음이 아니다\" 정도로만 씀)",
+   "금 +3.75%는 11/28 기준 시세, 비트코인 59,252달러는 11/29 13:16 기준 — 올리기 전 다시 확인"
+  ],
+  "videos": [
+   "tMCJICXmo4Q"
+  ],
+  "status": "draft"
  }
 ]
