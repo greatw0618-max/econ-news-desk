@@ -19647,5 +19647,70 @@
    "tMCJICXmo4Q"
   ],
   "status": "draft"
+ },
+ {
+  "id": "20261129-1527-1",
+  "createdAt": "2026-11-29T06:27:00.000Z",
+  "date": "2026-11-29",
+  "slot": "15시",
+  "category": "코인",
+  "topic": "크립토닷컴 비트코인 출금 지연 + 2022년 12월 이후 준비금 증명 미공개(갤럭시 리서치) 논란 / BTC 59,449달러(-0.70%)·공포탐욕 11",
+  "imageTitle": "크립토닷컴, 출금 지연 논란",
+  "imageHighlight": "출금 지연",
+  "imageData": "BTC 59,449달러(-0.70%) · 공포·탐욕 지수 11 (극단적 공포)",
+  "body": "코인 거래소에서 출금이 늦어진다?! 이 소식에 시장이 예민해졌음 👀\n\n1) 대형 코인 거래소 크립토닷컴에서 비트코인 출금이 지연되고 있다는 보도가 나왔음\n2) 여기에 크립토닷컴이 2022년 12월 이후 '준비금 증명'을 공개하지 않았다는 지적까지 나옴 (갤럭시 리서치)\n3) 준비금 증명이 뭐냐면! 거래소가 고객이 맡긴 코인을 실제로 그만큼 들고 있는지 보여주는 자료임. 2022년 FTX 파산 이후 거래소들이 앞다퉈 공개하기 시작했음\n4) 타이밍이 안 좋음. 비트코인은 59,449달러로 6만 달러 아래에 머물러 있고, 공포·탐욕 지수는 11로 '극단적 공포' 구간임\n5) 이번 주엔 WLFI 급락, 스테이블코인 USD1 디페깅 같은 사건이 이어졌고, 스테이블코인 시가총액도 연중 최저라는 보도가 나왔음\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 거래소 출금 지연은 사실 여부와 상관없이 불안 심리를 키우는 재료임. 시장이 공포 구간일수록 이런 소식 하나에 변동성이 커질 수 있음\n→ 아직 회사 쪽 공식 설명이나 지연 원인은 확인되지 않았음. 추가 발표를 지켜봐야 함\n\n개미 입장에선 소문만 보고 급하게 움직이기보다, 거래소 공식 공지와 출금 정상화 여부가 확인된 뒤 대응하는 게 안정적일 듯. 단, 쓰는 거래소의 준비금 공개 여부는 한 번쯤 확인해 두자\n\n📌 투자 권유가 아닌 정보 공유이며, 투자 판단과 책임은 본인에게 있습니다.",
+  "sources": [
+   {
+    "name": "블루밍비트",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1vMTZvMkFPWXdXTC1nbXdSRXZQa0lLMElQV3hZM3gxOFRrTEFNS1RfSmdERThzYjVkbktjMkZ4VGxOdTYycWFPZms3Q2d5TUxN?oc=5"
+   },
+   {
+    "name": "이코노미블록",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBRYk1iVzB4dWR2RWJtbmlZUVIwY2IyZG0zc1VUX0xoYTBUczhhd3EwalgzUUwzVWRLVm8yZ3Zaa2xzSGxBNGZ0UUVPZDQ?oc=5"
+   }
+  ],
+  "images": [],
+  "checks": [
+   "첫 줄 후보: ① 코인 거래소에서 출금이 늦어진다?! 이 소식에 시장이 예민해졌음 👀 ② 4년 가까이 준비금 공개가 없었다고?! 😱 ③ 극단적 공포장에 터진 거래소 출금 논란 🔥",
+   "출금 지연 규모·기간·원인은 기사 제목에만 나와 확인 안 됨 — 올리기 전 크립토닷컴 공식 공지 확인",
+   "'2022년 12월 이후 준비금 증명 미공개'는 갤럭시 리서치 주장(이코노미블록 보도), 회사 반론 여부 확인",
+   "BTC 59,449달러는 15:27 기준, 올리기 전 다시 확인",
+   "스테이블코인 시가총액 연중 최저(약 2,786억달러)는 이코노미블록 단독 출처"
+  ],
+  "videos": [],
+  "status": "draft"
+ },
+ {
+  "id": "20261129-1527-2",
+  "createdAt": "2026-11-29T06:27:00.000Z",
+  "date": "2026-11-29",
+  "slot": "15시",
+  "category": "국내 증시",
+  "topic": "금감원 삼성전자·SK하이닉스 기초 ELS 10.8조 점검, 고점 발행분 낙인(녹인) 시작(서울파이낸스) / 개인 손실 32.5조(세계일보) / 코스피 4,915.68",
+  "imageTitle": "삼성·하이닉스 ELS 낙인 시작",
+  "imageHighlight": "낙인",
+  "imageData": "금감원 점검 ELS 10.8조원 · 코스피 4,915.68 (11/27 종가)",
+  "body": "삼성전자·SK하이닉스 ELS에서 '낙인'이 시작됐다는 소식임 😱\n\n1) 금융감독원이 삼성전자·SK하이닉스 주가에 연결된 ELS 10.8조원어치를 점검한다고 함\n2) 특히 주가 고점 때 발행된 상품에서 낙인이 시작됐다는 보도임\n3) ELS가 뭐냐면! 주가연계증권. 기초 종목 주가가 정해진 범위 안에 있으면 약속한 수익을 주는 상품임\n4) 낙인이 뭐냐면! 주가가 가입 시점보다 일정 비율(보통 40~50%) 넘게 떨어진 선을 말함. 이 선을 한 번 건드리면 만기 때 주가가 회복되지 않을 경우 손실이 날 수 있음\n5) 반도체주가 AI 고점에서 크게 꺾이면서 고점에 가입한 물량이 이 선에 닿기 시작한 것\n6) 코스피 하락장에서 개인 투자자 손실이 32.5조원에 이른다는 분석도 나왔음\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 낙인을 건드렸다고 바로 손실이 확정되는 건 아님. 만기까지 주가가 다시 일정 수준 이상 오르면 수익 조건을 채울 수도 있음\n→ 다만 규모가 10조원대라 금융당국이 불완전판매 여부와 손실 규모를 따져볼 가능성이 있음\n\n개미 입장에선 가입한 ELS가 있다면 낙인 기준가, 만기일, 조기상환 조건부터 확인해 두는 게 우선일 듯. 손실 확정 전 급하게 중도환매하면 수수료가 크니 조건을 먼저 보자\n\n📌 투자 권유가 아닌 정보 공유이며, 투자 판단과 책임은 본인에게 있습니다.",
+  "sources": [
+   {
+    "name": "서울파이낸스",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1eFJMWl9rUmdxY1dmVndrclRkU19qamx0V1JWZ2ZWT1JPNGtERVJVcTQ2TzEzcGFYTXJPZ2FvTUozalZ5NXY5Mi0yQmp3aGNMT1htc0FmbUJBUjRJMmhDQVV5Z2NWV0h0b1E?oc=5"
+   },
+   {
+    "name": "세계일보",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE15MW44clh0UjdJM3RNb3EwZUM2ZU0zT2RTSHozVTFIR2dzMTBGZG8ydE9GZlBTWHB6M2toVFo1UC1CNGk4eVg1UmxQSU1CenBh0gFUQVVfeXFMUC1JTzB1STRXMl9mNTRmM0hpdVVYeWsyakY5YXkyaU9kdHBaQ0ZYZWVtck9QVEhTTHJyWV9OZ2ZMZlNXTWIzTURNM3Ewd2RrVXVtYndm?oc=5"
+   }
+  ],
+  "images": [],
+  "checks": [
+   "첫 줄 후보: ① 삼성전자·SK하이닉스 ELS에서 '낙인'이 시작됐다는 소식임 😱 ② 10.8조원짜리 ELS, 금감원이 들여다본다 👀 ③ 반도체 고점에 가입한 ELS, 지금 어떤 상황이냐 🔥",
+   "ELS 10.8조·낙인 시작은 서울파이낸스 단독 출처 — 낙인 발생 금액·상품 수 기사 본문 확인",
+   "낙인 기준 '보통 40~50%'는 일반적 설명, 상품마다 다름",
+   "개인 손실 32.5조는 세계일보 단독 출처(산출 기준 확인)",
+   "'불완전판매 여부를 따져볼 가능성'은 해석 문장 — 기사에 근거 없으면 삭제 고려",
+   "중도환매 수수료 문장은 일반 원칙, 상품별 확인 필요"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
