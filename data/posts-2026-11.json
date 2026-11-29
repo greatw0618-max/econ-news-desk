@@ -19863,5 +19863,85 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261129-2127-1",
+  "createdAt": "2026-11-29T12:27:00.000Z",
+  "date": "2026-11-29",
+  "slot": "21시",
+  "category": "거시경제·금리",
+  "topic": "OPEC+ 내년 1분기 산유량 동결 합의(CNBC·Reuters·Investing.com/Bloomberg) 직후 호르무즈 유조선 2척 폭발 속보(코인리더스 단독) + 후티 사우디 홍해 항구 위협·연합군 군사 대응(Reuters) / WTI 83.08(-0.72%, 11/27 마감)",
+  "imageTitle": "호르무즈 유조선 2척 폭발",
+  "imageHighlight": "폭발",
+  "imageData": "WTI 83.08달러 (-0.72%, 금요일 마감) · OPEC+ 1분기 동결",
+  "body": "호르무즈에서 유조선 2척이 폭발했다는 속보 나옴 😱\n\n1) OPEC+(주요 산유국 협의체)가 내년 1분기 생산량을 지금 그대로 유지하는 쪽으로 합의했다고 함\n2) 그런데 합의 소식 직후 호르무즈 해협에서 유조선 2척 폭발 속보가 나왔음\n3) 호르무즈 해협이 뭐냐면! 중동 원유가 세계로 나가는 바닷길 입구임. 여기가 막히면 유가가 바로 출렁임\n4) 예멘 후티 반군도 사우디 홍해 항구를 위협했고, 사우디 연합군은 '군사 대응'에 나섰다고 함\n5) 유가(WTI)는 금요일 기준 83.08달러(-0.72%). 폭발 소식은 아직 가격에 반영되기 전임\n\n그래서 우리랑 무슨 상관이냐 ⭐\n유가가 오르면 물가가 다시 들썩이고, 이미 금리 인상 얘기가 나오는 연준과 한은에 부담이 더해짐. 정유·항공·해운주는 월요일 장 초반 크게 흔들릴 수 있음\n\n개미 입장에선 주말 속보 하나로 월요일 아침에 바로 움직이기보다, 유가와 지수가 어느 쪽으로 방향을 잡는지 확인하고 대응하는 게 안정적일 듯\n단, 폭발 원인과 피해 규모는 아직 확인 중이라 후속 보도를 꼭 봐야 함\n\n📌 투자 권유가 아닌 정보 공유 목적의 글입니다. 투자 판단과 책임은 본인에게 있습니다.",
+  "sources": [
+   {
+    "name": "코인리더스",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1DZFQwVkNfb256eG5abWh6bU5uSGdzYVExN3RBMmRlSzJXQURHUlhSalBtZkZkWFNyOGVZMk8wbW5CQTlpMnJDWXBn?oc=5"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html"
+   },
+   {
+    "name": "Investing.com (Bloomberg 인용)",
+    "url": "https://www.investing.com/news/economy-news/opec-agrees-in-principle-to-keep-oil-quotas-unchanged-in-q1-2027--bloomberg-5054498"
+   },
+   {
+    "name": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTlZHa0o4YTdXZkgwYlJwQ2lmQ3ZvQ3FGOHZxcVZ5T281WGl5YUI1RE83NExhSmxEOVM2UEpjakoxWDhhMkdFY205VjNycnZuSGVKTlhJcjFsTXpvblVWRnJVVmF0ankyQXFQY0NiNU13aVU1cks5WFZNS2x4clpxZ1VzRmVuWVhUSElHT1JqZV94MjMwcGpwaF9QamRXRWtKRE41T19yQnVRZzVsR292NUZTbFl0NjNsMzItS0N0QWlVQUoxc3dJeFJRSQ?oc=5"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://content-media.investing.com/news/LYNXNPEBA10TE_M.jpg",
+    "source": "Investing.com"
+   }
+  ],
+  "checks": [
+   "유조선 2척 폭발은 단독 출처(코인리더스 속보) — 원인·피해·선박 국적 등 후속 보도 확인 필요",
+   "OPEC+ 동결은 Bloomberg 보도 인용(Investing.com)·CNBC/Reuters는 \"동결 예정\" — 공식 발표 여부 확인",
+   "후티 위협·연합군 군사 대응은 해외 단독 보도(Reuters)",
+   "WTI 83.08달러는 11/27(금) 마감 기준, 폭발 소식 반영 전 — 월요일 시세 확인",
+   "첫 줄 후보: ① 호르무즈에서 유조선 2척이 폭발했다는 속보 나옴 😱 ② 산유국은 동결했는데, 바다에서 사고가 터졌음 👀 ③ 월요일 유가, 이 속보 하나로 흔들릴 수도 🔥"
+  ],
+  "videos": [],
+  "status": "draft"
+ },
+ {
+  "id": "20261129-2127-2",
+  "createdAt": "2026-11-29T12:27:00.000Z",
+  "date": "2026-11-29",
+  "slot": "21시",
+  "category": "미국 증시",
+  "topic": "이번 주(11/30~12/4) 일정 체크 — 국내 11월 수출, 美 ISM 제조업, 美 고용보고서, 마벨·몽고DB 실적(네이버 프리미엄콘텐츠·JournalArta·TradingKey) / 코스피 4,915.68(+4.34%)·나스닥 24,129.50(+2.31%)",
+  "imageTitle": "이번 주, 이 4개만 보면 됨",
+  "imageHighlight": "4개",
+  "imageData": "수출 · ISM · 고용보고서 · 마벨 실적",
+  "body": "이번 주(11/30~12/4) 시장, 이것만 보면 됨 🔥\n\n1) 국내 11월 수출 발표\n반도체 수출이 계속 버티는지가 코스피 반등의 첫 번째 체크 포인트임\n2) 미국 ISM 제조업 지수\nISM이 뭐냐면! 미국 공장 담당자들한테 경기가 좋은지 묻는 설문 지표임. 50보다 높으면 경기 확장, 낮으면 위축으로 봄\n3) 금요일 밤 미국 고용보고서\n일자리가 예상보다 강하게 나오면 12월 금리 인상 얘기가 더 힘을 받을 수 있음\n4) 마벨(Marvell)·몽고DB 실적\nAI 반도체·소프트웨어 실적이라 흔들리는 AI 투자 심리를 확인하는 자리임\n5) 지난주 금요일 기준 코스피 4,915.68(+4.34%), 나스닥 24,129.50(+2.31%)로 반등 마감한 상태에서 맞는 한 주임\n\n그래서 우리랑 무슨 상관이냐 ⭐\n지난주 반등이 이어질지 다시 꺾일지 이번 주 지표들이 결정함. 특히 고용보고서는 연준 금리 결정 전 마지막 큰 지표라 발표 직후 변동이 클 수 있음\n\n개미일수록 발표 직전에 미리 베팅하기보다, 결과가 나오고 시장 방향이 확인된 뒤에 나눠서 대응하는 게 안정적일 듯\n\n📌 투자 권유가 아닌 정보 공유 목적의 글입니다. 투자 판단과 책임은 본인에게 있습니다.",
+  "sources": [
+   {
+    "name": "네이버 프리미엄콘텐츠",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc3paSlNHRDEwQ1BDSXZSVXFuajNxVjVXMFlvd2RGaUNjdktCTnR4UC1zMmFjQzROSDlpaGRBQk1CSnJXMnRRUENHSTFVbGVmT1NQekN3bHNpLUg0MUNtcTJBSG81bDF4bU9Fa0pVcGR5dDRZLVZiTXZRM3g5TlZvcUV2MmdzdEVCYkd2dnR4dFhOVlRN?oc=5"
+   },
+   {
+    "name": "JournalArta",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYVVEdFNjaTBUTGxKb3hpMTBTTTVIenk1R0V2bzZhdW5BMmhUQ3V5YmdHNjRlOW8yN2p6cXlOUUtRU2hEVU1tcXREOXZMRmxVNWN1d2NsdFgyaVFRSUdVSFFhc1VKMThmM2hfeDdEM1dseDJ6c3ExUEtsSDZMQlpfaWladXdTM2trWTctVTM2LVEwc2dqUUszRFNNci1ac2xpYTBfbVl2a3dDNUE?oc=5"
+   },
+   {
+    "name": "TradingKey",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT2hMdlA5V1FNN0M4a2FRMXZvMTFfMVVEdTVWcS1LM0Q3c0V5MnRCV3JDXzBqUVVMOE1VWjRUQTdQZGJKbzdsZUd2OXdHdHNvMHZES0pUSzNtV3hpV2JkLXdZN3NIXzJmMFVNNWRpVlNaMGpqTndaTTZoUFpRb3JWclczV2JTZFpXb2lFMw?oc=5"
+   }
+  ],
+  "images": [],
+  "checks": [
+   "일정별 정확한 날짜·발표 시각(KST) 확인 필요 — 수출(12/1 예상), ISM 제조업(12/1 밤 예상), 고용보고서(12/4 금 밤 예상), 마벨·몽고DB 실적일은 기사 제목만으로 확인, 본문 미확인",
+   "\"고용보고서가 연준 결정 전 마지막 큰 지표\"는 12월 FOMC 일정 기준 — FOMC 날짜 확인",
+   "코스피·나스닥은 11/27(금) 마감 기준",
+   "첫 줄 후보: ① 이번 주(11/30~12/4) 시장, 이것만 보면 됨 🔥 ② 반등 다음 주, 진짜 시험대는 금요일 밤임 👀 ③ 이번 주 달력에 동그라미 칠 날 4개 ⭐"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
