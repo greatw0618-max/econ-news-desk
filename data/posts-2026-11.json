@@ -20001,5 +20001,41 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261130-0327-1",
+  "createdAt": "2026-11-29T18:27:00.000Z",
+  "date": "2026-11-30",
+  "slot": "03시",
+  "category": "코인",
+  "topic": "AI 암호화 돌파 루머에 암호학자 21명 검토 그룹 결성(스탠퍼드·MIT·존스홉킨스), 코인베이스 즉각 위협 증거 없음(CoinDesk·BeInCrypto) / BTC 60,286달러(+1.63%)·공포탐욕 11",
+  "imageTitle": "AI가 코인 암호를 뚫는다?",
+  "imageHighlight": "암호",
+  "imageData": "암호학자 21명 검토단 출범 · BTC 60,286달러(+1.63%) · 공포탐욕 11",
+  "body": "AI가 암호를 깬다는 소문, 진짜일까? 👀\n\n1) AI가 암호화 기술에서 큰 돌파구를 냈다는 소문이 돌면서 업계가 술렁이는 중\n2) 그러자 스탠퍼드·MIT·존스홉킨스 등 연구자 21명이 모여 검토 그룹을 꾸렸다고 함\n3) 코인베이스는 \"암호화폐 보안에 당장 위협이 될 증거는 찾지 못했다\"는 입장임\n\n암호화가 뭐냐면!\n→ 코인 지갑은 '개인키'라는 긴 비밀번호로 잠겨 있음. 이걸 계산으로 풀 수 없다는 게 코인 보안의 바탕임\n\n4) 지금 비트코인은 60,286달러(+1.63%)로 소폭 반등했지만, 공포·탐욕 지수는 11로 여전히 '극단적 공포'\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 아직은 '소문'과 '검토' 단계임. 확인된 위협은 없음\n→ 다만 시장이 극단적 공포일 땐 이런 소문 하나에도 가격이 크게 흔들릴 수 있음\n\n개미일수록 확인 안 된 소문에 바로 반응하기보다, 검토 결과나 공식 발표가 나온 뒤 움직이는 게 안정적일 듯\n\n📌 투자 권유 아님. 정보 공유 목적이며 판단과 책임은 본인에게 있음",
+  "sources": [
+   {
+    "name": "CoinDesk",
+    "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption"
+   },
+   {
+    "name": "BeInCrypto",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSURzV19DeWpIU2F3NnRwYUNpOGdFNi1hZDhBV0VlaWFPdjYxeUNwMXE2Wk9wNXluZDJZbDE2R2gycEktQTNlN0FSdUlEYlFIUlY2TGVlREtDcER0SlZ3cGR5Y25KcDA5UWlEdllHR3JVTWJYeldlV3RCdHhvOVpVcUFDNFY?oc=5"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://cdn.sanity.io/images/s3y3vcno/production/84db6d32026570ec7a089f8e5735a2a2ecf53946-1324x532.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "source": "CoinDesk"
+   }
+  ],
+  "checks": [
+   "해외 단독 보도(CoinDesk) — 21명·소속 대학·코인베이스 입장은 CoinDesk 요약 기준",
+   "소문의 구체 내용(어떤 AI·어떤 암호)은 기사 요약에 없어 쓰지 않음",
+   "BTC 가격·공포탐욕 지수는 올리기 직전 다시 확인",
+   "첫 줄 후보: ① AI가 암호를 깬다는 소문, 진짜일까? 👀 ② 코인 보안에 AI 경고등? 🔥 ③ 암호학자 21명이 급히 모인 이유 😱"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
