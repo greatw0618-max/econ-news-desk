@@ -19453,5 +19453,119 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261129-1127-1",
+  "createdAt": "2026-11-29T02:27:00.000Z",
+  "date": "2026-11-29",
+  "slot": "11시",
+  "category": "거시경제·금리",
+  "topic": "금융당국 10년 고정금리 주담대 확대 추진 — 고정금리 목표비율 개편·가계부채 총량규제 예외 검토(SBS Biz·이데일리 등 7곳), 현대경제연구원 금리 상승→이자부담 가구 소비 위축 경고",
+  "imageTitle": "주담대, 10년 고정 시대?",
+  "imageHighlight": "10년 고정",
+  "imageData": "기준금리 3.25% · 주담대 상단 6%대 · 총량규제 예외 검토",
+  "body": "내 대출, 앞으로 '10년 고정금리'가 대세 될까? 👀\n\n1) 금융당국이 10년 고정금리 주택담보대출(주담대) 확대에 속도를 낸다고 함\n2) 은행별 고정금리 대출 목표비율을 손보고, 이런 대출은 가계부채 총량규제에서 빼주는 방안까지 검토 중임\n3) 배경은 금리 상승기. 기준금리 3.25%로 올라간 뒤 주담대 금리 상단이 6%대까지 올라온 상황\n4) 현대경제연구원도 \"금리가 오르면 이자 부담 큰 가구부터 소비를 줄여 내수 회복이 늦어질 수 있다\"고 경고했음\n\n총량규제가 뭐냐면!\n→ 은행이 1년에 늘릴 수 있는 가계대출 한도를 당국이 정해두는 것. 여기서 빠지면 은행이 그 대출을 더 적극적으로 팔 수 있음\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 변동금리는 금리가 오를 때마다 이자가 같이 뛰는 구조\n→ 10년 고정이 늘어나면 '이자 폭탄' 위험을 줄일 선택지가 생기는 셈\n→ 다만 아직 '추진·검토' 단계라 금리 수준과 출시 시점은 정해지지 않았음\n\n개미 입장에선 대출 갈아타기도 발표 직후 서두르기보다, 실제 상품 금리와 중도상환수수료가 나온 뒤 비교해 보는 게 안전할 듯\n\n📌 정보 제공 목적이며 대출·투자 권유가 아닙니다. 상품 조건은 금융사 공시를 꼭 확인하세요.",
+  "sources": [
+   {
+    "name": "SBS Biz",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vbktmRUVvelpLMmp4NkhVVHZ6R1YzNXZkWG9Qalp6Y2F5YUYzZUNTSWQ0RGdidnc4UHJPUS1CTDhjaThWRUExWGYxeUlfbzYxTmo40gFYQVVfeXFMTm95ajNfdW93YTFCSDd4bU5pRFpWa1RCTTJyelhiV2dZSDdoSjMxR0h5dnoxaFBVQ0l4b0otU1lGemVrMkRGa0U5TlhyT3N4eVgzTHQ5RDA3SQ?oc=5"
+   },
+   {
+    "name": "이데일리",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWGhBdFkyRmxqLVRjUjdITXhyczdNTUVFZkF3Q2lESmtKQ2hiYWJhdE9Yd2Zhc0NUa05XQkJfZVRkdTlSeGVXb0VPWDVpbVNoWHVoMURwUDBBV0ROQmRzb1llR2syWTVHRl9aQVFPaERfdkhpb1BjVXBHTmpTdTNsRg?oc=5"
+   },
+   {
+    "name": "뉴데일리 경제",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wdVl5dUVwZC1wakQ2b3l6REQxUWp4TWt2dkRNcVY1Rk5CR044UFcxaUljalhDbEtjOUtIaWJYNEZPaUU2TTBFUTFJQ0ZQdi1ySlNVdklfVzVQZHpsMWZsYmhObmdXSzItQW9mVVhjU1NfM2NiaEg1MG5nNNIBgAFBVV95cUxPWm1Tb2QxcW1mT21ld1JfNkpzTWlQcVVVWl9hVU8zODZBVXBGOUtkZmUwdUNRRWtLVWppdjVtczBieDdNSjVjLWVWcTdHaDdScVYyMnh5a1pmWmFEYV9uWmRhazVXa1Q5cURBRGZ1bjR2SVY4NnVrYWxaZ21oZjJxSw?oc=5"
+   },
+   {
+    "name": "서울파이낸스",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBwWVA3V0pXODJhb1FDVkU1bTJEaGNqY1pKTDQyMDd4bS1sZ01xalBnaGdMVlV5WlpHYWpuY2ZxdUxiaE5xSU5tVzdhYzhrRUdna0xicUV0bE85TUhpTk1CMkZHaFpNdzF3RXc?oc=5"
+   },
+   {
+    "name": "브릿지경제",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nOTZ0ODROeF81cFNaaWtobTlpTkhZLUsxb0tNUDB4YmNGVXFPb2lpcVNmblFNYlpLbjVVcGtRWmhpMElJZ3M1elR0elByUTdydDMyTWE1ejR4Zw?oc=5"
+   },
+   {
+    "name": "이투데이",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmbnozX1QwNC1mRWNPam9OUDlRZkg4NlpncnpHOF9WaGlBemhWRDhRaVp3X1VoWjFmaVFQTk5mRFRWdUg2VFc0US1uaHdUVkR0QldUSA?oc=5"
+   },
+   {
+    "name": "전자신문",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE15d1NNYUI0RHBPOWFrZkp5V2gwa1paUmYtY2NtZ1NJbTZYT3Q0QkVEeS1DajB6V0FYd0JPSldBTVltV2s5YTd5bGtxdkx6QQ?oc=5"
+   },
+   {
+    "name": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261128052000002"
+   },
+   {
+    "name": "매일경제 마켓",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GbExnUFBKM2t4M1EzZEpPVjNRRGVCaXJyVlBUV1NGbkRhV1h6S0REMnROWXd1OGdGM0lsN0RfZFptWkRqZ3BnRDdWdmxEcjV2U2c?oc=5"
+   },
+   {
+    "name": "뉴시스",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ySU9yY1NTd2hJaGhvTzFuVGd4Zm1ITzdvVEQzckhnUm1rbDY3elZSNy0tNkhUczBTd3FSRGc1QU1fSlQ0M0d6R0RnQjNTSDJqSHBCZVYzOTY4ZkpUTFVuVdIBeEFVX3lxTE03d2I0MFhGeHpTM29RWGg0NDdpTFpadTdWTGlVdXpQeUM5M1ZHb0FVYWs1TTFsYXh5Z21BX2lKOWFIQmYyQXZEMXhQRWdXdVQtak5yR1FDWmlWdE1WRmNhaW1ER2ozRmJoa2NiTEc2OTNMX3ZzYjNwWQ?oc=5"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://img.yna.co.kr/etc/inner/KR/2026/11/28/AKR20261128052000002_01_i_P2.jpg",
+    "source": "연합뉴스"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 내 대출, 앞으로 '10년 고정금리'가 대세 될까? 👀 ② 변동금리 이자 폭탄, 피할 길 생기나 🔥 ③ 은행이 10년 고정 주담대 늘리게 생겼음 👀",
+   "기사 요약이 제목뿐 — 목표비율 수치·출시 시점은 기사 본문 확인 필요(현재 '추진·검토' 단계)",
+   "기준금리 3.25%·주담대 상단 6%대는 11/29 05시 게시글 출처(뉴스1·글로벌이코노믹) 기준, 최신 수치 재확인"
+  ],
+  "videos": [],
+  "status": "draft"
+ },
+ {
+  "id": "20261129-1127-2",
+  "createdAt": "2026-11-29T02:27:00.000Z",
+  "date": "2026-11-29",
+  "slot": "11시",
+  "category": "코인",
+  "topic": "비트코인 6만달러 아래 '고래 매집·장기보유 물량 증가'(지디넷코리아·핀포인트뉴스) vs 익명→크라켄 7,004+5,024 BTC 입금(코인니스), 현물 ETF 이탈 8일째(코인리더스) / BTC 59,280달러(-0.98%)·공포탐욕 11",
+  "imageTitle": "고래는 샀다, 거래소엔 1.2만개",
+  "imageHighlight": "고래",
+  "imageData": "BTC 59,280달러(-0.98%) · 공포·탐욕 11 · 크라켄 입금 약 12,028 BTC",
+  "body": "비트 6만달러 깨졌는데, 고래는 샀다? 🐋\n\n1) 비트코인 59,280달러(-0.98%)로 6만달러 아래에서 머물고 있음. 공포·탐욕 지수는 11, '극단적 공포'\n2) 그런데 온체인(블록체인 기록) 쪽에선 반대 신호가 나옴. 가격이 반토막 났는데 '장기 보유' 물량은 오히려 늘었다는 분석\n3) 큰손(고래) 지갑들이 폭락장에서 매수했다는 보도도 이어지고 있음\n4) 반면 오늘 오전엔 익명 지갑에서 크라켄 거래소로 7,004개 + 5,024개, 약 1.2만 BTC(약 6.2억달러)가 한꺼번에 들어갔음\n5) 비트코인 현물 ETF에서는 자금 이탈이 8일째 이어지는 중\n\n거래소 입금이 뭐냐면!\n→ 개인 지갑에 두던 코인을 거래소로 옮기는 것. 팔기 전 단계로 보는 경우가 많아서 매도 압력 신호로 해석되곤 함. 물론 담보·이동용일 수도 있음\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ '고래 매집'과 '거래소 대량 입금'이 동시에 나온 상황\n→ 바닥 신호인지, 추가 매도 물량인지 아직 판단이 갈리는 구간임\n\n개미일수록 바닥을 정확히 잡으려 하기보다, 반등이 확인된 뒤 나눠서 대응하는 게 안정적일 듯. 단, 이런 장에선 레버리지는 특히 조심\n\n📌 정보 제공 목적이며 투자 권유가 아닙니다. 투자 판단과 책임은 본인에게 있습니다.",
+  "sources": [
+   {
+    "name": "지디넷코리아",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLY3JYVFVLbHpwelViRnN2M0NRYXgwbjJreWJ6WjBNRTg5REhNdWswWE1LWHFncVY2VGpJeFowODB3M1hsODFPbHd0TkFkTnFJS1RBeE9R?oc=5"
+   },
+   {
+    "name": "핀포인트뉴스",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0bzVnc0hJZzBoaWJlcmpWMUdzNEV6R2pXN1JQTjV3a3hHWnIzbk1hM1dTc0R2eWNaQ3o1RGUwSzNURVlLME5TeUs2QjVqU0xEaWRpY0g4YUxPbUtFRC01dkR2RmJTUnI1cU03WDN6d0gyZlHSAXdBVV95cUxPLS02bThCbEpydE9FYlZHTGZJc2toRXhyQmkzcGZlWnZnbkgtR09VRTV0cU5tNE9fOGdWbnpPRkhTa1lMZlZzeF9oRG1mMnM1NDZKLV9yQ1RJVm9VdXkyQ1NwX29CYnR1aXd4Rk04b18wc01oQ0hFbw?oc=5"
+   },
+   {
+    "name": "핀포인트뉴스",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE11TnJTQnoyLXNXeENZMnlvQTdzZ09DSW9uUVE5OTVnV0VoUUY5VHYyeHpBWXVmQ3JaeFBtbFZrZXFVa0NKdEtucXg5cXh6Uzd6N3o4Yjdob01Ddjc2VlJlaXhZSmFldUZoQk1YZHdFNERleElKOXUw0gF3QVVfeXFMTXVOclNCejItc1d4Q1kyeW9BN3NnT0NJb25RUTk5NWdXRWhRRjlUdjJ4ekFZdWZDclp4UG1sVmtlcVVrQ0p0S25xeDlxeHpTN3o3ejhiN2hvTUN2NzZWUmVpeFlKYWV1RmhCTVhkd0U0RGV4SUo5dTA?oc=5"
+   },
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1177217"
+   },
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1177216"
+   },
+   {
+    "name": "코인리더스",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4tNHpTVGd0TU1LU2lyZVZTRHdaR2dPaUw1V2dUUFlNYkx6alFyS252WnhtVFJQX1pDbVVERlRoaDQ2LVRDQUNCa2x3?oc=5"
+   }
+  ],
+  "images": [],
+  "checks": [
+   "첫 줄 후보: ① 비트 6만달러 깨졌는데, 고래는 샀다? 🐋 ② 폭락장 한가운데, 큰손들 움직임이 엇갈림 👀 ③ 거래소로 1.2만 BTC가 한 번에 들어갔음 😱",
+   "고래 매수·장기보유 증가는 지디넷코리아·핀포인트뉴스 제목 기준, 구체 수치는 본문 확인 필요",
+   "크라켄 입금은 코인니스(웨일 얼럿) 단독 출처, 규모 3억+4.2억 달러",
+   "BTC 가격은 11:26 기준 장중 수치, 올리기 전 재확인"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
