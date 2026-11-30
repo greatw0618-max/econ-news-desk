@@ -54,5 +54,71 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261201-0327-1",
+  "createdAt": "2026-11-30T18:27:00.000Z",
+  "date": "2026-12-01",
+  "slot": "03시",
+  "category": "코인",
+  "topic": "나스닥 반등 vs 비트코인 하락 디커플링 — 나스닥 +1.51%·반도체 +3.75%(장중, 마이크론 6.5%) 속 BTC 58,452달러(-2.51%), 현물 ETF 2주간 34억달러 순유출·월간 최대 유출(블루밍비트·매일경제·블록미디어·Cointelegraph), AI 암호 루머·스트래티지 지수 퇴출·고용지표 변수",
+  "imageTitle": "나스닥 웃고 비트코인 운다",
+  "imageHighlight": "비트코인",
+  "imageData": "나스닥 +1.51% (장중) | 비트코인 58,452달러 -2.51%",
+  "body": "나스닥은 오르는데 비트코인은 왜 빠질까? 👀\n\n1) 오늘 밤 미국 증시는 반등 중임\n나스닥 +1.51%, 필라델피아 반도체지수 +3.75% (장중) / 메모리·반도체주가 상승을 이끄는 중이라고 함\n\n2) 그런데 비트코인은 반대로 감\n58,452달러(-2.51%)로 5만9천달러선도 내줬음 / 원화로는 7,934만원(-2.60%)\n\n3) 이게 바로 '디커플링'임\n디커플링이 뭐냐면! 같이 움직이던 두 자산이 따로 노는 현상임. 비트코인은 그동안 기술주(나스닥)와 비슷하게 움직이는 편이었음\n\n4) 코인에서는 돈이 계속 빠지는 중\n비트코인 현물 ETF에서 2주 동안 약 34억달러 순유출이라고 함 / 이번 달은 ETF 출시 이후 최대 월간 순유출\n\n5) 코인만의 변수도 남아 있음\nAI가 암호를 깰 수 있다는 루머와 관련 발표 예고 / 스트래티지·메타플래닛 지수 퇴출 D데이 / 이번 주 미국 고용지표·젠슨 황 의회 증언\n\n그래서 우리랑 무슨 상관이냐 ⭐\n지금은 주식이 반등한다고 코인이 자동으로 따라 오르는 장이 아님. 코인은 자금 유출과 코인만의 악재를 따로 소화하는 중이라, 증시 반등만 보고 코인 반등을 기대하긴 이른 상황임. 공포·탐욕 지수도 19(극단적 공포)\n\n개미일수록 \"나스닥 올랐으니 코인도 곧 따라가겠지\" 하고 먼저 들어가기보다, ETF 자금 유출이 멈추는 게 확인된 뒤 추세를 따라가는 게 안정적일 듯. 레버리지는 특히 조심!\n\n📌 이 글은 투자 권유가 아니며, 투자 판단과 책임은 본인에게 있습니다.",
+  "sources": [
+   {
+    "name": "블록미디어",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1RcjFUSmUtbWNzTkZCTkVvbldKWi04azJnWU5BcWxMc0xsb3BtaVlob3hYNWl4dndfZ3lvNDFBa1ZwUWNMamctRzZzZ3l6V2J4VFNzX3B6c1o?oc=5"
+   },
+   {
+    "name": "Cointelegraph",
+    "url": "https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100"
+   },
+   {
+    "name": "블루밍비트",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1nSkZNZU4zNkhuRER3MW5nd0ktNFMwandjMTZ0UzZzU0RRUUN1TXVfQmJheVh2eTRMRTE5NFEtcTViZG11LXl4bGdMaVk5enht?oc=5"
+   },
+   {
+    "name": "매일경제",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jMEx4SEhTcE5jSl9XaUhhNllZNEcwdjlEVXRUQWxVcHlDUmN3OEVXTGJjSHJKZDRJbDNraV9CNEFtbVR3ekNNNkUzdVdKSXF5VUk4?oc=5"
+   },
+   {
+    "name": "WSJ",
+    "url": "https://www.wsj.com/finance/stocks/u-s-stocks-set-to-extend-rally-with-nvidia-conference-in-focus-967eeb68?mod=rss_markets_main"
+   },
+   {
+    "name": "한국경제",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qYi1MVTE0NnN3Njdqc2diU0RjR1VEZ0dKanJURUVCQ1ctS1p2UFJXOVpwOEVwX1N3cnNhUm8zUWUzaUtsdFB4LUNqdXRJcll3ZDZUeWlGNS1CQQ?oc=5"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/exclusiveanthropic-plans-announcement-around-the-security-of-postquantum-encryption-sources-say-5056376"
+   },
+   {
+    "name": "Bloomberg",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUHJXcGdZdF9aVFlIbzN4SkFpc1Nsb09FTmluNlFOWWFLeWlya05UdzVjZ19YWGhOOXB6ZkRKNjNqYnVqR0VQX3RwcXJIQVJoZ0NXalQ1U3FMTV9tSXdoSVV6YjVTVW9pREFVQ1QzVW5jLW9DaDlXVFJ1ZjhkODZFZ1NlWGtpdGl2TXR2anFQTm1CSmk4M1JUTjA0bHNIRFJFRkhDX0ZmcGlaall2ZGJXSHhCVQ?oc=5"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8PKP8SQPG7Q6NT6635FGQQ6/big-wave-bitcoin-ethereum-market-fall-1-960x640.webp",
+    "source": "Cointelegraph"
+   },
+   {
+    "url": "https://images.wsj.net/im-67606208",
+    "source": "WSJ"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 나스닥은 오르는데 비트코인은 왜 빠질까? 👀 ② 주식은 웃는데 코인만 운다 😱 ③ 비트코인, 이번엔 나스닥 반등도 못 따라갔음 👀",
+   "나스닥·필라델피아 반도체·비트코인 수치는 03:27 기준 장중/실시간 값 — 올리기 전 최신값으로 갱신",
+   "ETF 2주간 34억달러 순유출은 블루밍비트 단독 수치",
+   "마이크론 6.5% 상승은 장 초반 기사 기준(본문에는 미사용)",
+   "젠슨 황 의회 증언 화요일(현지) 일정은 해외 단독 보도(Cointelegraph)",
+   "앤트로픽 양자내성 암호 발표 예고는 해외 단독 보도(Reuters 단독, Investing.com 경유) — 발표 여부 확인"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]

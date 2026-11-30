@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T16:27:33.593Z",
+ "updatedAt": "2026-11-30T18:27:34.901Z",
  "market": [
   {
    "name": "코스피",
@@ -15,44 +15,44 @@
   },
   {
    "name": "S&P 500",
-   "price": 7332.26,
-   "changePct": 0.47646196854387574,
+   "price": 7361.41,
+   "changePct": 0.8759143701748896,
    "decimals": 2
   },
   {
    "name": "나스닥",
-   "price": 24362.605,
-   "changePct": 0.9660581445947888,
+   "price": 24493.89,
+   "changePct": 1.5101431857270122,
    "decimals": 2
   },
   {
    "name": "달러/원",
-   "price": 1326.5,
-   "changePct": -1.267558515665446,
+   "price": 1324.94,
+   "changePct": -1.3836705463594199,
    "decimals": 1
   },
   {
    "name": "미 10년물 금리",
-   "price": 4.978,
-   "changePct": 0.8508940600347223,
+   "price": 4.952,
+   "changePct": 0.32415174473522795,
    "decimals": 3
   },
   {
    "name": "비트코인(원)",
-   "price": 79910000,
-   "changePct": -1.90277437,
+   "price": 79340000,
+   "changePct": -2.6025043,
    "decimals": 0
   },
   {
    "name": "비트코인($)",
-   "price": 58951.95,
-   "changePct": -1.6803586380073885,
+   "price": 58452.19,
+   "changePct": -2.5138547983052058,
    "decimals": 0
   },
   {
    "name": "이더리움(원)",
-   "price": 2213000,
-   "changePct": -1.5569395,
+   "price": 2217000,
+   "changePct": -1.3790035600000001,
    "decimals": 0
   },
   {
