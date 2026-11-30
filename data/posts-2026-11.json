@@ -20483,5 +20483,64 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261130-1527-1",
+  "createdAt": "2026-11-30T06:27:00.000Z",
+  "date": "2026-11-30",
+  "slot": "15시",
+  "category": "거시경제·금리",
+  "topic": "우에다 일본은행 총재 '금융환경 완화적'·'매 회의 금리 인상 검토' — 12월 17~18일 회의 금리 인상 가능성 시사(연합뉴스·머니투데이·이투데이·SBS Biz·Investing.com·CNBC), 日 생산자물가 약 7%·근원물가 2027년 3% 초과 가능(CNBC), 달러-엔 159엔 중반 하락 / 달러/원 1,325.5(-1.34%)",
+  "imageTitle": "일본, 12월 금리 또 올리나",
+  "imageHighlight": "금리",
+  "imageData": "BOJ 회의 12/17~18 · 달러/엔 159엔대 · 달러/원 1,325.5(-1.34%)",
+  "body": "일본이 다음 달 금리를 또 올릴 수도 있다는 신호가 나왔음 👀\n\n1) 우에다 일본은행(BOJ) 총재가 오늘 \"지금 금융환경은 여전히 완화적\"이라고 말했음\n2) \"매 회의마다 금리 인상을 검토한다\"는 말까지 하면서, 12월 17~18일 회의 인상 가능성에 무게가 실렸다고 함\n3) 근거는 물가! 일본 생산자물가가 AI 관련 수요·고유가·엔저 때문에 7% 안팎에서 안 내려오고 있음\n4) 근원물가도 2027년엔 월간 기준 3%를 넘을 수 있다고 직접 언급했음\n5) 발언 직후 엔화가 강해지면서 달러-엔은 159엔 중반대로 내려왔음\n\n엔캐리 트레이드가 뭐냐면!\n금리가 싼 엔화를 빌려서 미국 주식·코인처럼 수익 높은 자산에 투자하는 거래임. 일본 금리가 오르면 빌린 돈을 갚으려고 이 자산들을 팔 수 있음\n\n그래서 우리랑 무슨 상관이냐 ⭐\n- 일본 금리 인상 → 엔캐리 청산 우려가 커지면 주식·코인이 한꺼번에 흔들릴 수 있음\n- 오늘 코스피가 증안펀드 기대로 크게 올랐지만, 12월엔 일본 회의라는 변수가 하나 더 생긴 셈\n- 우리도 기준금리를 올린 상황이라 대출 금리 부담이 이어질 수 있음\n\n발표 직후엔 엔화·주식·코인이 급하게 움직일 수 있으니, 결과 확인 전에 레버리지를 크게 싣는 건 조심하는 게 좋을 듯\n\n📌 투자 권유가 아닌 정보 정리입니다. 투자 판단과 책임은 본인에게 있어요.",
+  "sources": [
+   {
+    "name": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261130102800073"
+   },
+   {
+    "name": "머니투데이",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZckZIZjd3aV8zSTk5Z1FpbnIweVNpMnJqM0F0VUpSSzZDNEZjdUNhRFpqTFE5blIyZzV1enBIaEg2Mml0R2N1bjdRV2JJQzgtb0NHdVlKaUs0NjExR2h1ZGQxZC1SdjRP0gFuQVVfeXFMUGFxaHFHd3FxVlMwMHlZLVZnUEd0b1ZTcjlaVzl2c0NwcGxyX0VyODVXM25fSEhRci1xYXhzdjU2bG10U2FNZFBOYi1OMVk4QVV1THJUSjRLdHhZUWh5amt2aXp2S1VNeU9wdWJWYUE?oc=5"
+   },
+   {
+    "name": "뉴스웍스",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRVjdlRUh5NUNpYmk3MGxlY05ycnlQaTc0Wm9vWTFaX2JwWVJkcUUwQzc1VEItOFhwdndub0E5T3lfdWFTaFJJaW5CU2tEREJEMUNhY1FFTzN4anQ1LWZyZWVsUHRwNzJFZzNnVkkza9IBc0FVX3lxTE9Ra29fN2hjWmg5eS1xdXU4S0tYZ1hZcExqdjNWQzhzVmJwekRudXlUeWk4dVU5VTFya3NtcXdpenUzNDF4ZUU3U3VqMllDS1FqRGpxQVpDQUFWOU5peGthY2lHLUNvS1ZNd1RwX1AwXzdRYnc?oc=5"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/economy-news/boj-will-make-appropriate-rate-decision-including-at-next-meeting-ueda-says-5054797"
+   },
+   {
+    "name": "산업일보",
+    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBqSmxUSjdqX1ZyNlNveVZkMUtDaFRwNzJvV09lYnVQdjh1bnlMdURSazFuM09jVDFxNlg1dVNtWGtidnVO?oc=5"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://img.yna.co.kr/photo/cms/2026/09/30/98/PCM20260930000098073_P2.jpg",
+    "source": "연합뉴스"
+   },
+   {
+    "url": "https://content-media.investing.com/trkd-images/LYNXMPEMAT03G_L.jpg",
+    "source": "Investing.com"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보 1: 일본이 다음 달 금리를 또 올릴 수도 있다는 신호가 나왔음 👀",
+   "첫 줄 후보 2: 12월 코스피·코인의 숨은 변수, 일본에서 나왔음 🔥",
+   "첫 줄 후보 3: 엔화가 갑자기 강해진 이유가 있었음 😱",
+   "생산자물가 약 7%·근원물가 2027년 3% 초과 가능성은 해외 단독 보도(CNBC)",
+   "달러-엔 159엔 중반대는 산업일보 보도 시점 수치, 올리기 전 현재 환율 확인",
+   "12월 회의 일정(17~18일)은 연합뉴스 기준",
+   "달러/원 1,325.5는 야후 15:27 기준, 기사 시점과 차이 있을 수 있음"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
