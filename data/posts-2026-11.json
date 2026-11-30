@@ -20728,5 +20728,115 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261130-2327-1",
+  "createdAt": "2026-11-30T14:27:00.000Z",
+  "date": "2026-11-30",
+  "slot": "23시",
+  "category": "코인",
+  "topic": "비트코인 5만9천달러 하회 — 스트래티지 오늘 장 마감 후 MSCI 지수 편출(1,195 BTC 추가 매입·총 85만2,500 BTC, 평가손 135억달러), 바이낸스 SAFU 비트코인 7,500개 전량 인출·USDC 5억달러로 대체(자체 기준 8억달러 미달) / BTC 58,919달러(-1.74%)·공포탐욕 19",
+  "imageTitle": "비트코인 큰손들, 오늘 밤 시험대",
+  "imageHighlight": "시험대",
+  "imageData": "BTC 58,919달러 (-1.74%) · 11월 약 -23% · 공포·탐욕 19",
+  "body": "비트코인 다시 5만9천 달러 아래로… 오늘 밤 큰손 두 곳이 동시에 흔들림 😱\n\n1) 비트코인 다시 5만9천 달러 아래로 내려왔음\n58,919달러(-1.74%), 11월 한 달 약 23% 빠져서 2022년 6월 이후 최악의 달이 될 분위기라고 함\n\n2) 첫 번째 변수, 스트래티지(옛 마이크로스트래티지)\n오늘 1,195 BTC(약 7,150만 달러)를 또 사서 총 85만2,500 BTC 보유\n그런데 오늘(미국 시간 월요일) 장 마감 후 MSCI 지수에서 빠짐\n\n3) MSCI 지수 편출이 뭐냐면!\n전 세계 펀드들이 따라 사는 '기준 바구니'에서 빠진다는 것\n그 지수를 따라가는 펀드들은 이 주식을 기계적으로 팔아야 함\n\n4) 이게 왜 비트코인 문제냐면\n스트래티지는 주식·채권을 팔아 마련한 돈으로 비트코인을 사왔음\n주가가 눌리면 그 '비트코인 사는 돈줄'이 약해질 수 있다는 지적이 나옴\n지금 보유 비트코인 평가손도 약 135억 달러라고 함\n\n5) 두 번째 변수, 바이낸스 비상 기금(SAFU)\n이용자 보호용 기금에 있던 비트코인 7,500개를 주말에 전부 빼고 USDC 5억 달러로 채웠음\n바이낸스는 '규제 요건' 때문이라고만 밝혔고, 자기들이 정한 최소 8억 달러 기준에도 못 미친다고 함\n\n그래서 우리랑 무슨 상관이냐 ⭐\n비트코인을 '안 파는 큰손'으로 여겨지던 곳들이 한꺼번에 흔들리는 그림\n당장 매도가 나온다는 확정은 아니지만, 심리가 약할 때는 이런 뉴스 하나에도 크게 출렁일 수 있음\n\n개미일수록 바닥을 맞히려 하기보다, 지수 편출 이후 흐름이 확인된 뒤 나눠서 대응하는 게 안정적일 듯\n단, 하락 구간에서 큰 지갑의 매집이 늘었다는 분석도 있어서 한쪽으로만 단정하긴 이른 상황\n\n📌 투자 권유가 아닌 정보 공유용 글이에요. 투자 판단과 책임은 본인에게 있어요.",
+  "sources": [
+   {
+    "name": "Decrypt",
+    "url": "https://decrypt.co/384248/strategy-buys-71-5m-in-bitcoin-as-it-faces-removal-from-msci-stock-indexes"
+   },
+   {
+    "name": "Cointelegraph",
+    "url": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal"
+   },
+   {
+    "name": "The Block",
+    "url": "https://www.theblock.co/news/business/2026-11-30-michael-saylor-strategy-buys-more-bitcoin-holdings-remain-underwater-447662"
+   },
+   {
+    "name": "CoinDesk",
+    "url": "https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price"
+   },
+   {
+    "name": "CoinDesk",
+    "url": "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc"
+   },
+   {
+    "name": "CoinDesk",
+    "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts"
+   },
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1177326"
+   },
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1177312"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://cdn.sanity.io/images/s3y3vcno/production/d9828d5a1dcf4e1f9551968a3a6c2c75a4fc3166-3657x2057.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "source": "CoinDesk"
+   },
+   {
+    "url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/GettyImages-1321755029-scaled-e1796038018634.jpg",
+    "source": "The Block"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 비트코인 다시 5만9천 달러 아래로… 오늘 밤 큰손 두 곳이 동시에 흔들림 😱 ② 비트코인 최대 큰손, 오늘 밤 지수에서 빠짐 👀 ③ 바이낸스 비상금에서 비트코인이 사라졌음 🔥",
+   "BTC 가격은 23:27 기준 58,919달러. 올리는 시점 시세로 다시 확인",
+   "MSCI 편출 시점(미국 30일 장 마감 후)과 실제 반영일 확인",
+   "바이낸스 SAFU 8억 달러 최소 기준·'규제 요건'은 해외 단독 보도(CoinDesk)",
+   "평가손 135억 달러는 해외 단독 보도(The Block)",
+   "11월 -23%는 Decrypt 보도 기준(월말 종가 확정 전)"
+  ],
+  "videos": [],
+  "status": "draft"
+ },
+ {
+  "id": "20261130-2327-2",
+  "createdAt": "2026-11-30T14:27:00.000Z",
+  "date": "2026-11-30",
+  "slot": "23시",
+  "category": "거시경제·금리",
+  "topic": "시장, 2주 뒤 연준 금리 인상 가격 반영 — 고용지표 앞두고 미 국채금리 상승(WSJ), 도이체방크 '추가 3번 인상' 전망(FXStreet), ING·MUFG '고용지표·인상 베팅이 달러 강세 뒷받침' / 미 10년물 4.938%·달러인덱스 104.41(+0.38%)",
+  "imageTitle": "연준, 2주 뒤 또 올리나",
+  "imageHighlight": "또 올리나",
+  "imageData": "미 10년물 4.938% · 달러인덱스 104.41 (+0.38%)",
+  "body": "이번 주 고용지표 하나가 12월 금리를 정할 수도 있음 👀\n\n1) 미국 국채금리가 전 구간에서 올랐음\n시장이 2주 뒤 연준(미국 중앙은행)의 금리 인상을 가격에 반영하고 있다고 함\n미 10년물 금리 4.938%\n\n2) 인상 한 번으로 끝이 아닐 수도\n도이체방크는 앞으로 금리를 세 번 더 올릴 것으로 봤음\n\n3) 그래서 이번 주 고용지표가 중요함\n일자리가 예상보다 튼튼하게 나오면 '올려도 된다'는 근거가 되고\n약하게 나오면 인상 속도에 대한 고민이 커질 수 있음\n\n4) 달러도 같이 움직이는 중\n달러인덱스 104.41(+0.38%)\nING·MUFG 등은 고용지표와 인상 베팅이 연말 달러 강세를 받쳐줄 것으로 봤음\n\n5) 달러인덱스가 뭐냐면!\n유로·엔 등 주요 통화 대비 달러 가치를 한 숫자로 보여주는 지표\n이게 오르면 보통 위험자산(코인·성장주)엔 부담으로 여겨짐\n\n그래서 우리랑 무슨 상관이냐 ⭐\n최근 반등한 AI주, 6만 달러 근처에서 버티는 비트코인 모두 금리 기대에 민감함\n고용지표 결과에 따라 이번 주 후반 변동성이 커질 수 있음\n\n발표 직후 첫 움직임은 자주 뒤집히니까, 개미일수록 발표 직후 급변동은 피하고 방향이 확인된 뒤 대응하는 게 안정적일 듯\n\n📌 투자 권유가 아닌 정보 공유용 글이에요. 투자 판단과 책임은 본인에게 있어요.",
+  "sources": [
+   {
+    "name": "WSJ",
+    "url": "https://www.wsj.com/finance/investing/jgb-yields-rise-as-japan-chip-stocks-gain-sharply-6bd5ee4a?mod=rss_markets_main"
+   },
+   {
+    "name": "FXStreet",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa0N3UHFtT0h3Nm80azM2YUZBOVU0TVVxd3JVUDJZaWxvdW5jTTEwNm9yRTNkYUtiVlJjLVhVX1kzaW1Pa0ZjT0xDQWVsajhuUU82MjhSNTFLaS1hbXpsSDJOek1EQ0s3Nk5JSjBOaVgtTEVfT2huNzFNbDYzNHliQnlVZTh0YnhFSnl5RUJfQ0hqUXM2WnVvQWxLVFNjSXdWY2M4?oc=5"
+   },
+   {
+    "name": "TMGM (ING)",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNajFNWHFZZ1Q4TTdRRUpxSUxzdWViZGVBWkJUeGh1dHh2aFg5Z3hKOHpUWExCeW16ZW1LWE93WUNuRWFhdU1sUWdMR1lkS1JCdk1OS1dhUXdib2RxOGh2OUptR3ZsLTVYMmpXZm8zUGZEOEZmSVJ2bk14SnB2dkUxLVBEc0o2UTc1R282Wjg5YmZCeE93NkllbDJnX2d1MFFXa3NBSzlRWFdqek53UnZGMWIwS3M?oc=5"
+   },
+   {
+    "name": "TMGM (MUFG)",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRDJjdEYtX2JQODlwa2JDbVFUM29WY0tDNGktaEtlcE5vbkNvalNpWFhFbEJONFg1MU5MV1RUNUlyU3BfSVhpZklwOURoanJTczhESzM2bERINERLVzZwNVRkVlBKNzhnVFlZRkZKMDJOSDE5amotWUtISW1hQmZIRVhxazJhc2hJWmNKckdLN05VWDRnT1FJenBWLXNZVVBPWGprWFpHSUpUTFNMczZ3TkpKTFJwUUFmbHVMZg?oc=5"
+   },
+   {
+    "name": "KB Think",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1FR2tadVlBRGhiTHlHR09tckhORUV2clphWWxIVUhSdThneFJaajd0ekVsUGN6RnZVOWJuOXJkc0VzM1FUclVHRnNxcnVyLUp1SUdIZ3RuYVVlNlc4dHJqZHNJU2gxV3FtUW9wNzJJeDJZQQ?oc=5"
+   }
+  ],
+  "images": [],
+  "checks": [
+   "첫 줄 후보: ① 이번 주 고용지표 하나가 12월 금리를 정할 수도 있음 👀 ② 미국, 2주 뒤 금리 또 올린다? 🔥 ③ 시장은 벌써 연준 인상에 베팅 중 😱",
+   "고용지표 발표 요일·시각(KST) 확인 — 수집 기사에 정확한 날짜 없음",
+   "'2주 뒤 인상 가격 반영'은 해외 단독 보도(WSJ), 본문 유료라 요약문 기준",
+   "도이체방크 '추가 3회 인상'은 해외 단독 보도(FXStreet), 제목만 확인",
+   "미 10년물·달러인덱스는 23:12~23:17 기준"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
