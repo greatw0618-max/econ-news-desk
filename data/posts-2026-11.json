@@ -20386,5 +20386,102 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261130-1327-1",
+  "createdAt": "2026-11-30T04:40:00.000Z",
+  "date": "2026-11-30",
+  "slot": "13시",
+  "category": "국내 증시",
+  "topic": "[후속] 코스피 장중 +4.83% 5,153 급등, 매수 사이드카 발동(올해 63번째, EBN) — 증안펀드 10.7조 오늘부터 납입·규모 추가 확대(한국경제·매일경제·연합뉴스), 외국인 순매수, 하닉 8%·삼전 4%(금융소비자뉴스) / 코스피 5,153.02(+4.83%, 장중 13:07)",
+  "imageTitle": "코스피 급등, 사이드카 켜졌다",
+  "imageHighlight": "사이드카",
+  "imageData": "코스피 5,153.02 (+4.83%, 장중) · 코스닥 734.89 (+3.65%)",
+  "body": "오전엔 5천 회복, 점심 지나니 사이드카까지 켜졌음 🔥\n\n1) 코스피가 오늘 장중 5,153까지 올라왔음 (+4.83%, 13시 기준 장중)\n코스닥도 734 (+3.65%)로 같이 뛰는 중\n\n2) 그래서 '매수 사이드카'가 발동됐다고 함\n사이드카가 뭐냐면! 선물 가격이 갑자기 크게 뛰면 프로그램 매수 주문을 5분 동안 멈춰서 과열을 식히는 장치임\n올해만 벌써 63번째라고 함. 그만큼 올해 장이 위아래로 거칠었다는 뜻\n\n3) 불을 붙인 건 증안펀드\n10조 7천억원 규모 증권시장안정펀드가 오늘부터 실제로 돈을 넣기 시작했고, 규모도 더 키우기로 했음\n증안펀드가 뭐냐면! 증시가 너무 흔들릴 때 금융기관들이 모은 돈으로 주식을 사서 받쳐주는 펀드임\n\n4) 외국인도 돌아왔음\n오전에만 8천억원대 순매수가 들어왔고, SK하이닉스 8%·삼성전자 4% 안팎 '쌍끌이'로 지수를 끌어올림\n지난 금요일 미국 반도체지수가 +4.69% 오른 것도 한몫\n\n그래서 우리랑 무슨 상관이냐 ⭐\n이번 반등의 힘은 '정책 자금 + 외국인 복귀' 두 가지임\n반대로 말하면 증안펀드 기대가 다 반영되고 외국인이 다시 빠지면 힘이 약해질 수 있다는 것\n11월에만 외국인이 역대급으로 팔고 나간 장이라, 하루 급등이 곧 추세 전환이라고 보긴 아직 이름\n\n개미일수록 사이드카 뜬 날 급하게 따라붙기보단, 며칠 동안 외국인 수급이 이어지는지 확인하고 나눠서 대응하는 게 안정적일 듯\n단, 오후 장 마감까지 상승폭이 줄어들 수 있으니 종가도 꼭 확인!\n\n📌 투자 권유 아님. 투자 판단과 책임은 본인에게 있습니다.",
+  "sources": [
+   {
+    "name": "전자신문",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1NaGhseE1zMldqMTZ2a2JaRHMxc256S0xhdFVMWU1iTm02Q0wtRXdia0NWdHVESkp5a0w2aUVWTWl0OEZFMW91TWZFTlhmQQ?oc=5"
+   },
+   {
+    "name": "Investing.com 한국어(EBN)",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MZkpTRVVFOTQyZGhPWnp5bEZZbVVnSy1KNjlzMVpMU19vb2xzaWU4anZuVWh3SzFucXlxeVhUNXB6dHd2dUZkdjQxaFBWbDFBT1RKLVktT2RSd3JOYzNJYmw4SzU3TTRpVkVZQnJ3SlQ?oc=5"
+   },
+   {
+    "name": "한국경제",
+    "url": "https://www.hankyung.com/article/2026113085196"
+   },
+   {
+    "name": "매일경제",
+    "url": "https://www.mk.co.kr/news/economy/12221471"
+   },
+   {
+    "name": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261130070300002"
+   },
+   {
+    "name": "뉴스1",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1reGwtWVIyeVNUNjY2SkF6VDRDT1JocVZ4VkNyVUZoOU9EVHpTb3ZDajBUNmRkdGZwSVozdXJpemsxZXhndVJneTNtTEtlVkM5clktMDlHblpoSXlabXk0?oc=5"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://img.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113002900001300_P2.jpg",
+    "source": "연합뉴스"
+   },
+   {
+    "url": "https://pimg.mk.co.kr/news/cms/202611/30/news-p.v1.20261130.6ea5d9d6e1ae42b6a6b6d7a285cfe599_R.png",
+    "source": "매일경제"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 오전엔 5천 회복, 점심 지나니 사이드카까지 켜졌음 🔥 ② 코스피가 하루에 5% 가까이 뛰면 생기는 일 👀 ③ 증안펀드 돈 들어온 첫날, 코스피 반응 😱",
+   "지수는 13:07 기준 장중 수치. 올리기 전 종가로 바꿀 것",
+   "'올해 63번째 사이드카'는 EBN(Investing.com 한국어) 보도 수치",
+   "외국인 순매수 8천억원대는 오전 기사 기준(산경투데이 8천억·뉴스1 8,800억). 마감 수치 확인",
+   "하이닉스 8%·삼성전자 4%는 11시대 기사(금융소비자뉴스) 기준 장중 등락률",
+   "09시 '5천피 탈환' 글의 후속. 함께 올리면 내용이 겹치지 않게 순서 조정"
+  ],
+  "videos": [],
+  "status": "draft"
+ },
+ {
+  "id": "20261130-1327-2",
+  "createdAt": "2026-11-30T04:40:00.000Z",
+  "date": "2026-11-30",
+  "slot": "13시",
+  "category": "코인",
+  "topic": "가상자산 과세 2년 유예(2027→2029년 1월)·손실이월공제 3년 도입, 국회 조세소위 통과 — 상임위·법사위·본회의 남음(블루밍비트·디지털애셋·코인리더스·코인니스 ⚡) / BTC 60,205달러(+1.49%)·공포탐욕 19",
+  "imageTitle": "코인 세금, 2년 또 미뤄진다",
+  "imageHighlight": "2년",
+  "imageData": "과세 시행 2027.1.1 → 2029.1.1 (추진) · 손실이월공제 3년",
+  "body": "코인 세금, 내후년으로 또 밀릴 듯 👀\n\n1) 오늘 국회 조세소위원회에서 가상자산 과세 '2년 유예'안이 통과됐음\n원래 2027년 1월 1일부터 걷기로 했던 코인 세금을 2029년 1월 1일로 미루는 내용임\n\n2) 여기에 '손실이월공제 3년'도 같이 들어감\n손실이월공제가 뭐냐면! 올해 코인으로 손해를 봤으면, 그 손실을 다음 3년 안에 번 수익에서 빼고 세금을 매겨주는 제도임\n주식 쪽에서 주로 얘기되던 장치를 코인에도 넣겠다는 것\n\n3) 단, 아직 끝난 게 아님\n조세소위는 첫 관문일 뿐이고, 상임위 전체회의 → 법제사법위원회 → 국회 본회의를 다 통과해야 확정됨\n\n4) 타이밍도 눈에 띔\n비트코인이 6만 달러 안팎(60,205달러)에서 버티고 있고, 공포·탐욕 지수는 19로 여전히 '극단적 공포' 구간임\n\n그래서 우리랑 무슨 상관이냐 ⭐\n본회의까지 가면 적어도 2028년까지 번 코인 수익엔 세금이 안 붙게 됨\n그리고 이월공제가 생기면 올해 같은 하락장 손실이 나중에 세금을 줄여주는 쪽으로 쓰일 수 있음\n다만 세금 이슈는 '불확실성 하나 줄었다' 정도의 재료지, 가격을 바로 밀어 올리는 재료로 보긴 어려움\n\n개미 입장에선 세금 뉴스 하나로 급하게 움직이기보단, 본회의 통과 여부를 확인하고 시장 추세가 돌아서는지 본 뒤 대응해도 늦지 않을 듯\n\n📌 투자 권유 아님. 세금 관련 최종 내용은 법안 확정 후 다시 확인하세요.",
+  "sources": [
+   {
+    "name": "블루밍비트",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Fd21FZ2h4bEpjRDYtaUQwTWdPZDJ0cTRtbVB5QVRLdDIzWW9RLTVkX3lSdDdvSldROWVzSkFIX2txVGlQU1hQalFiSG5WV0ZB?oc=5"
+   },
+   {
+    "name": "디지털애셋",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WZHRDVHgwS2xuYjBPMFJQbklObGJoakNLQ0pRSGNmdFMwV003SjhFMHlWX1I1VW9NWkpFaFN4ak05VkF1aThGa0VvUDhuMGNndHdxdG9wQV9WWXNLVXY1UHlyc2U0MGpjQ21fdktxS2pKUQ?oc=5"
+   },
+   {
+    "name": "코인리더스",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1RajZINHlxTnFhY3JPZ013RU1yUzhZaU9BQ2hzWXYwNGZZOTZGWjZ6X3lkdmYwdGN2LXR4QnF6UmNuVDVZOE9jaHNB?oc=5"
+   },
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1177256"
+   }
+  ],
+  "images": [],
+  "checks": [
+   "첫 줄 후보: ① 코인 세금, 내후년으로 또 밀릴 듯 👀 ② 코인 손실, 이제 세금에서 빼준다? 🔥 ③ 2027년 코인 세금, 결국 2029년으로 😱",
+   "조세소위 통과 단계. 본회의 의결 전이므로 '확정' 표현 쓰지 말 것",
+   "BTC 60,205달러·공포탐욕 19는 13:27 기준 시세",
+   "손실이월공제 세부(적용 대상·공제 한도)는 기사에 없음. 추가 보도 확인"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
