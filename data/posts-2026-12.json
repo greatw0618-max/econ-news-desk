@@ -819,5 +819,63 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261202-0330-1",
+  "createdAt": "2026-12-01T18:30:00.000Z",
+  "date": "2026-12-02",
+  "slot": "03시",
+  "category": "코인",
+  "topic": "월드리버티(WLFI) 돌로마이트 WLFI 담보 대출 전액 상환·담보 회수(토큰 매도 없음) → WLFI 33% 반등·TRUMP 24시간 47%↑ 1달러 탈환, USD1 한때 0.94달러 디페깅·하원 청문회 비판, 잔여 USD1 빚 743만달러·돌로마이트 사이트 접속 불가 / BTC 60,431달러(+1.50%)·공포탐욕 12",
+  "imageTitle": "트럼프 코인, 빚 갚고 급등",
+  "imageHighlight": "급등",
+  "imageData": "WLFI +33% 반등 · TRUMP 24시간 +47% (1.01달러) · BTC 60,431달러(+1.50%)",
+  "body": "트럼프 코인들이 하룻밤 새 갑자기 뛰었다 👀\n\n1) 트럼프 일가 코인 프로젝트 월드리버티파이낸셜(WLFI)이 디파이 대출 서비스 '돌로마이트'에서 WLFI를 담보로 빌린 돈을 전부 갚았다고 발표했음\n2) 담보로 맡겼던 WLFI도 전량 회수했고, 갚는 과정에서 토큰은 한 개도 팔지 않았다고 함. 앞으로 WLFI를 담보로 쓰지 않겠다고도 밝힘\n3) 이 소식에 WLFI 토큰은 33% 반등, 트럼프 밈코인(TRUMP)도 24시간 47% 뛰며 1달러선을 다시 넘었음\n4) 배경은 이거임. 돌로마이트의 USD1 대출 풀에서 돈이 바닥나 출금이 막히는 일이 있었고, USD1은 일부 거래소에서 한때 0.94달러까지 밀렸음\n5) 디페깅이 뭐냐면! 1달러에 묶여 있어야 할 스테이블코인 가격이 1달러에서 벗어나는 것. 스테이블코인의 신뢰가 흔들렸다는 신호임\n6) 아직 끝난 건 아님. 남은 빚 약 743만 달러(USDC 약 902만 달러 담보)는 따로 갚을 예정이고, 돌로마이트 웹사이트는 접속이 안 되는 상태라고 함\n7) 미국 하원 청문회에서도 민주당 의원이 USD1 디페깅을 꺼내며 코인 업계를 비판했음\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 이번 급등은 '실적'이 아니라 '급한 불을 껐다'는 안도감에서 나온 반등임. 비트코인은 60,431달러(+1.50%)로 잠잠하고 공포·탐욕 지수는 12(극단적 공포) 그대로라, 시장 전체 분위기가 바뀐 건 아님\n→ 정치 이슈와 얽힌 코인은 뉴스 한 줄에 위아래로 크게 흔들림\n\n개미일수록 하루 47% 같은 숫자 보고 뒤늦게 따라붙기보다, 급등 뒤 가격이 자리를 잡는지 확인하고 판단하는 게 안전할 듯. 레버리지는 특히 조심!\n\n📌 정보 공유 목적이며 투자 권유가 아닙니다. 투자 판단과 책임은 본인에게 있습니다.",
+  "sources": [
+   {
+    "name": "CoinDesk",
+    "url": "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool"
+   },
+   {
+    "name": "The Block",
+    "url": "https://www.theblock.co/news/markets/2026-12-01-world-liberty-financial-clears-dolomite-loan-debt-wlfi-token-rebounds-448257"
+   },
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1177504"
+   },
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1177503"
+   },
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1177507"
+   },
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1177501"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://cdn.sanity.io/images/s3y3vcno/production/e2f5cb0c0f6d5f289b42230f0ca14cd77e71f0a3-2048x1152.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "source": "CoinDesk"
+   },
+   {
+    "url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2229944307-scaled.jpg",
+    "source": "The Block"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 트럼프 코인들이 하룻밤 새 갑자기 뛰었다 👀 ② 하루 47%? 트럼프 코인에 무슨 일이 🔥 ③ 빚 갚았다는 한마디에 코인이 튀었다 😱",
+   "TRUMP 47%·1.014달러는 코인니스 단독 출처(바이낸스 기준), 올리기 전 현재 가격 확인",
+   "WLFI 33% 반등은 The Block 기준 수치, 올리는 시점 가격 다시 확인",
+   "USD1 0.94달러 하락·돌로마이트 사이트 접속 불가는 코인니스 단독 출처",
+   "남은 빚 743만달러·USDC 담보 902만달러는 월드리버티 발표 기준(The Block·코인니스)",
+   "BTC 60,431달러는 03:26 기준, 올리기 전 확인"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
