@@ -954,5 +954,162 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261202-0730-1",
+  "createdAt": "2026-12-01T22:28:56.338Z",
+  "date": "2026-12-02",
+  "slot": "07시",
+  "category": "미국 증시",
+  "topic": "[후속] 필라델피아 반도체지수 +4.71% 마감(9,883.19)·나스닥 24,800.05(+1.31%) 3일째 상승, AMD 8%대·마이크론 5%대·엔비디아 2.7%↑, 美10년물 5.054%에도 AI 랠리, SK하이닉스 ADR 급등 → 오늘 국내 반도체 출발 주목",
+  "imageTitle": "美 반도체 하루 4.7% 폭등",
+  "imageHighlight": "4.7%",
+  "imageData": "필라델피아 반도체 9,883.19 (+4.71%) · 나스닥 24,800.05 (+1.31%)",
+  "body": "미국 반도체가 하루 만에 4.7% 뛰었음 🔥\n\n1) 뉴욕증시 3대 지수 사흘째 상승 마감\n나스닥 24,800.05(+1.31%), S&P500 7,404.20(+0.81%), 다우 50,935.33(+0.22%)\n\n2) 주인공은 반도체. 필라델피아 반도체지수 9,883.19, 하루 +4.71%\n필라델피아 반도체지수가 뭐냐면! 엔비디아·AMD·마이크론 같은 미국 대표 반도체 기업들을 묶은 지수. 반도체 업황 체온계 같은 것\n\n3) AMD 8%대, 마이크론 5%대, 엔비디아 2%대 상승. 반면 마이크로소프트는 2%대 하락\n\n4) 신기한 건 미국 10년물 국채금리가 5.054%로 5%를 다시 넘었는데도 올랐다는 것\n보통 금리가 뛰면 기술주가 눌리는데, 이번엔 AI 투자심리 회복이 더 셌음\n\n5) SK하이닉스 미국 주식예탁증서(ADR)도 급등했다고 함. 삼성전자·SK하이닉스는 전날까지 4거래일 연속 상승 중이었음\n\n그래서 우리랑 무슨 상관이냐 ⭐\n미국 반도체가 크게 오른 다음 날은 국내 반도체 대형주도 같이 반응하는 경우가 많음. 오늘 코스피 출발이 반도체에 달려 있다는 뜻\n단, 금리 5%·유가 급등이 같이 있어서 이 상승 폭을 계속 지킬지는 따로 봐야 함\n\n개미 입장에선 갭 상승 출발에 바로 따라붙기보다, 장 초반 흔들림이 지나고 방향이 확인된 뒤 나눠서 대응하는 게 안정적일 듯\n\n📌 투자 권유 아님! 참고용 정리이며 투자 판단과 책임은 본인에게 있음",
+  "sources": [
+   {
+    "name": "뉴스1",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04ZGdwaGhPX19hdDh4RzlOd1FMODlIeWNBQ0V5M3V6T3NyM2hzbURGaWZnVGk5WDZpTmw4RWRMYi1HWjlPSjNoWnFMRVhGcUFzMFB3V0Y0VVg?oc=5"
+   },
+   {
+    "name": "뉴스핌",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1JSExOMWRabjNiX19QR2pyMDlhTnpRRlZ2OUw2dnRnR2FhOVhKbXdianRvN0lpUVRwNjlaZVBGSExOR3VVM2dyZE1QT1JHcjVEcmQ2YUtod2ZzY0R4?oc=5"
+   },
+   {
+    "name": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261202010651072"
+   },
+   {
+    "name": "이코노뉴스",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE83V1Nzd19QbXJaaWtSQ1k3YlhqZXJhaFg3YUVwLTNkUnZqUWRkMDBEcThqYVVIZXdoaE9kZklvWjRVOTQtek1PUEE3d1NBeXdLbGZzeUdPVm9aM18yOC1tMjg0OWJtQktvbFRjWUFLcw?oc=5"
+   },
+   {
+    "name": "연합인포맥스",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SWWM1QmxTWkdZTTUtMVpQb1pIQmVFWmtacjNScVNZdDlOSFRLeDNkOG9yQ3E5U2M1OFV0NEYwcXFvWXUzaXZUeThncmNTVEhZaEtVdXZIcHdlLWF2Y0xvMXloQVNOcVJDQnhSaDV6aDI?oc=5"
+   },
+   {
+    "name": "지데일리",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JOXJfTmhDZXh0TkQwR3lWXzdBZ19Rd2RZSzdETGF1cXJ3UUtNN2Vqc1pQVTZGWGFsNEdTaDI1bEpwR1hhbHdqY0RyMTBWRGJ4VG1IekN4ZUVqUTVSa0UzZldBNmt6RWdjTFAzVA?oc=5"
+   },
+   {
+    "name": "한국경제",
+    "url": "https://www.hankyung.com/article/2026120123066"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://img.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202010651072_01_i_P2.jpg",
+    "source": "연합뉴스"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 미국 반도체가 하루 만에 4.7% 뛰었음 🔥 ② 금리 5%인데도 반도체가 날았음 👀 ③ 오늘 삼전닉스, 미국 반도체 보고 출발함 🔥",
+   "AMD 8%대·마이크론 5%대·MS 2%대 하락은 이코노뉴스 단독 정리 — 종목 등락률 확인",
+   "SK하이닉스 ADR 급등은 지데일리 제목 기준, 등락률 미확인",
+   "01시 게시글(반도체지수 +3.41% 장중)의 후속 — 마감 수치로 갱신",
+   "시세 표의 코스피 변동률(+7.50%)이 이전 회차(+1.21%)와 맞지 않음 — 국내 수치는 본문에 쓰지 않음"
+  ],
+  "videos": [],
+  "status": "draft"
+ },
+ {
+  "id": "20261202-0730-2",
+  "createdAt": "2026-12-01T22:28:56.338Z",
+  "date": "2026-12-02",
+  "slot": "07시",
+  "category": "거시경제·금리",
+  "topic": "호르무즈 해협 유조선 잇단 기뢰 피격 → WTI 86.33달러(+4.77%), 중동 위험 프리미엄 복귀(WSJ), 美10년물 5.054%·달러인덱스 104.73 동반 상승, 유가·금리 동반 상승은 경기 탄탄 신호일 수도(MarketWatch)",
+  "imageTitle": "호르무즈 기뢰, 유가 급등",
+  "imageHighlight": "기뢰",
+  "imageData": "WTI 86.33달러 (+4.77%) · 美 10년물 5.054%",
+  "body": "호르무즈에서 유조선이 연달아 기뢰를 맞았음 😱\n\n1) 호르무즈 해협에서 유조선들이 잇따라 기뢰에 피격됐다는 소식이 나옴\n\n2) 국제유가 바로 반응. WTI 86.33달러, 하루 +4.77%\n공급 과잉 전망 때문에 빠져 있던 \"중동 위험 프리미엄\"이 다시 붙었다는 분석\n중동 위험 프리미엄이 뭐냐면! 전쟁·봉쇄로 원유가 막힐 수 있다는 걱정 때문에 유가에 얹히는 웃돈\n\n3) 호르무즈 해협이 뭐냐면! 페르시아만 입구의 좁은 바닷길. 중동 원유가 바다로 나가는 핵심 통로라 여기가 흔들리면 유가가 바로 튐\n\n4) 같은 날 미국 10년물 국채금리 5.054%, 달러인덱스 104.73으로 같이 올랐음\n\n5) 다만 유가랑 금리가 같이 오르는 게 이번엔 \"경기가 버티고 있다\"는 신호일 수도 있다는 시각도 있음\n\n그래서 우리랑 무슨 상관이냐 ⭐\n유가가 오르면 물가가 다시 자극되고, 금리를 내리기는 더 어려워짐. 이미 연준 12월 인상 가능성이 크게 반영된 상황이라 유가가 부담을 더 얹는 모양\n우리 입장에선 휘발유값, 정유·항공·화학주 변동성, 수입물가로 이어질 수 있음\n\n개미 입장에선 지정학 뉴스 한 줄에 크게 베팅하기보다, 유가 흐름이 며칠 이어지는지 확인하고 대응하는 게 안정적일 듯\n단, 사태가 빨리 진정되면 유가도 그만큼 빨리 되돌아갈 수 있음\n\n📌 투자 권유 아님! 참고용 정리이며 투자 판단과 책임은 본인에게 있음",
+  "sources": [
+   {
+    "name": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261202009100072"
+   },
+   {
+    "name": "WSJ",
+    "url": "https://www.wsj.com/finance/commodities-futures/oil-gains-amid-supply-disruption-concerns-b534b71e?mod=rss_markets_main"
+   },
+   {
+    "name": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories"
+   },
+   {
+    "name": "코인리더스",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBjZ1NDeUJLamhjLVY1QmNmOXF2d2xmTURybEdySmlvWVNXN3YxOFZ6akRYeE55anEtT3pEQ2dpOWhmYzdtLWpOX3VB?oc=5"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://img.yna.co.kr/photo/reuters/2026/11/10/PRU20261110169901009_P2.jpg",
+    "source": "연합뉴스"
+   },
+   {
+    "url": "https://images.wsj.net/im-77957361",
+    "source": "WSJ"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 호르무즈에서 유조선이 연달아 기뢰를 맞았음 😱 ② 유가가 하루 만에 5% 가까이 뛰었음 🔥 ③ 중동發 기름값, 다시 들썩임 👀",
+   "기뢰 피격 척수·피해 규모는 연합뉴스 본문 확인 후 필요하면 추가",
+   "WTI 86.33달러(+4.77%)는 07:00 무렵 시세 — 올리기 전 최신 유가 확인",
+   "\"경기 탄탄 신호일 수도\"는 MarketWatch 해외 단독 보도(해석 기사)",
+   "연준 12월 인상 가능성 \"확률 95%\" 수치는 코인리더스 제목 기준이라 본문엔 숫자 생략"
+  ],
+  "videos": [],
+  "status": "draft"
+ },
+ {
+  "id": "20261202-0730-3",
+  "createdAt": "2026-12-01T22:28:56.338Z",
+  "date": "2026-12-02",
+  "slot": "07시",
+  "category": "코인",
+  "topic": "극단적 공포(공포탐욕 12, -7) 속 하락장 매크로 체크 — BTC 60,235달러(+1.17%), 헤지펀드 CME BTC·ETH 선물 순매도 최대치 대비 90% 이상 축소(코인니스), ETH 11월 -26%·ETF 열흘째 유출(코인리더스), 美10년물 5%·12월 인상 경계·유가 급등",
+  "imageTitle": "공포지수 12, 이 3개만 보자",
+  "imageHighlight": "12",
+  "imageData": "공포·탐욕 12 (극단적 공포) · BTC 60,235달러 (+1.17%)",
+  "body": "코인 공포지수 12, 거의 바닥 수준임 😱\n\n1) 코인 공포·탐욕 지수 12로 하루 새 7 더 내려감. \"극단적 공포\" 구간\n공포·탐욕 지수가 뭐냐면! 가격 변동성·거래량·검색량 등을 섞어 0(공포)~100(탐욕)으로 시장 심리를 나타낸 숫자\n\n2) 가격은 오히려 소폭 반등. 비트코인 60,235달러(+1.17%), 업비트 8,105만원대\n심리는 바닥인데 가격은 6만 달러 근처에서 버티는 중\n\n3) 첫 번째 체크: 금리\n미국 10년물 국채금리 5.054%, 시장은 연준의 12월 금리 인상을 기정사실처럼 보고 있음. 금리가 오르면 코인 같은 위험자산엔 부담\n\n4) 두 번째 체크: 유가·중동\n호르무즈 해협 기뢰 소식에 WTI가 하루 +4.77%. 유가가 뛰면 물가 걱정 → 금리 걱정으로 다시 이어짐\n\n5) 세 번째 체크: 큰손 수급\n헤지펀드들은 시카고상품거래소(CME)의 BTC·ETH 선물 매도 포지션을 최대치 대비 90% 넘게 줄였다고 함. 반대로 이더리움은 11월에만 26% 빠졌고 현물 ETF에서 열흘째 돈이 빠지는 중\n\n그래서 우리랑 무슨 상관이냐 ⭐\n지금 코인은 코인 자체 뉴스보다 금리·유가 같은 바깥 변수에 더 크게 흔들리는 구간. 이번 주 미국 고용지표와 다음 주 FOMC가 방향을 정할 가능성이 큼\n\n개미일수록 공포 구간에서 바닥을 맞히려 하기보다, 반등이 며칠 이어지는지 확인하고 나눠서 대응하는 게 안정적일 듯. 레버리지는 특히 조심\n\n📌 투자 권유 아님! 참고용 정리이며 투자 판단과 책임은 본인에게 있음",
+  "sources": [
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1177536"
+   },
+   {
+    "name": "코인리더스",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5ObHRSOWhKMkpPcG1peUNpdlBqR2dESEVtd3A3MHhIZXZBTVduTVZGWmFHdmswdWVtQXV4VDJiYUNlVWwtbThvbnBB?oc=5"
+   },
+   {
+    "name": "코인리더스",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBjZ1NDeUJLamhjLVY1QmNmOXF2d2xmTURybEdySmlvWVNXN3YxOFZ6akRYeE55anEtT3pEQ2dpOWhmYzdtLWpOX3VB?oc=5"
+   },
+   {
+    "name": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261202009100072"
+   },
+   {
+    "name": "크립토tv (유튜브)",
+    "url": "https://www.youtube.com/watch?v=9ctIw31Wx-c"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://asset.coinness.com/news-content/01a233b5-e1ad-77d8-9a44-abe556e1c929.webp",
+    "source": "코인니스"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 코인 공포지수 12, 거의 바닥 수준임 😱 ② 심리는 바닥인데 비트는 6만 버티는 중 👀 ③ 극단적 공포 구간, 이 3개만 보면 됨 🔥",
+   "헤지펀드 선물 순매도 90% 축소는 코인니스(언폴디드 인용) 단독 출처",
+   "ETH 11월 -26%·ETF 열흘째 유출은 코인리더스 단독 출처",
+   "영상(9ctIw31Wx-c) 자막 못 가져옴 — 제목·설명(하락장 투자 마인드·매크로: 연준·금리·이란·중국)만 반영, 영상 속 수치 없음",
+   "BTC 가격·공포탐욕 지수는 07:26 기준, 올리기 전 최신값 확인"
+  ],
+  "videos": [
+   "9ctIw31Wx-c"
+  ],
+  "status": "draft"
  }
 ]
