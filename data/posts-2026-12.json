@@ -699,5 +699,125 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261202-0126-1",
+  "createdAt": "2026-12-01T16:26:52.000Z",
+  "date": "2026-12-02",
+  "slot": "01시",
+  "category": "거시경제·금리",
+  "topic": "[후속] 美 10월 구인건수 774만건 2년 반 만에 최고(CNBC·MarketWatch·Investing.com), 11월 제조업 PMI 4년 만의 고점 근처·10월 건설지출 예상 상회 → 美10년물 5.056%(+13.3bp, 장중)·12월 인상 베팅 강화, 달러인덱스 104.64",
+  "imageTitle": "구인 폭증, 금리 또 뛰었다",
+  "imageHighlight": "구인 폭증",
+  "imageData": "美 구인건수 774만건(2년 반 최고) · 美10년물 5.056%(장중)",
+  "body": "미국 경제가 너무 튼튼해서 오히려 문제임 👀\n\n1) 미국 10월 구인건수 774만 건 발표\n→ 9월보다 21만 4천 건 늘었고, 2024년 5월 이후 2년 반 만에 최고라고 함\n\n2) 구인건수가 뭐냐면!\n기업들이 \"사람 구해요\" 하고 열어 둔 일자리 수임. 많을수록 고용 시장이 뜨겁다는 뜻\n\n3) 같은 날 나온 11월 제조업 PMI(공장 경기 체감 지수)도 4년 만의 고점 근처, 10월 건설지출도 예상보다 크게 늘었음\n\n4) 지표가 줄줄이 강하게 나오자 채권 매도 → 미국 10년물 국채금리 5.056%(장중)까지 올라감. 하루 +0.13%p\n\n5) 시장에서는 연준이 이번 달(12월 9일 FOMC)에 이어 1월에도 금리를 올릴 거란 베팅이 더 커졌다고 함\n\n그래서 우리랑 무슨 상관이냐 ⭐\n미국 금리가 오르면 달러가 강해지고(달러인덱스 104.64), 성장주·코인처럼 금리에 민감한 자산이 부담을 받음. 지금 반도체·AI주가 반등 중인데, 금리가 이 반등을 얼마나 버텨 줄지가 관건임\n\n다음 관문은 이번 주 금요일 미국 고용보고서\n\n개미일수록 지표 발표 직후 급변동에 뛰어들기보다, 금리 방향이 확인된 뒤 대응하는 게 안정적일 듯\n\n📌 투자 권유가 아닌 정보 공유 목적의 글입니다. 투자 판단과 책임은 본인에게 있습니다.",
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html"
+   },
+   {
+    "name": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/job-openings-hit-2-year-high-is-hiring-also-on-the-upswing-bd25232d?mod=mw_rss_topstories"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/economy-news/us-job-openings-increase-to-highest-level-in-nearly-212-years-5059110"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/economy-news/strong-demand-keeps-us-manufacturing-pmi-near-fouryear-high-in-november-5059046"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/economy-news/us-construction-spending-rebounds-in-october-as-home-renovations-rise-5059154"
+   },
+   {
+    "name": "24/7 Wall St.",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQnFxWlM3RzVSWmNleTJIcFJfSUhKVzh6R3gwNGtta0V1Zm01bGVyOVB0Y0NadUJBSnJYQlp4OW0zVzlMLUhFZ2FWd1BxeFRJMVlJNWE2Zkh6ZVJiNTdDd05SNUoxd1hYVWpNSHhjQW8xeEpXbGtmcEVuTXhzU3lyaFpUOV83NEg2OTVZaDV4QmJzSXg1M0RfOTY4bVFUaEdEWGQyTzhpOGYxNU9ZdTVYUk1IOA?oc=5"
+   },
+   {
+    "name": "중앙일보",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OYjhQX2x1RklMWnJhRHZwRzlpbGQxa2Rubmh5WDNJa3B2dVJEcFVibEdFODJYUWJ4UVZ6ZnoxRHhQVHFnTG1lZUI5QjVqQlh0UFRta1NkcU9vT2M?oc=5"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://images.mktw.net/im-38442999",
+    "source": "MarketWatch"
+   },
+   {
+    "url": "https://content-media.investing.com/trkd-images/LYNXMPEMB03L7_L.jpg",
+    "source": "Investing.com"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 미국 경제가 너무 튼튼해서 오히려 문제임 👀 ② 일자리가 넘치는데 시장은 왜 긴장할까 🔥 ③ 미국 금리 5% 또 뚫었음, 이번엔 고용 때문 😱",
+   "10년물 5.056%는 장중(01:11 KST) 수치, 마감 값 확인",
+   "구인건수 774만·21만4천 증가·2024년 5월 이후 최고는 CNBC 요약 기준(해외 보도)",
+   "PMI '4년 만의 고점 근처'는 Investing.com 제목 기준 — S&P글로벌 PMI인지 ISM인지 확인",
+   "'12월·1월 연속 인상 베팅'은 24/7 Wall St. 제목 기준(해외 보도), 인상 확률 수치는 본문에 넣지 않음",
+   "23:26 회차 '10년물 5% 재돌파' 글의 후속 — 중복 느낌 없는지 확인"
+  ],
+  "videos": [],
+  "status": "draft"
+ },
+ {
+  "id": "20261202-0126-2",
+  "createdAt": "2026-12-01T16:26:52.000Z",
+  "date": "2026-12-02",
+  "slot": "01시",
+  "category": "미국 증시",
+  "topic": "필라델피아 반도체지수 +3.41%(장중)·엔비디아·AMD 4%대↑ AI 반도체 반등(뉴시안·뉴시스·CNBC·Reuters), 마이크론 '메모리 부족 2028년까지 심화'(Investing.com), 젠슨 황 하원 비공개 청문회 '민감 정보 공유 안 했다'(Reuters·CNBC), 엔비디아 12/4 10-Q 제출 기한(MarketWatch)",
+  "imageTitle": "메모리 부족, 2028년까지",
+  "imageHighlight": "2028년",
+  "imageData": "필라델피아 반도체 9,760.80 (+3.41%, 장중)",
+  "body": "반도체 부족이 2028년까지 간다는 말이 나왔음 🔥\n\n1) 미국 증시 12월 첫 거래일, AI 반도체주가 다시 끌어올림\n→ 필라델피아 반도체지수 +3.41%(장중), 엔비디아·AMD 4%대 상승 출발\n\n2) 마이크론이 \"AI 수요 때문에 메모리 부족이 2028년까지 더 심해질 것\"이라고 밝힘\n\n3) 메모리 부족이 뭐냐면!\nAI 서버에 들어가는 메모리 칩을 만드는 속도가 주문을 못 따라간다는 뜻. 부족하면 가격이 오르고, 만드는 회사는 돈을 더 벌 수 있음\n\n4) 한편 젠슨 황 엔비디아 CEO는 미 하원 비공개 청문회에 출석\n→ 중국 스파이 의혹 인물에게 \"민감한 정보는 공유하지 않았다\"고 해명함\n\n5) 엔비디아는 12월 4일까지 분기 보고서(10-Q)를 내야 해서 이것도 시장이 지켜보는 중\n\n그래서 우리랑 무슨 상관이냐 ⭐\n메모리 부족이 길어진다는 건 삼성전자·SK하이닉스 같은 국내 메모리 기업에도 걸린 이야기임. 다만 같은 날 미국 금리가 5%를 넘겨서, 금리가 반도체 반등의 발목을 잡을 수 있다는 점은 같이 봐야 함\n\n개미일수록 하루 급등을 쫓기보다, 반등이 며칠 이어지는지 확인한 뒤 나눠서 대응하는 게 안정적일 듯\n\n📌 투자 권유가 아닌 정보 공유 목적의 글입니다. 투자 판단과 책임은 본인에게 있습니다.",
+  "sources": [
+   {
+    "name": "뉴시안",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWX3c3Q3BBX2hTYVI3RVlwMWhXZjNpMUxwMTBLTVpYWUZDV08yZzJUcDdlNGJvbVF1WC1KUElrdHVLSHRycFgzQ1AtN0RQNXlUa3FuYks3T2JqekxXaWJSVDlObWJ3TXJnZHR0aA?oc=5"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/micron-sees-memory-shortages-deepening-through-2028-as-ai-demand-reshapes-industry-5059182"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html"
+   },
+   {
+    "name": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc0FKekVqdDV2S1U3QlNQMEROZzNycWtXNnowelQxekNpeVRiSzBUNzdiUi1naXRHa2VLZFNlbnYzZVdaNUNrN0lyb282Nlhaa05YbUZYV3luRFlZM2s4eGpJQlJBSUplSDByYVdLdzBqYU5IbjVVQUxlVC1lemtIRndLT0w1d1pUMzFFRF9tZkRUbWNhQjVSeC1FNFdJczl5VTF0RUFET3lJSGcxVXUxa2xnTDloa2NxclFBUFNR?oc=5"
+   },
+   {
+    "name": "한국경제",
+    "url": "https://www.hankyung.com/article/202612012989i"
+   },
+   {
+    "name": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON1NSa1RqZS13R240YVRnWWlXQzVtdDVnVmh0dU5IZ3hfWnpNdk1WdThCU0Y5U0JaY3JxS0xLdl9ZX09oY0tqY0dhb0oxNURPd3B5S2N2c3F0bHg4dWVIZTFUZ29ZRVhQb3I2cXVfMXhSTHNPbWFSZXpqRjRuRXNHWm9TaFZiUnh2UjliS3NKSFVlRW04Umc?oc=5"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://content-media.investing.com/news/moved_LYNXMPEM5O0TY_L.jpg",
+    "source": "Investing.com"
+   },
+   {
+    "url": "https://cdn.sanity.io/images/s3y3vcno/production/a6f1ad6c9dfeeeeae1426f948258539df4c3c302-7877x5254.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "source": "CoinDesk"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 반도체 부족이 2028년까지 간다는 말이 나왔음 🔥 ② 메모리 '품귀', 생각보다 길어진다 👀 ③ 미국 반도체 +3% 넘게 뛴 이유 😱",
+   "필라델피아 반도체 +3.41%는 장중(01:26 KST) 수치, 마감 값 확인",
+   "엔비디아·AMD '4%대'는 개장 직후 뉴시안 보도 기준 — 마감 등락률 확인",
+   "마이크론 '2028년까지 부족 심화'는 Investing.com 단독(해외 단독 보도) — 누가 어디서 한 발언인지 본문 확인",
+   "엔비디아 10-Q 12/4 기한은 MarketWatch 단독(해외 단독 보도)",
+   "삼성전자·SK하이닉스 언급은 연관성 설명용 — 종목 추천처럼 읽히지 않는지 확인"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
