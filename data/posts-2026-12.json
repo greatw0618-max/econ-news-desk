@@ -1532,5 +1532,99 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261202-1730-1",
+  "createdAt": "2026-12-02T08:40:00.000Z",
+  "date": "2026-12-02",
+  "slot": "17시",
+  "category": "코인",
+  "topic": "아메리칸 비트코인(ABTC) 하루 44.66% 급등 — 모회사 헛8(Hut 8)에 채굴 부지 넘기고 최대 4.6억달러 확보, 헛8은 AI 연구소와 18년·72억달러 데이터센터 임대 계약(헛8 +12%), 채굴→AI 데이터센터 전환 / BTC 60,174달러",
+  "imageTitle": "채굴사, 하루 44% 폭등",
+  "imageHighlight": "44%",
+  "imageData": "아메리칸 비트코인 +44.66% · 최대 4.6억달러 확보 · 헛8 AI 임대 72억달러/18년",
+  "body": "에릭 트럼프가 지원하는 채굴사가 하루에 44% 뛰었음 👀\n\n1) 비트코인 채굴업체 아메리칸 비트코인(ABTC), 나스닥에서 하루 44.66% 급등했음\n2) 이유는 대주주인 헛8(Hut 8)과의 계약. 쓰던 채굴 부지를 넘겨주는 대가로 최대 4억6천만달러(약 6천억원)를 받기로 함\n3) 헛8은 같은 날 한 AI 연구소와 18년짜리, 72억달러 규모 AI 데이터센터 임대 계약을 맺었다고 함. 헛8 주가도 12% 올랐음\n4) 쉽게 말하면 비트코인 캐던 땅을 AI 데이터센터로 바꾸려고 기존 세입자를 내보내면서 이사비를 두둑이 준 셈\n5) 채굴기는 아메리칸 비트코인 소유라 그대로 들고 나가고, 앞으로는 다른 곳과도 운영 계약을 맺을 수 있게 됨\n\n채굴장이 왜 AI로 바뀌냐면!\n채굴장엔 전기·냉각 설비가 이미 깔려 있어서 AI 데이터센터로 바꾸기 쉬움. 그래서 채굴업체들이 줄줄이 AI 임대 쪽으로 넘어가는 중임\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 비트코인이 6만달러 근처(60,174달러)에서 힘을 못 쓰는 동안, 채굴주는 코인 값보다 'AI 전력·부지' 재료로 움직이고 있음\n→ 코인 관련주를 볼 때도 이제는 비트코인 시세만이 아니라 AI 계약 소식까지 같이 봐야 함\n\n개미 입장에선 하루 40%대 급등주는 따라붙기보다, 급등 뒤 며칠간 흐름이 굳는지 확인하고 판단하는 게 안정적일 듯\n단, 이미 크게 떨어졌다가 튄 종목이라 위아래 변동성이 매우 큼\n\n📌 투자 권유 아님. 정보 공유 목적이며 투자 판단과 책임은 본인에게 있음",
+  "sources": [
+   {
+    "name": "인포스탁데일리",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42WU9ZcUR1QWg4S3FYVG00dl9janJhUlh6SVBFQm1GV3lTdTNFbHJ2UUhLMG9mLV9BVDk5YzhyYlgxUHNoSnVUQkJPaXh4RDItVG1RVjJPMlhaSm9pOXhTUTlfaUtaMGtyTXlBeWZGejhuamp0cmc?oc=5"
+   },
+   {
+    "name": "The Block",
+    "url": "https://www.theblock.co/news/business/2026-12-01-eric-trump-backed-american-bitcoin-shares-rise-following-hut-8-deal-worth-up-to-460-million-448230"
+   },
+   {
+    "name": "The Block",
+    "url": "https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243"
+   },
+   {
+    "name": "제민일보",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JYWpqMmx4ZUNwYWpMVTBWWHNOMVdWUUdYeU5QWUpJd0ZuOUZKU2dOSmk0VW9tN29ReGMyTl94Y2h2aEFrYURDcFBxVm5sWDdNUHVSbHBQa0JxRnJmSlY1NVMxUFQyQQ?oc=5"
+   },
+   {
+    "name": "Nasdaq",
+    "url": "https://www.nasdaq.com/articles/bitcoin-miners-are-chasing-ai-money-they-are-also-keeping-their-mining-gear"
+   },
+   {
+    "name": "크립토tv (유튜브)",
+    "url": "https://www.youtube.com/watch?v=XYKyCo875VE"
+   }
+  ],
+  "images": [],
+  "checks": [
+   "첫 줄 후보: ① 에릭 트럼프가 지원하는 채굴사가 하루에 44% 뛰었음 👀 ② 비트코인 캐던 땅, AI한테 팔았더니 44% 🔥 ③ 코인은 6만달러에 갇혔는데 이 채굴주는 하루 44%? 👀",
+   "ABTC +44.66%는 인포스탁데일리 단독 수치(마감 기준인지 확인). The Block은 '주가 상승'만 보도",
+   "'최대 4억6천만달러' 원화 환산(약 6천억원)은 달러/원 1,327.3 기준 계산",
+   "헛8 +12%는 The Block 보도(12/1 장중 기준), 헛8 계약 상대 AI 연구소는 비공개",
+   "고점 대비 -96%·저점 대비 +76% 등은 영상 출처 수치, 기사 확인 필요 → 본문에 쓰지 않음",
+   "에릭 트럼프 지분율(영상: 7~8%)은 영상 출처 수치, 기사 확인 필요 → 본문엔 'The Block' 표현대로 '지원하는(backed)'만 사용"
+  ],
+  "videos": [
+   "XYKyCo875VE"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "20261202-1730-2",
+  "createdAt": "2026-12-02T08:40:00.000Z",
+  "date": "2026-12-02",
+  "slot": "17시",
+  "category": "코인",
+  "topic": "금융위, 가상자산 시세조종 2건 수사기관 통보 의결(12/2 정례회의) — 유튜브 핀플루언서가 소개한 투자기법 역이용·'가두리 코인' 매수 유도, 타인 API 키 동원 주문, API 키 명의자도 공범 처벌 가능 경고",
+  "imageTitle": "유튜브 '차트 공식'의 함정",
+  "imageHighlight": "함정",
+  "imageData": "금융위 시세조종 2건 수사기관 통보 · 핀플루언서 · 타인 API 키 악용",
+  "body": "유튜브에서 알려준 '차트 공식', 알고 보니 함정이었음 😱\n\n1) 금융위원회가 오늘(12/2) 정례회의에서 가상자산 시세조종 사건 2건의 혐의자를 수사기관에 통보하기로 의결했음\n2) 첫 번째는 유명 핀플루언서. 자기가 유튜브에서 소개한 투자기법을 오히려 역이용해서 시세를 움직였다는 혐의\n3) 구독자들이 그 기법대로 따라 살 걸 노리고 특정 코인 매수를 유도했다는 보도도 나왔음\n4) 두 번째는 다른 사람들의 API 키를 동원해서 시세조종성 주문을 낸 사건\n5) 당국은 '유명인이 알려준 기법이라도 그대로 따라 시세조종성 주문을 넣으면 불공정거래가 될 수 있다'고 경고함\n\n핀플루언서가 뭐냐면!\n금융(finance)+인플루언서. 유튜브·SNS에서 투자 정보를 전하는 사람을 말함\n\nAPI 키가 뭐냐면!\n거래소 계정에 프로그램으로 주문을 넣을 수 있게 해 주는 열쇠. 남한테 넘기면 내 계정으로 자동 주문이 나갈 수 있음\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 내 API 키를 빌려줬는데 그게 시세조종에 쓰이면, 명의자인 나도 공범으로 처벌받을 수 있다고 함\n→ 공포탐욕지수 12, 극단적 공포장일수록 '이 공식만 따라 하면 된다' 같은 말에 흔들리기 쉬움\n\n개미일수록 누가 찍어 준 공식보다, 거래량·뉴스로 움직임이 확인된 뒤에 대응하는 게 안정적일 듯\n그리고 API 키는 절대 남에게 빌려주지 말자\n\n📌 투자 권유 아님. 정보 공유 목적이며 투자 판단과 책임은 본인에게 있음",
+  "sources": [
+   {
+    "name": "아시아투데이",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zWTkyYnF0SWxuM0JKRWR0TGxleG1HcmxQdXZpS3BHR2lXZ2w4QWFUSTkzd0hmTmlNNkVjNGpRbHJnZWxYSmJ2WkQtcnlNektlWkd3SU5yNnRPd1FuRWlyVThSdEF2cDBrRHF6UUdn?oc=5"
+   },
+   {
+    "name": "연합인포맥스",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA2RTNWWFY4RW4zMVNQNmhkME5mMU9iUzdPZUNmRkRfV0NldGZRTkhxcDNLakpwa3BtNWdGZU01Z2xBbE5kYXp6NHZ4ZFZWRll6SGU0c0lTcGJXUmJVMVVjdmx0VVo0aWtQSVRIVTJQTnY?oc=5"
+   },
+   {
+    "name": "한겨레",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aQjFnNVhTdHlvV1lTaUh2YmRoVmdDVU5EUklwYTI5VFNCWUg3d1JrUGE5T0ZDOGtvV3pQaTZNd2lvWUNyOVVIU01zd21BWXlfMV9uUWszYUk0bi1JdDdvQ0pROXNZUW8?oc=5"
+   },
+   {
+    "name": "매일신문",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4tQ2tmbEpSeHVKSDZkcEp6NlNOaG1Dek9KWV9iS245bk9LVzkwT0s5NTRPX0puR0tDMzdrRG92ZTMtYzZEZFZMVEtzblI3VEhBQnhnMDlTM2R4QlE0M3g2SnF3?oc=5"
+   },
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1177583"
+   }
+  ],
+  "images": [],
+  "checks": [
+   "첫 줄 후보: ① 유튜브에서 알려준 '차트 공식', 알고 보니 함정이었음 😱 ② 따라 산 순간 누군가는 팔고 있었다? 👀 ③ 내 API 키 빌려줬다가 공범 될 수도 있음 🔥",
+   "'가두리 코인' 매수 유도 표현은 한겨레 보도 — 특정 코인명·핀플루언서 이름은 쓰지 않음",
+   "API 키 명의자 공범 처벌 가능은 금융당국 설명(코인니스·디지털애셋 인용) — 원문 확인",
+   "혐의 단계(수사기관 통보)이므로 '범죄 확정'처럼 쓰지 않았는지 확인"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
