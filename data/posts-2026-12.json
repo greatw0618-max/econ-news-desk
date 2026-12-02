@@ -1626,5 +1626,59 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261202-1930-1",
+  "createdAt": "2026-12-02T10:30:00.000Z",
+  "date": "2026-12-02",
+  "slot": "19시",
+  "category": "미국 증시",
+  "topic": "[후속] 젠슨 황 청문회 후폭풍 — 의원들 '엔비디아 칩 중국 우회 반입 인정' 주장(CNBC), 나스닥 선물 1% 하락(WSJ), 텐센트·알리바바·바이트댄스 엔비디아 예산 자국 칩으로 이동(Reuters 단독), 美 법무부 소환장 / 전날 필라델피아 반도체 +4.71%",
+  "imageTitle": "엔비디아, 청문회 후폭풍",
+  "imageHighlight": "후폭풍",
+  "imageData": "나스닥 선물 -1%(장중) · 전날 필라델피아 반도체 +4.71%",
+  "body": "어제 4.7% 뛴 반도체, 하루 만에 분위기 바뀌는 중 👀\n\n1) 간밤 필라델피아 반도체지수 +4.71%(9,883.19), 나스닥 +1.31%로 AI 반도체 반등이 나왔음\n\n2) 그런데 젠슨 황 엔비디아 CEO의 미 의회 청문회 뒤 분위기가 식는 중\n의원들은 \"황 CEO가 엔비디아 칩이 중국으로 빼돌려진 적이 있다고 인정했다\"고 밝혔다고 함\n\n3) 황 CEO 본인은 \"중국으로 빼돌린다고 판단한 고객에겐 수출 통제 칩을 팔지 않았다\"는 입장임\n\n4) 여기에 미 법무부가 칩 밀반입 수사와 관련해 엔비디아에 소환장을 보냈다는 보도도 나왔음\n소환장이 뭐냐면! 수사에 필요한 자료나 협조를 공식 요구하는 문서임\n\n5) 중국 쪽 소식도 부담\n텐센트·알리바바·바이트댄스가 미국 규제 이후 엔비디아 칩 예산을 중국산 칩으로 옮기고 있다는 단독 보도가 나왔음\n\n6) 그 결과 한국 시간 저녁 나스닥 선물은 1% 안팎 하락(장중)\n오늘 코스피도 장중 5,400을 찍고 5,348.86(+1.22%)으로 상승폭을 줄여 마감했음\n\n그래서 우리랑 무슨 상관이냐 ⭐\n최근 반등을 이끈 게 AI 반도체라서, 엔비디아 규제·수사 이슈는 삼성전자·SK하이닉스 같은 국내 반도체주 분위기에도 바로 번질 수 있음\n특히 중국 매출이 줄어드는 그림이면 '규제 리스크'가 실적 걱정으로 넘어갈 수 있다는 점이 포인트\n\n개미 입장에선 하루 급등 뒤 바로 따라붙기보다, 오늘 밤 미국 본장에서 반도체가 어디서 버티는지 확인하고 움직이는 게 안전할 듯\n단, 수사·청문회 뉴스는 한 줄 보도에도 크게 흔들리니 레버리지는 특히 조심\n\n📌 투자 권유 아님, 판단과 책임은 본인에게",
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
+   },
+   {
+    "name": "WSJ",
+    "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-weaken-as-investors-parse-nvidia-ceos-testimony-7acfdcf5?mod=rss_markets_main"
+   },
+   {
+    "name": "WSJ",
+    "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-02-2026?mod=rss_markets_main"
+   },
+   {
+    "name": "Reuters (Investing.com)",
+    "url": "https://www.investing.com/news/stock-market-news/exclusivetencent-alibaba-and-bytedance-shift-nvidia-budgets-to-domestic-chips-after-us-curbs-sources-say-5060309"
+   },
+   {
+    "name": "Bloomberg (Investing.com)",
+    "url": "https://www.investing.com/news/stock-market-news/us-doj-sends-subpoenas-to-nvidia-for-help-in-chip-smuggling-probes-bloomberg-news-reports-5060216"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://content-media.investing.com/trkd-images/LYNXMPEMB10B6_L.jpg",
+    "source": "Investing.com"
+   },
+   {
+    "url": "https://images.wsj.net/im-90980135",
+    "source": "WSJ"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 어제 4.7% 뛴 반도체, 하루 만에 분위기 바뀌는 중 👀 ② 젠슨 황 청문회, 시장이 왜 흔들렸냐면 😱 ③ 엔비디아에 법무부 소환장까지 🔥",
+   "'칩 중국 우회 인정'은 의원들 주장(CNBC 보도), 엔비디아 공식 인정 아님 — 표현 유지",
+   "나스닥 선물 -1%는 WSJ 19시 무렵 기준(장중), 올리기 전 최신 선물 확인",
+   "중국 빅테크 예산 이동은 해외 단독 보도(Reuters, 익명 소식통)",
+   "법무부 소환장은 해외 단독 보도(Bloomberg, 소식통) — 15:30 게시글과 일부 겹침, 후속으로 작성",
+   "WSJ 본문 유료 — 제목·요약 내용만 사용"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
