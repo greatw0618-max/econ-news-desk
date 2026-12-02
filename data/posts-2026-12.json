@@ -1111,5 +1111,111 @@
    "9ctIw31Wx-c"
   ],
   "status": "draft"
+ },
+ {
+  "id": "20261202-0930-1",
+  "createdAt": "2026-12-02T00:30:00.000Z",
+  "date": "2026-12-02",
+  "slot": "09시",
+  "category": "미국 증시",
+  "topic": "워런 버핏 96세로 별세(버크셔 공식 발표, CNBC·WSJ·Reuters·한국경제 등) — 11세 첫 주식·그레이엄 가치투자·멍거 60년 동행·연 20% 복리·금융위기 대규모 투자, 남긴 투자 원칙",
+  "imageTitle": "워런 버핏, 96세로 별세",
+  "imageHighlight": "별세",
+  "imageData": "향년 96세 · 60년 연평균 약 20% 복리",
+  "body": "'오마하의 현인'이 떠났음 😢\n\n1) 워런 버핏이 96세로 별세했음. 버크셔 해서웨이가 공식 발표했고 CNBC·WSJ·로이터 등 해외 주요 매체가 일제히 속보로 전함\n2) 11살에 첫 주식을 샀고, 벤저민 그레이엄을 만나 가치투자에 입문했음\n3) 찰리 멍거와 60년 가까이 함께하며 버크셔를 보험 중심의 거대 복합기업으로 키웠음\n4) 60년 동안 연평균 약 20% 복리 수익. 누적 수익률은 수백만 %에 달한다는 평가\n5) 금융위기 때 남들이 겁먹을 때 대규모로 투자했고, 닷컴 거품과 파생상품 위험은 미리 경고했음\n\n가치투자가 뭐냐면!\n→ 회사의 실제 가치보다 싸게 거래되는 주식을 사서 오래 들고 가는 방식임\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 버핏이 남긴 건 종목이 아니라 원칙임. \"규칙 1: 돈을 잃지 마라\", \"썰물이 빠져야 누가 벌거벗고 수영했는지 알 수 있다\"\n→ 미국 10년물 금리 5%, 코인 공포지수 12(극단적 공포)처럼 흔들리는 장일수록 다시 꺼내 볼 만한 말들임\n\n개미일수록 남의 말 듣고 한 번에 들어가기보다, 내가 이해하는 자산을 나눠서 오래 가져가는 게 버핏식 원칙에 가까울 듯\n\n📌 투자 권유 아님, 투자 판단과 책임은 본인에게 있어요",
+  "sources": [
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/berkshire-hathaway-says-warren-buffett-has-passed-away-5059969"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+   },
+   {
+    "name": "WSJ",
+    "url": "https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d?mod=rss_markets_main"
+   },
+   {
+    "name": "한국경제",
+    "url": "https://www.hankyung.com/article/2026120234057"
+   },
+   {
+    "name": "한국경제",
+    "url": "https://www.hankyung.com/article/202612023430i"
+   },
+   {
+    "name": "한국경제",
+    "url": "https://www.hankyung.com/article/202612023476i"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://content-media.investing.com/trkd-images/LYNXMPEMB04CV_L.jpg",
+    "source": "Investing.com(Reuters)"
+   },
+   {
+    "url": "https://images.wsj.net/im-08154665",
+    "source": "WSJ"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① '오마하의 현인'이 떠났음 😢 ② 60년간 연 20%, 투자의 전설이 졌음 😢 ③ 버핏이 마지막까지 강조한 단 하나의 규칙 👀",
+   "누적 수익률 수치가 기사마다 다름(한국경제 550만% / 610만%) → 본문은 '수백만 %'로 씀",
+   "연 20% 복리·멍거 60년 동행·금융위기 투자 내용은 한국경제 기획 기사 제목 기준. WSJ는 유료 기사라 제목·요약만 참고",
+   "버크셔 주가 반응은 오늘 밤 미국장에서 확인 필요",
+   "인용 명언은 기사(Investing.com·한국경제)에 실린 표현을 우리말로 옮긴 것"
+  ],
+  "videos": [],
+  "status": "draft"
+ },
+ {
+  "id": "20261202-0930-2",
+  "createdAt": "2026-12-02T00:30:00.000Z",
+  "date": "2026-12-02",
+  "slot": "09시",
+  "category": "국내 증시",
+  "topic": "코스피 5,383.17(+1.87%) 출발·장 초반 2%대 13거래일 만에 5,400 회복(장중), 5거래일 연속 상승, 삼성전자 3%·SK하이닉스 5%↑(장중) — 美 필라델피아 반도체 +4.71% 영향, 美10년물 5.054%는 부담",
+  "imageTitle": "코스피 5400 다시 뚫었다",
+  "imageHighlight": "5400",
+  "imageData": "코스피 5,383.17 출발(+1.87%) · 장 초반 5,400 돌파",
+  "body": "반도체가 끌고 코스피가 다시 5400 위로 올라섰음 🔥\n\n1) 코스피 오늘 98.59p(1.87%) 오른 5,383.17로 출발, 장 초반 2%대 오르며 13거래일 만에 5,400선 위로 올라섰음(장중)\n2) 5거래일 연속 상승 흐름. 코스닥도 1.21% 오른 740.56으로 출발\n3) 장 초반 삼성전자 3%대, SK하이닉스 5%대 상승(장중). SK하이닉스는 130만원대를 되찾았다는 보도\n4) 배경은 밤사이 미국 반도체. 필라델피아 반도체지수 하루 +4.71%, 나스닥 +1.31%로 3일째 상승\n5) 어제 코스피는 1.21% 오른 5,284.58로 마감, 외국인 3거래일 연속 순매수였음\n\n필라델피아 반도체지수가 뭐냐면!\n→ 엔비디아·AMD·마이크론 같은 미국 반도체 대표주를 묶은 지수. 이게 크게 오르면 다음 날 삼성·하이닉스가 따라 움직이는 경우가 많음\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 국내 증시는 결국 반도체와 외국인 수급 싸움. 외국인이 계속 사느냐가 반등 폭을 정함\n→ 단, 미국 10년물 금리가 5.054%로 다시 5%를 넘었고 이달 연준 금리 인상 경계도 커지는 중. 국내 10년 국채선물도 급락 출발했음\n\n개미일수록 갭 상승 첫 30분에 따라붙기보다, 마감까지 5,400을 지키는지 확인하고 나눠서 대응하는 게 안정적일 듯\n\n📌 투자 권유 아님, 투자 판단과 책임은 본인에게 있어요",
+  "sources": [
+   {
+    "name": "파이낸셜뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PLVZnc09nTkROS1dyWmMwclpzckt0THAxdlJTUGp1QUpsUnBVcTV3Q3R4QmtSRVp6dFA4OGxna09YY3pLYVVsdzJaTDBxRVJNRjBITC0yeUN"
+   },
+   {
+    "name": "한국경제",
+    "url": "https://www.hankyung.com/article/2026120235506"
+   },
+   {
+    "name": "뉴시스",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JdEE0ZFZVNklhMXVkVG5IVnZKSFhSNnlPMHl2c1pxQzh5VnhjRVAzX01sMldYcDh6c1ZkeUxNQ05pY1k0VkZGOFhDNUlNOGFNaVZzMDlyd2V"
+   },
+   {
+    "name": "서울신문",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1sbm5ReUoyZXQ0UTMwQlBCWUVSWjY1OXJwVHZ5ZF9RMnczMldNcU5HcHNhd0ZGdEh0UTExX1ZwV2ZqMnZWZlgyUHZZU2RCcFhfQU9rRWNTX0N"
+   },
+   {
+    "name": "폴리뉴스",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NQmxGWmRCa2JvZ2lPRG1UVG5STkNMUnBNcUNMcEtkVFVVUFhzdXdlMEhtRFRXTW5FbXpYUUEyMDkxM0lsZjI1MG5YaDZWRUVfaGdtOUNoc3J"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://img.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202038900008_01_i_P2.jpg",
+    "source": "연합뉴스"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 반도체가 끌고 코스피가 다시 5400 위로 올라섰음 🔥 ② 13거래일 만에 5400, 이번엔 지킬 수 있을까? 👀 ③ 밤사이 美 반도체 4.7% 폭등, 오늘 아침 벌어진 일 🔥",
+   "장중 수치(5,400 돌파, 삼성전자 3%·SK하이닉스 5%)는 올리기 직전 최신 시세로 바꿀 것",
+   "SK하이닉스 '130만원대 회복'은 서울신문 단독 제목 → 단독 출처, 확인 필요",
+   "수집기 시세 표의 코스피 변동률(+7.50%)·코스닥(+3.21%)은 야후 전일 종가 오류로 보임. 기사 기준 어제 코스피 +1.21%(5,284.58) 마감으로 씀",
+   "국내 10년 국채선물 급락 출발은 KB Think 단독 보도"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
