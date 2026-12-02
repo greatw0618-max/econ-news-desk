@@ -1680,5 +1680,94 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261202-2130-1",
+  "createdAt": "2026-12-02T12:30:00.000Z",
+  "date": "2026-12-02",
+  "slot": "21시",
+  "category": "코인",
+  "topic": "[후속] 美 통화감독청(OCC) 트럼프 일가 연계 스테이블코인 USD1 디페깅(0.94달러) 조사 방침 — 의회 증언(Decrypt·Cointelegraph), USD1 공급량 한 달 새 14.7억달러(-38%) 감소한 24.2억달러(디파이라마·코인니스), WLFI의 BitGo 대신 직접 발행 추진·은행 인가도 의회 질의",
+  "imageTitle": "USD1, 금융당국 조사 받는다",
+  "imageHighlight": "조사",
+  "imageData": "USD1 공급량 24.2억$ (한 달 -38%) · 디페깅 저점 0.94$",
+  "body": "1달러짜리 코인이 0.94달러까지 떨어졌던 일, 결국 금융당국이 들여다보기로 함 👀\n\n1) 미국 통화감독청(OCC) 조너선 굴드 청장이 의회에서 트럼프 일가 연계 스테이블코인 USD1의 디페깅 문제를 '살펴보겠다'고 밝혔음\n2) USD1은 지난 주말 한때 0.94달러까지 밀렸음. 의원들은 발행사 월드리버티파이낸셜의 은행 인가 문제도 함께 따져 물었다고 함\n3) 디페깅이 뭐냐면! 1달러에 묶여 있어야 할 스테이블코인 가격이 그 고정 가격에서 벗어나는 것\n4) 돈도 빠지는 중. USD1 공급량이 한 달 새 14억7천만 달러(-38%) 줄어 24억2천만 달러가 됐고, 최근 일주일에만 15% 감소했음\n5) 월드리버티는 지금 BitGo가 맡고 있는 USD1 발행을 직접 가져오려는 중이라, 이번 조사 결과가 그 계획에도 영향을 줄 수 있음\n\n그래서 우리랑 무슨 상관이냐 ⭐\n스테이블코인은 코인 시장의 '현금' 역할임. 현금 역할을 하는 코인이 흔들리면 시장 전체 신뢰가 같이 흔들릴 수 있고, 미국 스테이블코인 규제가 어떻게 적용되는지 보여주는 첫 사례가 될 수도 있음\n\n스테이블코인도 '무조건 1달러'는 아님. 발행사와 담보 구조를 확인하고, 한 코인에 몰아두지 않는 게 안전할 듯\n\n📌 투자 권유가 아닌 정보 공유 목적의 글입니다. 투자 판단과 책임은 본인에게 있습니다.",
+  "sources": [
+   {
+    "name": "Decrypt",
+    "url": "https://decrypt.co/384406/occ-to-look-into-world-libertys-usd1-depeg-comptroller-tells-congress"
+   },
+   {
+    "name": "Cointelegraph",
+    "url": "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   },
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1177594"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://cdn.decrypt.co/wp-content/uploads/2025/10/jonathan-gould-office-of-the-comptroller-of-the-currency-occ-decrypt-style-gID_7.jpg",
+    "source": "Decrypt"
+   },
+   {
+    "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8TYXMZEPKM8C6KMMG8YBNJV/trump-and-stablecoin-coming-through.jpg",
+    "source": "Cointelegraph"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 1달러짜리 코인이 0.94달러까지 떨어졌던 일, 결국 금융당국이 들여다보기로 함 👀 ② 트럼프 스테이블코인, 이번엔 조사 대상 됐음 😱 ③ 한 달 새 38% 빠진 '1달러 코인' 무슨 일? 🔥",
+   "공급량 수치(24.2억달러, -38%, 주간 -15%)는 디파이라마 인용 코인니스 단독 출처",
+   "OCC 발언은 '살펴보겠다(look into)' 수준 — 공식 조사 착수로 과장하지 않기",
+   "BitGo 발행 이전 추진은 Cointelegraph 요약 기준, 해외 단독 보도(Cointelegraph)"
+  ],
+  "videos": [],
+  "status": "draft"
+ },
+ {
+  "id": "20261202-2130-2",
+  "createdAt": "2026-12-02T12:30:00.000Z",
+  "date": "2026-12-02",
+  "slot": "21시",
+  "category": "거시경제·금리",
+  "topic": "로이터 설문 '연준 이달 인상·내년 초 한 번 더' vs 월가 SOFR 옵션 27만 계약 '내년 침체 대비 금리인하' 베팅(BigGo·블루밍비트) — 올리고 나서 내린다? 美10년물 5.054%, 5년물 5.10% 확률 35%로 하루 새 25%p↑(코인리더스)",
+  "imageTitle": "금리, 올린 뒤 바로 내린다?",
+  "imageHighlight": "내린다",
+  "imageData": "美10년물 5.054% · 금리 하락 베팅 옵션 27만 계약",
+  "body": "연준이 이달 금리를 올린다는데, 월가 한쪽은 벌써 '내년 인하'에 돈을 걸고 있음 🤔\n\n1) 로이터 설문 결과, 연준이 이달 금리를 올리고 내년 초에 한 번 더 올릴 거라는 전망이 우세했음\n2) 그런데 반대쪽 베팅도 쌓이는 중. 미국 경기 침체에 대비해 '내년 금리 인하'에 거는 SOFR 옵션이 27만 계약 몰렸다고 함\n3) SOFR이 뭐냐면! 미국 단기 금리의 기준이 되는 금리. 이 금리가 떨어지는 쪽에 거는 옵션이 많다는 건 '내년엔 경기가 꺾여 금리를 내릴 것'이라고 보는 사람이 늘었다는 뜻\n4) 지금 금리 수준은 높음. 미국 10년물 국채금리는 5.054%로 5%를 넘었고, 예측시장에선 5년물 5.10% 도달 확률이 하루 새 25%p 뛴 35%가 됐다고 함\n\n그래서 우리랑 무슨 상관이냐 ⭐\n'더 올린다'와 '곧 내린다'가 동시에 베팅되고 있다는 건, 시장이 방향을 못 정했다는 뜻임. 이럴 땐 고용·물가 지표 하나에도 주식·코인·환율이 크게 흔들릴 수 있음\n\n개미일수록 금리 방향을 미리 맞히려 하기보다, 지표 발표 직후 급변동은 피하고 방향이 확인된 뒤 대응하는 게 안정적일 듯\n\n📌 투자 권유가 아닌 정보 공유 목적의 글입니다. 투자 판단과 책임은 본인에게 있습니다.",
+  "sources": [
+   {
+    "name": "Investing.com (Reuters 설문)",
+    "url": "https://www.investing.com/news/economy-news/fed-to-raise-interest-rates-this-month-and-again-early-next-year-reuters-poll-5061281"
+   },
+   {
+    "name": "BigGo Finance",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jMUlHWmtiV3BqQ040blFZYnh6Vi00ekZTOFlFS1dkR2dMM0FLMDJfcmJ2cjNZazN0WGgtSzQteUxzN29veUlGOU1wNVNFazVrWmZNa3IzaEdoYXgxbkpyYVVYZDA2RHZLREUyRUNDd2s4Q3Fhd2c?oc=5"
+   },
+   {
+    "name": "블루밍비트",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9UdUwtSVZkTUlnc0xTcGhqMlRTOExZeFppNlc1NXJiWGZFRngyT0xLcEp6Nm1SWS1MdnJBNzVjN2RFdjF0UVFJRF93elZEUS1H?oc=5"
+   },
+   {
+    "name": "코인리더스",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBfQUU5Q2FkU0hjRGJZT212NlZlWUtaM3NkekxfcFVyZ3ZiSHVmNTNwUWc4NnBtSlgzTW9TSmQyNlQ2QUhQZHF2X0hB?oc=5"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://content-media.investing.com/trkd-images/LYNXMPEMB114T_L.jpg",
+    "source": "Investing.com"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 연준이 이달 금리를 올린다는데, 월가 한쪽은 벌써 '내년 인하'에 돈을 걸고 있음 🤔 ② 금리 더 올린다 vs 곧 내린다, 월가가 갈렸음 🔥 ③ 침체 온다? 월가에 '금리인하 베팅' 27만 계약 👀",
+   "SOFR 옵션 27만 계약은 BigGo Finance 제목 기준 — 원문 확인 필요(본문 미확인)",
+   "로이터 설문 세부 수치(응답 비율·인상 폭)는 제목만 확인됨 — 본문 확인 전 숫자 추가 금지",
+   "5년물 5.10% 확률 35%는 예측시장 수치(코인리더스 단독)",
+   "12/01 21시 글(로이터 집계 내년 추가 인상)과 겹치지 않게 '인하 베팅' 대비를 중심으로 씀"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
