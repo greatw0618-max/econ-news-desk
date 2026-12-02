@@ -1314,5 +1314,101 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "13시",
+  "status": "draft",
+  "videos": [],
+  "id": "20261202-1330-1",
+  "createdAt": "2026-12-02T04:30:00.000Z",
+  "category": "거시경제·금리",
+  "topic": "엔/달러 160엔대 후반 4개월 만에 최고·달러 21개월 고점 부근, 日 재무상 \"필요시 단호한 조치\" 개입 경계, 日 10년물 2.72%(+5bp↑) / 달러인덱스 104.73·달러/원 1,325.7",
+  "imageTitle": "엔화 160엔 뚫렸다",
+  "imageHighlight": "160엔",
+  "imageData": "엔/달러 160엔대 후반 · 달러인덱스 104.73 · 日 10년물 2.72%",
+  "body": "엔화가 또 160엔을 넘었음 👀\n\n1) 오늘 도쿄 외환시장에서 엔/달러 환율이 달러당 160엔대 후반까지 올라감\n7월 하순 이후 4개월 만에 가장 높은 수준(=엔화 가치 4개월 만에 최저)이라고 함\n\n2) 해외에선 161엔 근처까지 밀렸다는 보도도 나왔고, 달러는 21개월 만의 고점 근처에서 버티는 중\n달러인덱스 104.73\n\n3) 일본 재무상은 바로 \"필요하면 단호한 조치\"라고 경고함\n시장은 이걸 '외환 개입' 예고로 받아들이는 분위기\n\n외환 개입이 뭐냐면!\n정부·중앙은행이 직접 시장에서 달러를 팔고 엔을 사서 환율을 끌어내리는 것\n160엔 언저리는 일본 당국이 넘으면 안 되는 선으로 여겨져 왔음\n\n4) 일본 국채 금리도 전 구간 올라서 10년물이 2.72%까지 뜀\n엔 약세를 막으려 일본도 금리를 더 올릴 수 있다는 베팅이 붙는 중\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 미국 10년물 5%대 + 엔 약세가 겹치면 '엔 캐리 트레이드'(싼 엔화 빌려 다른 자산 사는 것) 청산 얘기가 다시 나옴\n→ 실제로 개입이 나오거나 일본이 금리를 올리면 엔이 단숨에 튀면서 주식·코인 같은 위험자산이 같이 흔들릴 수 있음\n→ 원/달러는 1,325.7원으로 아직 조용하지만, 엔 급변동은 원화에도 바로 번지는 편\n\n개미일수록 환율 뉴스 하나에 바로 움직이기보다, 개입이 실제로 나오는지·시장이 어느 쪽으로 자리 잡는지 확인한 뒤 대응하는 게 안정적일 듯\n단, 개입은 예고 없이 밤사이 나오는 경우가 많아서 레버리지는 특히 조심\n\n팔로우해두면 이번 주 환율·금리 흐름 계속 정리해드림\n📌 투자 권유 아님, 판단과 책임은 본인에게",
+  "sources": [
+   {
+    "name": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261202077000073"
+   },
+   {
+    "name": "WSJ",
+    "url": "https://www.wsj.com/finance/currencies/yens-weakness-past-160-fuels-intervention-rate-hike-bets-23aaa925?mod=rss_markets_main"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/economy-news/dollar-holds-near-21month-high-yen-faces-rising-intervention-risk-5060214"
+   },
+   {
+    "name": "연합인포맥스",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LeGxJUENIdEF6NUZGWlA1QXJTZ2NvMm1FT3ZBMVNOTzZTaXRqNGZHQlE1aUx3dzV1Q0RqejlwcmdIWDJYRWZGaTBsWXZsdm1CQndHdUl1bzhHLTF0dTNmb1VVeTh2ME12b3doYVNTN0U?oc=5"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/economy-news/asian-stocks-bounce-while-dollar-climbs-on-hawkish-fed-bets-5060229"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://img.yna.co.kr/photo/cms/2022/06/10/37/PCM20220610000037990_P2.jpg",
+    "source": "연합뉴스"
+   },
+   {
+    "url": "https://images.wsj.net/im-48969544",
+    "source": "WSJ"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① \"엔화가 또 160엔을 넘었음 👀\" ② \"일본이 '단호한 조치' 꺼냈다 😱\" ③ \"엔화 4개월 만에 최저, 개입 나오나 🔥\"",
+   "엔/달러 정확한 수치(160엔대 후반, 161 근접)는 장중 값 — 올리기 직전 재확인",
+   "\"161엔 근접\"은 해외 단독 보도(BusinessToday Malaysia)",
+   "日 10년물 2.72%는 단독 출처(연합인포맥스)",
+   "\"160엔이 당국의 선\"은 WSJ 요약 표현 기반, 개입 여부는 미확정"
+  ]
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "13시",
+  "status": "draft",
+  "videos": [],
+  "id": "20261202-1330-2",
+  "createdAt": "2026-12-02T04:30:00.000Z",
+  "category": "코인",
+  "topic": "12/3부터 코인 해외 이전·거래소↔개인지갑 입출금은 등록 가상자산이전업자만 가능, 이전 내역 한국은행 통보, DAXA 외환전산망 중계기관 지정(사업자 26곳) — 같은 날 디지털자산기본법 공청회",
+  "imageTitle": "코인 해외 송금, 내일부터 보고",
+  "imageHighlight": "보고",
+  "imageData": "12/3 시행 · 등록 사업자만 · 사업자 26곳 한국은행 보고망 연결",
+  "body": "내일부터 코인 옮기는 규칙이 바뀜 🔥\n\n1) 12월 3일부터 코인을 해외로 옮기는 업무는 정부에 등록한 사업자만 할 수 있음\n거래소 ↔ 개인지갑 입출금도 이 등록 대상 업무에 들어감\n\n2) 이 업무를 하려면 전산설비·전문인력을 갖추고 재정경제부에 '가상자산이전업자'로 등록해야 함\n\n3) 등록 사업자는 거래 당사자에게 이전 내역을 요구하고, 이를 한국은행에 통보해야 함\n\n외환전산망이 뭐냐면!\n해외로 돈이 오가는 기록을 한국은행이 한곳에 모아 보는 시스템\n이제 국경 넘는 코인 이동도 여기에 잡히게 된다는 뜻\n\n4) 이를 위해 디지털자산거래소 공동협의체(DAXA)가 한국은행 외환전산망 중계기관으로 지정됐고, 가상자산사업자 26곳의 보고를 모아서 넘기는 역할을 맡음\n\n5) 같은 날(3일) 국회에선 디지털자산기본법 공청회도 열림\n코인 규제 이슈가 하루에 몰린 셈\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 해외 거래소나 개인지갑으로 코인을 보낼 때 내역 확인 절차가 붙는 구조로 바뀜\n→ 시행 초기엔 거래소별로 입출금 절차·안내가 달라질 수 있음\n→ 코인 이동이 외환 거래처럼 관리되기 시작했다는 점에서 제도권 편입의 한 단계\n\n개미일수록 시행 첫날 급하게 옮기기보다, 쓰는 거래소 공지부터 확인하고 소액으로 먼저 보내보는 게 안전할 듯\n\n📌 투자 권유 아님, 세부 절차는 이용 중인 거래소 공지 기준",
+  "sources": [
+   {
+    "name": "아이뉴스24",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5fbGg3YVVUUzNVWFJOTW9ZVmxNVEotbTBoNXJUTWxnc1l4SHZJTkZlbURuRHpjRkF0a2FuTXVqczNGWDMtZ3pDYVBVYw?oc=5"
+   },
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1177563"
+   },
+   {
+    "name": "한국경제",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZMHc3bEpFX3NzNU1JZzZEQnd0YUd1SEVhZHJmZDRzQ2dxako1MUc4ZXZzZGhxWEIwdnEwUzk4M3VNMTctVUF4SzFPNTJKSFd5V2VVSmYyOEQwQQ?oc=5"
+   },
+   {
+    "name": "뉴스1",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE55RHVIOHhQM1QzekpDbi14NVVKNkFTLV8xR0dfN0l5UlNIQlV4bGx4X1hqSXpnWVBDdlg1Y1hwMEQ5NGxtMGtRRXBOb0d2Y1ItdVJkT3NvcXlxUnV4MXJVN3FwWFZYQQ?oc=5"
+   },
+   {
+    "name": "인더스트리뉴스",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1XZlBKMzYyc0diVXl1ekU0UUItRHlDeGZrVGNSM1NzU1VxRktiNTkwWnc1N1cwS1pvNlBNZHBrV0h1dy0wN1pPZXlPeEY0M19vdU1YUzdHM2dMejBSNTdBTDh3bHlnOVdQMGZwXy1jMXZhdw?oc=5"
+   }
+  ],
+  "images": [],
+  "checks": [
+   "첫 줄 후보: ① \"내일부터 코인 옮기는 규칙이 바뀜 🔥\" ② \"개인지갑으로 코인 보내는 사람 주목 👀\" ③ \"코인 해외 이동, 이제 한국은행이 본다 😱\"",
+   "등록 요건·한국은행 통보 내용은 아이뉴스24 보도(코인니스 인용) 기반 — 시행령 원문 확인 권장",
+   "개인 이용자에게 실제로 어떤 정보를 요구하는지는 기사에 없음 — 본문에서 단정하지 않음",
+   "DAXA 사업자 26곳은 한국경제·인더스트리뉴스 기준"
+  ]
  }
 ]
