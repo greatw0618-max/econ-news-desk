@@ -2060,5 +2060,162 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261203-0730-1",
+  "createdAt": "2026-12-02T22:30:27.789Z",
+  "date": "2026-12-03",
+  "slot": "07시",
+  "category": "미국 증시",
+  "topic": "[후속] 뉴욕증시 혼조 마감 — 다우 51,257.32(+0.63%) 7거래일 연속↑ vs 나스닥 24,689.01(-0.45%)·S&P 7,401.26(-0.04%) 나흘 만에↓, 필라델피아 반도체 -2.59%·엔비디아 3%대↓, 반도체→금융·헬스케어 순환매, 세일즈포스 실적 부진 시간외 10%↓·스노우플레이크 매출 전망 호조↑",
+  "imageTitle": "AI 빠지고 다우만 웃었다",
+  "imageHighlight": "다우",
+  "imageData": "다우 51,257(+0.63%) · 나스닥 24,689(-0.45%) · 필라 반도체 -2.59%",
+  "body": "뉴욕증시, 같은 날 지수끼리 정반대로 움직였음 👀\n\n1) 다우는 51,257.32(+0.63%)로 7거래일 연속 상승 마감\n2) 반대로 나스닥 24,689.01(-0.45%), S&P 500 7,401.26(-0.04%)은 나흘 만에 하락\n3) 필라델피아 반도체지수 -2.59%, 엔비디아도 3%대 하락. 젠슨 황 의회 증언 부담이 하루 더 이어졌음\n4) 반도체에서 빠진 돈은 금융·헬스케어로 옮겨 감\n\n순환매가 뭐냐면!\n→ 많이 오른 업종을 팔고, 덜 오른 업종으로 돈이 갈아타는 것. 지수 전체는 크게 안 빠져도 업종별로 희비가 갈림\n\n5) 장 끝난 뒤엔 세일즈포스가 실적·매출 전망 부진으로 시간외에서 10%가량 급락, AI 성장 우려를 키웠음\n6) 반면 스노우플레이크는 이익은 기대에 못 미쳤지만 매출 전망이 좋아 시간외 상승\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 전날 美 반도체 급등 덕에 코스피가 5,348.86으로 마감했는데, 하루 만에 美 반도체가 다시 꺾였음. 오늘 삼성전자·SK하이닉스 출발이 흔들릴 수 있음\n→ 美 10년물 금리도 5.076%로 여전히 5% 위라 기술주엔 부담\n\n개미일수록 하루짜리 급등·급락을 따라다니기보다, 방향이 며칠 이어지는 게 확인된 뒤 대응하는 게 안정적일 듯\n\n📌 투자 권유가 아닌 정보 정리임. 투자 판단과 책임은 본인에게 있음",
+  "sources": [
+   {
+    "name": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261203010251072"
+   },
+   {
+    "name": "뉴스1",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAyWlA1YlRtZDVVUEN5VFBoVmJqQ1FkMWxyUS1MbUVnbVlmUHZ4U283SDJYcU5ncXU3dkRZNVNFQmRuM3NwbFljSDZ3ZUxJdDJ6R09ZSUtjb2xxQmVkYXFQSVFhZTB4S0U?oc=5"
+   },
+   {
+    "name": "머니투데이",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14Ql9mNnBBZ1YzOHFCeS1XYWVMZzFvZ1NFTzBZUVVTdS11QXA3YktmWFhmMzM4ZEJPZWlZU0lycmxxRUMxY29CTGc5c2FobU90TlRmTEdabnhSLTFmMzVjT3pEUjZNMDhq0gFuQVVfeXFMUEY5b3FZdXY0WDZVNkcwSVFlWTdRa2J4UmdUcTg4Wk1aYnRNRE05ckxzWVVGenNBWl96ZmJkbFBuMW4zdEQ3VlZvZFhkRF9MVUVLMTNWTmtlWldNbS1heU1KT2pFTFFBTUUxTGlaa2c?oc=5"
+   },
+   {
+    "name": "서울파이낸스",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fSzRhSHF2Zk5jZVV0RGR3WFFfZlZBX2hCZHhDMEg3NHNqUlhTME1lWWNOenk0Snp6dVhLaGdFblZWTnYwQnBkSjd5cUFsR1FJRVhrTnJVUS1DYjZYdk9vbEJDYVZ4YlVQUlE?oc=5"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html"
+   },
+   {
+    "name": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://img.yna.co.kr/photo/etc/gt/2026/12/03/PGT20261203005601009_P2.jpg",
+    "source": "연합뉴스"
+   },
+   {
+    "url": "https://images.mktw.net/im-69632231",
+    "source": "MarketWatch"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 뉴욕증시, 같은 날 지수끼리 정반대로 움직였음 👀 ② 다우는 7일 연속 올랐는데 나스닥은 왜 빠졌냐 🔥 ③ 어제 오른 반도체, 하루 만에 다시 꺾였음 😱",
+   "세일즈포스 -10%·스노우플레이크 상승은 시간외 수치(CNBC·MarketWatch·서울파이낸스). 오늘 정규장에서 바뀔 수 있음",
+   "코스피 전일 등락률은 시세 표(+2.45%)와 전날 기사 수치가 어긋나 종가 5,348.86만 씀. 올리기 전 거래소 종가·등락률 확인",
+   "엔비디아 하락폭은 기사마다 \"3%\"로 표기, 정확한 종가 등락률 확인"
+  ],
+  "videos": [],
+  "status": "draft"
+ },
+ {
+  "id": "20261203-0730-2",
+  "createdAt": "2026-12-02T22:30:27.789Z",
+  "date": "2026-12-03",
+  "slot": "07시",
+  "category": "코인",
+  "topic": "비트코인 59,228달러 6만 아래 수렴 — 크립토퀀트 수요 부진 지속 시 5만달러 경고(5.3만 지지선·美 현물 ETF 보유 올해 약 9만BTC 감소·코인베이스 프리미엄 86일 연속 마이너스), 12월에도 ETF 유출(블랙록 약 4억달러)·유출 40%는 베이시스 청산, CoinShares 인플레 완화 전까지 6~9만 박스권, 연준 12월 인상 우세 vs 피벗 시점이 열쇠 / 공포탐욕 12",
+  "imageTitle": "비트코인, 6만 아래서 멈칫",
+  "imageHighlight": "6만",
+  "imageData": "BTC 59,228달러(-0.66%) · 공포탐욕 12 · 美10년물 5.076%",
+  "body": "비트코인, 위로도 아래로도 못 가고 멈춰 있음 👀\n\n1) 비트코인 59,228달러(-0.66%). 새벽엔 59,000달러 아래까지 밀렸다가 다시 붙었음\n2) 코인 공포·탐욕 지수는 12, '극단적 공포' 그대로임\n3) 아래쪽 경고도 나왔음. 수요가 안 살아나면 5만 달러 부근까지 밀릴 수 있다는 분석이고, 주요 지지선으로는 5만3천 달러가 꼽힘\n4) 근거는 두 가지. 미국 현물 ETF 보유량이 올해 9만 BTC 가까이 줄었고, 코인베이스 프리미엄이 86일 연속 마이너스라는 것\n\n코인베이스 프리미엄이 뭐냐면!\n→ 미국 거래소 코인베이스 가격과 해외 거래소 가격의 차이. 마이너스가 길면 미국 쪽 사려는 힘이 약하다는 뜻임\n\n5) 12월 들어서도 ETF 자금 유출은 계속(블랙록 한 곳에서만 약 4억 달러). 단, 지난달 역대급 유출 중 40%가량은 헤지펀드 차익거래 정리라 '하락 베팅'은 아니라는 분석도 있음\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 결국 열쇠는 연준임. 美 10년물 금리 5.076%, 이달 금리 인상 전망이 우세한 상황이라 코인 같은 위험자산엔 부담\n→ 물가가 꺾여 연준 방향이 바뀌기 전까지는 6만~9만 달러 사이에서 맴돌 수 있다는 운용사 전망도 나왔음. 지금은 그 아래쪽 끝에 걸쳐 있는 셈\n\n개미일수록 박스권 한가운데서 방향을 미리 찍기보다, 지지선이나 위쪽 가격대를 실제로 벗어나는 게 확인된 뒤 대응하는 게 안정적일 듯. 단, 극단적 공포 구간은 위아래로 크게 흔들리니 레버리지는 특히 조심\n\n📌 투자 권유가 아닌 정보 정리임. 투자 판단과 책임은 본인에게 있음",
+  "sources": [
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1177675"
+   },
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1177673"
+   },
+   {
+    "name": "코인리더스",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBJMTJ4bWdCSGxnOERCeHVCYUh4STQ3ZVl6dWZKU2FVem9Id3Q0WXgzRVBhaUxlaktVVkZwYjE2SzZ6QnhQb2RKdVRR?oc=5"
+   },
+   {
+    "name": "코인리더스",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE52NGNMTzBNRElDOTZBYlVDMXR2ZVlGdVJndHgwSEdNNV92aE91Sm5lNjBMbllhY0FOb05fV0daOGJPOFdGMEdYUklB?oc=5"
+   },
+   {
+    "name": "Decrypt",
+    "url": "https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts"
+   },
+   {
+    "name": "Cointelegraph",
+    "url": "https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   },
+   {
+    "name": "코인리더스",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5RZDNRMWdDcUprZkNFbEcyNlNyTmtMTDJEYXlLSXVXeHN3UVdDNkh3N09hTXV4REh0ak5VTWZBMGxVTm1Wa244STFn?oc=5"
+   },
+   {
+    "name": "크립토tv (유튜브)",
+    "url": "https://www.youtube.com/watch?v=Nw9jzs8BAfw"
+   },
+   {
+    "name": "크립토 토마토 (유튜브)",
+    "url": "https://www.youtube.com/watch?v=_6Cofh5abQY"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8W8JBJVTSWG3SCYNATYSQGG/hi-bitcoin-copying-2022-almost-perfectly.png",
+    "source": "Cointelegraph"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 비트코인, 위로도 아래로도 못 가고 멈춰 있음 👀 ② 비트코인 6만 달러, 지금 딱 경계선에 걸렸음 🔥 ③ 5만 달러 얘기까지 나왔음 😱",
+   "5만 달러·5.3만 지지선·ETF 9만BTC 감소·코인베이스 프리미엄 86일은 크립토퀀트 분석(더블록 인용, 코인니스·코인리더스 보도)",
+   "6만~9만 달러 박스권은 CoinShares 전망, 해외 단독 보도(Cointelegraph)",
+   "ETF 유출 40% 베이시스 거래 청산은 해외 단독 보도(Decrypt, Glassnode·Bitfinex 추정)",
+   "블랙록 12월 약 4억 달러 유출은 코인리더스 단독 출처",
+   "유튜브 영상 2개는 자막 못 가져옴(이 PC 크롬 연결 확인 안 됨) → 제목·설명의 주제(연준 피벗, 비트코인 수렴·미결제약정)만 반영. 영상 속 수치는 쓰지 않음",
+   "코인 가격은 올리기 직전 다시 확인"
+  ],
+  "videos": [
+   "Nw9jzs8BAfw",
+   "_6Cofh5abQY"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "20261203-0730-3",
+  "createdAt": "2026-12-02T22:30:27.789Z",
+  "date": "2026-12-03",
+  "slot": "07시",
+  "category": "코인",
+  "topic": "[후속] 에이프코인(APE) 해킹 원인 무한 발행 공격 추정(블록에이드) — 에이프체인에서 1 APE로 약 2억6,800만 APE 발행 후 레이어제로 브릿지로 이더리움 예치분 약 987만달러 인출, APE 20%↓, 에이프코인 공식 입장 아직 없음 / 업비트·코인원·빗썸 입출금 중단",
+  "imageTitle": "APE 1개로 2억개 찍었다",
+  "imageHighlight": "2억개",
+  "imageData": "피해 추정 987만 달러 · APE 20%↓ · 국내 입출금 중단",
+  "body": "새벽에 입출금 막힌 APE, 원인 윤곽이 나왔음 😱\n\n1) 에이프코인(APE) 사고는 '무한 발행 공격'으로 추정된다는 보안업체 분석이 나왔음\n2) 해커가 에이프체인에서 1 APE로 약 2억6,800만 APE를 찍어냈다는 것\n3) 그다음 브릿지를 통해 이더리움 쪽에 맡겨져 있던 약 987만 달러어치 APE를 빼낸 걸로 추정됨\n4) APE는 이 여파로 20% 하락\n5) 업비트·코인원·빗썸 입출금은 일시 중단 상태, 에이프코인 측 공식 입장은 아직 없음\n\n무한 발행 공격이 뭐냐면!\n→ 코인을 만드는 장치의 허점을 노려 없는 코인을 마구 찍어내는 것. 가짜로 찍은 코인을 다리(브릿지) 건너편에 넘기면, 건너편에 맡겨 둔 진짜 코인이 빠져나감\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 브릿지 해킹은 코인 시장에서 반복되는 사고 유형임. 입출금이 막혀 있는 동안엔 국내 가격과 해외 가격이 따로 움직일 수 있음\n→ 피해 규모·보상 여부는 공식 발표가 나와야 확정\n\n개미일수록 사고 직후 '많이 빠졌다'는 이유만으로 들어가기보다, 공식 발표와 입출금 재개를 확인한 뒤 판단하는 게 안정적일 듯\n\n📌 투자 권유가 아닌 정보 정리임. 투자 판단과 책임은 본인에게 있음",
+  "sources": [
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1177676"
+   },
+   {
+    "name": "블루밍비트",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBFaWZkNmt0eGR0bFhTaWlNNWkweHlycWRoQkFXbkkzZmo3MHhlZ2pzcWE5YndySTlMa2hYRWlxZ1VWa3oyM1U0X1l2amZ1V2No?oc=5"
+   }
+  ],
+  "images": [],
+  "checks": [
+   "첫 줄 후보: ① 새벽에 입출금 막힌 APE, 원인 윤곽이 나왔음 😱 ② 코인 1개로 2억 개를 찍어냈다고? 👀 ③ APE 하루 새 20% 빠진 이유 🔥",
+   "2억6,800만 APE·987만 달러·APE 20% 하락은 단독 출처(코인니스, 블록에이드 분석 인용). 에이프코인 공식 발표 전이라 수치 바뀔 수 있음",
+   "빗썸 입출금 중단은 05시 회차 기사 기준, 재개 여부 확인",
+   "05시 회차 글(약 1.38억 APE 연관)과 수치가 다름 — 분석 주체가 달라 생긴 차이일 수 있음, 올리기 전 최신 발표 확인"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
