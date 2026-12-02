@@ -1217,5 +1217,102 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261202-1130-1",
+  "createdAt": "2026-12-02T02:30:00.000Z",
+  "date": "2026-12-02",
+  "slot": "11시",
+  "category": "거시경제·금리",
+  "topic": "11월 소비자물가 2.7%·3개월 연속 2% 중후반, 근원물가 2.9%로 헤드라인 역전(석유류 두 자릿수·가공식품·외식), 美10년물 5% 재돌파와 겹쳐 국고채 금리 오름폭 확대·10년 국채선물 급락 출발",
+  "imageTitle": "근원물가가 더 올랐다",
+  "imageHighlight": "근원물가",
+  "imageData": "11월 소비자물가 2.7% · 근원물가 2.9% · 3개월 연속 2% 중후반",
+  "body": "물가에서 진짜 신경 쓰이는 숫자는 2.7%가 아니라 2.9%임 👀\n\n1) 11월 소비자물가 2.7% 상승\n3개월 연속 2% 중후반에서 안 내려오고 있음\n\n2) 범인은 석유류·가공식품·외식\n석유류는 두 자릿수 상승률이 이어지고, 가공식품·외식 물가도 계속 오르는 중이라고 함\n\n3) 더 눈에 띄는 건 근원물가 2.9%\n전체 물가(2.7%)보다 근원물가가 더 높아지는 '역전'이 나왔음\n\n근원물가가 뭐냐면!\n값이 크게 출렁이는 농산물·석유류를 뺀 물가임. 그래서 '물가의 바닥 체온'처럼 봄\n\n4) 같은 날 채권시장도 흔들렸음\n미국 10년물 국채금리 5.054%로 5% 재돌파 → 국내 10년 국채선물 급락 출발, 국고채 금리도 일제히 오름폭을 키웠음\n\n그래서 우리랑 무슨 상관이냐 ⭐\n유가 같은 일시적 요인이 아니라 바닥 물가가 올라가고 있다는 뜻이라, 금리가 쉽게 내려오기 어려운 재료로 읽힐 수 있음\n대출 이자 부담이 빨리 줄어들 거라 기대하긴 이르다는 얘기\n\n주식이 오르는 날일수록 금리 숫자도 같이 보자. 금리가 계속 뛰면 성장주 반등은 흔들리기 쉬우니, 한 번에 다 담기보다 나눠서 대응하는 게 안정적일 듯\n\n📌 투자 권유 아님. 투자 판단과 책임은 본인에게 있음",
+  "sources": [
+   {
+    "name": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261202023752002"
+   },
+   {
+    "name": "한국경제",
+    "url": "https://www.hankyung.com/article/2026120233647"
+   },
+   {
+    "name": "KB Think",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zcjZNb3VrVHZ6WXdzbHFZbnhQSExGNTd3ZG5JOHBkbmtZR3hwY0dIb2ZpLWRyMmhLN25YMVQ4eFdKMUl4SGd1YTNoY1AtLU1kVXE5VTdHUGphSkl4emlCaFBqbU5CMmJydjBjclVoeUNyQQ?oc=5"
+   },
+   {
+    "name": "연합인포맥스",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtVjNkeVlCWmxwRi1Fek1xY2hkZVEzWk01TGdHWU1oUUdmRUxFcWlWcU45OG5XcER5a0J2LUY1cEhHdDJjRGREa0dfM0h5RThXdzB6R3EtdlpjdDQwYXhiYk1OZHJJbXBjd2tvVUpKbGnSAXRBVV95cUxOSjcyUElFREE1NnNmUFhFWXp5TXVpT3JsR19IQ0lNRzVnRURSSDBwQVRJYmQ0Tmk5TDA4a1hkcVdsY3Zwck9NOHphZVV1OVJ3R3lBRmRnRTRoVWxaTGt6N3ZvMFFMeFRfdlNfYUptUy1oUnBXRQ?oc=5"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://img.yna.co.kr/photo/yna/YH/2026/11/26/PYH2026112615400001300_P2.jpg",
+    "source": "연합뉴스"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보 ① 물가에서 진짜 신경 쓰이는 숫자는 2.7%가 아니라 2.9%임 👀 ② 기름값 빼고 봐도 물가가 더 올랐음 😱 ③ 3개월째 2% 후반, 물가가 안 내려온다 🔥",
+   "전월 소비자물가·근원물가 수치는 수집 기사 제목·요약에 없어 본문에 넣지 않음 — 올리기 전 통계청 발표로 확인",
+   "석유류 상승률 구체 수치(두 자릿수)는 연합뉴스 요약 기준, 정확한 %는 원문 확인",
+   "국고채·국채선물 움직임은 장중 기사 기준(KB Think·연합인포맥스)"
+  ],
+  "videos": [],
+  "status": "draft"
+ },
+ {
+  "id": "20261202-1130-2",
+  "createdAt": "2026-12-02T02:30:00.000Z",
+  "date": "2026-12-02",
+  "slot": "11시",
+  "category": "코인",
+  "topic": "[후속] 디지털자산기본법 공청회(12/3) D-1 — 정부안 140개 조 중 111개 조(79%) 하위법령 위임·388회 과잉규제 지적(박성훈 의원, 연합뉴스 등), 인터넷기업협회 거래소 대주주 지분 20% 제한 공식 반대 '사실상 강제 매각'·위헌 소지, 공청회에 정부안 반대 전문가 참석",
+  "imageTitle": "코인법 공청회, 내일 격돌",
+  "imageHighlight": "격돌",
+  "imageData": "정부안 140개 조 중 111개 조 하위법령 위임 · 거래소 대주주 지분 20% 제한안",
+  "body": "내일 코인 규칙을 두고 국회에서 한판 붙음 🔥\n\n1) 내일(3일) 국회에서 디지털자산기본법 공청회가 열림\n정부안에 반대하는 전문가도 참석해서 치열한 공방이 예상된다고 함\n\n2) 첫 번째 쟁점: '세부 내용은 나중에 정함'\n정부안 본칙 140개 조 중 111개 조(79%)가 하위법령 위임이라는 지적이 나왔음\n대통령령 361회, 금융위 고시 27회, 합치면 388회\n\n하위법령 위임이 뭐냐면!\n법에는 큰 틀만 쓰고, 구체 기준은 나중에 정부가 시행령·고시로 정하게 넘기는 거임. 거래소 인가 요건, 주주 구성, 인가 취소 사유 같은 핵심도 여기 들어가 있다고 함\n\n3) 두 번째 쟁점: 거래소 대주주 지분 20% 제한\n인터넷기업협회가 공식 반대 입장을 냈음. '사실상 강제 매각 압박', '위헌 소지'라는 주장\n\n그래서 우리랑 무슨 상관이냐 ⭐\n지금 쓰는 거래소의 주인 구조와 영업 방식이 이 법으로 바뀔 수 있음\n기준이 시행령으로 미뤄지면 법이 통과돼도 '실제로 뭐가 바뀌는지'는 한참 뒤에야 확정됨\n\n규제 뉴스는 발표 직후 코인 가격이 크게 흔들리기 쉬우니, 헤드라인 하나에 급하게 움직이기보다 최종 내용이 확인된 뒤 대응하는 게 안정적일 듯\n단, 정부안은 아직 '추진' 단계라 공청회와 국회 논의에서 내용이 바뀔 수 있음\n\n📌 투자 권유 아님. 투자 판단과 책임은 본인에게 있음",
+  "sources": [
+   {
+    "name": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261202079900002"
+   },
+   {
+    "name": "아시아경제",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16NmhMT0U0SnEzV1FBZDkwNmV0eklZRXZBOE9lbmNJMDE5OFk2aVp1MHFpQVZsd1pobHZXN080MWtjUk5wdHMyRkI2NkItN28wcWFob3k4dHRUNDVveEFXRQ?oc=5"
+   },
+   {
+    "name": "뉴시스",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SZTJRX2ZlbF85VjZ0aEk5TmEwYXo2cXlSMW1yNEJ2b0lSaHVBcVhRcS1EUXphcEc4NXpJUFVCSTVSRzdIenp0aXJlUkxZNi1VQjJzQlQzVHBYbnJPTExhRdIBeEFVX3lxTE1qWmN0WGZoUG1peGlaWUhlWDI1SXo5aXNFellJbmpJT0pyZ0Fna19fdlEwT0VqTVBaVm51T1N6S1JKdUhKZkJOajg1d01laENnM2lORVFXX05yNGdTOHlfRjhyZXFjS1hReERmeXZOZWliQWZteDh6Vg?oc=5"
+   },
+   {
+    "name": "플래텀",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBHX21xNWI0aW1CaEZpRG4yN3oySGpRVUgxQjlIMkxla3RVeGZIMHRoTE14YmRhbTUweWhxWnE0WDdGUU1NMkZDRQ?oc=5"
+   },
+   {
+    "name": "파이낸셜뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95T0FCWHFOZVF1U2hFaU9BNUk5VlloVmxaUWpUNE9hc1daTWpFOV9mdDFfQl9td2xtYUxXU1YzM0V2cEVZTThrYzRnd0Z6UjA5cEZFLThXWXJjdw?oc=5"
+   },
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1177554"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://img.yna.co.kr/photo/yna/YH/2026/12/01/PYH2026120111420001300_P2.jpg",
+    "source": "연합뉴스"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보 ① 내일 코인 규칙을 두고 국회에서 한판 붙음 🔥 ② 코인법 79%가 '나중에 정함'이라고? 👀 ③ 거래소 주인이 바뀔 수도 있는 법, 내일 공청회 😱",
+   "'79%·388회'는 야당 의원(박성훈) 측 집계 — 정부 측 반론 여부 확인",
+   "인터넷기업협회 주장('강제 매각', '위헌 소지')은 업계 입장이므로 단정 표현 아님을 유지",
+   "공청회 일정(12/3)은 전일 연합뉴스 등 보도 기준 — 시간 확인",
+   "후속 글: 20261201-2010-3(코인 손실 이월공제·공청회 예고)과 겹치지 않게 쟁점 중심으로 씀"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
