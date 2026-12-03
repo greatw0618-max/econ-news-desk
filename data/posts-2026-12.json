@@ -2403,5 +2403,61 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261203-1330-1",
+  "createdAt": "2026-12-03T04:30:00.000Z",
+  "date": "2026-12-03",
+  "slot": "13시",
+  "category": "코인",
+  "topic": "디지털자산기본법 첫 공청회(12/3 정무위) — 거래소 대주주 지분 20% 제한 위헌·과잉규제 공방(코스포·강형구 교수·박성훈 의원 반대 vs 소유규제 필요론), 금융위 지배구조 갖추면 34% 허용 검토, 하위법령 위임 388건·시행령 초안 없음, 정무위원장 초안 요구",
+  "imageTitle": "거래소 지분 20% 제한, 위헌?",
+  "imageHighlight": "20%",
+  "imageData": "정부안 20% 상한 · 금융위 34% 허용 검토 · 하위법령 위임 388건",
+  "body": "업비트·빗썸 대주주, 지분 팔아야 할 수도 있음 👀\n\n1) 오늘(12/3) 국회 정무위원회에서 디지털자산기본법 첫 공청회가 열렸음\n2) 가장 뜨거운 쟁점은 '거래소 대주주 지분 20% 제한'\n3) 정부안대로 가면 가상자산 거래소 대주주는 지분을 20% 이하로 낮춰야 함\n\n지분 제한이 뭐냐면!\n→ 한 사람(회사)이 거래소를 너무 많이 소유하지 못하게 상한선을 두는 규제임\n\n4) 반대 측: 스타트업 업계(코스포)는 \"과잉 규제, 재검토해야\"\n5) 학계에서도 \"국가에 의한 적대적 M&A\"라는 비판이 나왔고, 일부 의원은 \"사유재산권 침해·국내 기업 역차별\"이라고 함\n6) 찬성 측: 거래소가 시장의 핵심 인프라인 만큼 소유 규제가 필요하다는 의견도 있어 공청회에서 찬반이 팽팽했음\n7) 금융위는 투명한 지배구조 등을 갖추면 34%까지 허용하는 방안을 검토한다고 함\n8) 또 하나의 문제: 법이 세부 내용을 시행령 등에 넘긴 게 388건인데 시행령 초안은 아직 없음 → 정무위원장이 \"심사가 어렵다\"며 금융위에 초안 제출을 요구했음\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 거래소 지배구조가 바뀌면 수수료·상장 정책·서비스가 달라질 수 있음\n→ 거래소 지분을 가진 상장사 주가에도 변수가 될 수 있음\n→ 아직 공청회 단계라 비율도 시행 시점도 확정된 게 아님\n\n정책 뉴스는 제목만 보고 바로 움직이기보다 법안 심사 결과가 나온 뒤 대응하는 게 안정적일 듯\n단, 관련 종목은 규제 뉴스마다 크게 출렁일 수 있으니 레버리지는 조심!\n\n📌 이 글은 정보 공유 목적이며 투자 권유가 아닙니다. 투자 판단과 책임은 본인에게 있습니다.",
+  "sources": [
+   {
+    "name": "조선일보",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQd0x2SVFKRTk5LVBnbTdfS1lDakxLT3hoamw5OFBaV3ZEcFlBNGYwM3ZyQnVhREhWZUFpOVowSm1qckh3ZVN2azF1czFBb21KdndUcmxBdDVYQVU2NlRJNWYxTXl0V3BXSkdIVHlweVRQbHBjQkRQWWNpdUFMVWhiYjhKWQ?oc=5"
+   },
+   {
+    "name": "문화일보",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE56M3FGLXJkVUI3cWpYVWFEaEFTM2N0d3llb2FmNlE0QzRmdVZ4c010T3VyZzZiUGZzRnViMS1jR1BPSFdTTmpCMFRyaVlwSU1T?oc=5"
+   },
+   {
+    "name": "파이낸셜투데이",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GdjVtcFJENmxySFREQ2ZjUUlKeWJWeWZFZDhvS0EtemRneXVaTVFEWWsyd0UzejBkckVxMmtSc0dDTksyWVJuc1Yydnl3R2FoYXhFbDZZZ3p4TGdKSXZZWnhEX2l0UkxXYXfSAW5BVV95cUxQZHB2VnBJa25IaWcxVmxpSll0N1VRVFpsYmRyNndPLUxuMjNlRG91QmRNSEVLajc1V2xwY0ZIQ1NaczloRVVuZnVta0FtYlZWSE9rMnh2NHVlUjdlVWVuSHdfWWRIV0NRdFdiM2xhdw?oc=5"
+   },
+   {
+    "name": "아시아경제",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85eHk5TmJlbXEzN005Z2U4b185ejBpeEZrd2lTLWlFZE9uVm9qVjhqVzFlMUdRRlI4ZGxzUWUxWTBYT2xUUnVheDY1dmdZUkZna01YbHBhUTZqZWZzOG56WA?oc=5"
+   },
+   {
+    "name": "디지털애셋",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1uTlB4VW9GMlZFV0hBSnh4MjMtcGhDLXlKc1NMYXVlaDlQOHY0Yms0XzBmVWlqSU9XeU1zTlg2bXYtSG93dXpiRkJmWTdWT3AzcVF0UHFzYTFHVVVScGhMU3g5NkV2bkJRUDJVWGF3RVBGQQ?oc=5"
+   },
+   {
+    "name": "뉴스1",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXWE1ITHUxZGFvMUFpQURzbEhOSnc3X2JRZlNxMEhadkFYcWFUSFl0RGRfZzBMcE15YzdrTGtYT1M1V09QOTJYalZfNkVFU1lSZjRFVmtOLW03V1RoV01jcGM1ZTBNdw?oc=5"
+   },
+   {
+    "name": "뉴스1",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAtV0NqdTctNW9TM0FJR1Bjd2x4dFl0MU5XN1VIU2JrTVplWDZPQ3hmR2pNSjRNelNxa2pNbU9Bbk1nUVFjdzBGc1REc2VLeENBbmRYbXBHRmlvLTJmYmhGOXBLd0lhdw?oc=5"
+   },
+   {
+    "name": "이데일리",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQWNiWTBlNm1KLUsyLWMtUDBMdU05UFpzTFdfY3N0bEt5bUtZNW5haGN5RElYV21MZEZWbktNandmWHFSODdYZlZzRzFBVVBkNUg5ckhMNVZBYkxVX0hfMlptYTFjcFViZWp1ZVQ0MDJLUllGUnZkNXNzQlh2bkk5SA?oc=5"
+   }
+  ],
+  "images": [],
+  "checks": [
+   "첫 줄 후보: ① 업비트·빗썸 대주주, 지분 팔아야 할 수도 있음 👀 ② 코인 거래소 주인, 20%까지만 가질 수 있다? 🔥 ③ 국회에서 \"위헌\" 소리까지 나온 코인 법 😱",
+   "\"정부안대로 가면 대주주가 20% 이하로 낮춰야 함\" — 기사 제목 기준 요약. 유예기간·적용 대상(업비트·빗썸 등 구체 거래소) 기사 본문으로 확인 필요",
+   "금융위 34% 허용 검토는 디지털애셋 단독 보도(제목 기준), 다른 매체로 확인 필요",
+   "찬성 측(\"소유규제 필요\") 발언자는 뉴스핌·아시아경제 본문으로 확인",
+   "거래소 지분 보유 상장사 언급은 일반론, 특정 종목명 넣지 않음"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
