@@ -2695,5 +2695,81 @@
    "qKaFuHmgtVE"
   ],
   "status": "draft"
+ },
+ {
+  "id": "20261203-1930-1",
+  "createdAt": "2026-12-03T10:30:00.000Z",
+  "date": "2026-12-03",
+  "slot": "19시",
+  "category": "코인",
+  "topic": "[후속] 비트코인 53,480달러(-9.15%) 2년 만의 최저(WSJ) — NSA 양자내성암호 전환 권고·빅테크 8곳 공동성명 → 1시간 9.43억·24시간 17.55억달러 강제청산, 사토시 시절 지갑 50BTC씩 이동(CoinDesk), 암호학자 '암호 붕괴 근거 없음' / 김프 5%대·공포탐욕 13",
+  "imageTitle": "비트코인, 양자 공포에 9% 폭락",
+  "imageHighlight": "9% 폭락",
+  "imageData": "BTC 53,480달러 (-9.15%, 19:27 기준) · 24시간 청산 17.55억달러 · 공포탐욕 13",
+  "body": "비트코인이 하루 만에 9% 넘게 빠졌음. 이번엔 금리가 아니라 '암호'가 이유였음 😱\n\n1) 비트코인 53,480달러(19시 27분 기준), 24시간 전보다 -9.15%\n오후 3시대 57,000달러가 깨진 뒤 저녁에 53,000달러 아래까지 밀렸음. 2024년 9월 이후 약 2년 만의 최저 수준이라고 함\n\n2) 방아쇠는 미국 국가안보국(NSA)의 암호 보안 경고\nAI로 찾아낸 암호 기술의 약점을 언급하며, 기관들에 '양자내성암호'로 빨리 옮기라고 권고했음\n\n양자내성암호가 뭐냐면!\n양자컴퓨터가 나와도 쉽게 못 푸는 새 방식의 암호임. 비트코인 지갑을 지키는 서명도 결국 '암호'라서 시장이 바로 반응한 것\n\n3) 아마존·애플·구글·마이크로소프트·오픈AI 등 빅테크 8곳도 공동성명으로 \"최대한 빨리 전환하자\"고 지지\n같은 날 미국 사이버보안주는 올랐고, 비트코인은 반대로 급락했음\n\n4) 공포에 레버리지가 겹쳤음\n1시간 동안 선물 포지션 9.43억달러, 24시간 기준 17.55억달러가 강제 청산됐음. 한 해외 거래소 선물에선 순간 50,679달러까지 찍혔다고 함\n\n5) 2009~2010년 '사토시 시절' 오래된 지갑들도 움직였음\n50 BTC씩 새 형식 주소로 옮겨졌는데, 판 게 아니라 양자 위협에 대비해 보관 방식을 바꾼 것이라는 해석이 많음\n\n6) 다만 \"지금 비트코인 암호가 뚫렸다\"는 뜻은 아님\n암호학자들은 근거 없는 과장이라고 반박했고, 업계에서도 \"현재 양자컴퓨터는 주요 블록체인 서명을 풀 수준이 아니다\"라는 입장. 솔라나 등은 양자내성암호 도입 일정을 앞당기는 중\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 국내 원화 시세는 비트코인 7,444만원(-6.43%), 이더리움 209만원(-5.98%). 김치 프리미엄이 5%대로 벌어져 국내가 해외보다 비싸게 거래되는 중\n→ 코인 공포·탐욕 지수 13 '극단적 공포'. 기술 이슈는 해결 일정이 나올 때까지 소식 하나에 크게 흔들릴 수 있음\n\n이렇게 뉴스 한 줄에 하루 9%씩 움직이는 장에서는 레버리지가 제일 위험함. 바닥 잡으려 하기보다 변동성이 진정되는 걸 확인하고, 들어가더라도 나눠서 대응하는 게 안정적일 듯\n\n📌 본 글은 정보 제공용이며 투자 권유가 아닙니다. 투자 판단과 책임은 본인에게 있습니다.",
+  "sources": [
+   {
+    "name": "WSJ",
+    "url": "https://www.wsj.com/finance/investing/bitcoin-sinks-below-56-000-as-cryptography-fears-grow-678bbc1c?mod=rss_markets_main"
+   },
+   {
+    "name": "CoinDesk",
+    "url": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto"
+   },
+   {
+    "name": "CoinDesk",
+    "url": "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+   },
+   {
+    "name": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories"
+   },
+   {
+    "name": "Decrypt",
+    "url": "https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography"
+   },
+   {
+    "name": "Cointelegraph",
+    "url": "https://cointelegraph.com/news/anthropic-google-microsoft-back-quantum-resistant-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   },
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1177765"
+   },
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1177762"
+   },
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1177761"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://cdn.sanity.io/images/s3y3vcno/production/7eadb20499330ccb64b6eca785d5b05a2b430e2d-1506x846.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "source": "CoinDesk"
+   },
+   {
+    "url": "https://cdn.decrypt.co/wp-content/uploads/2025/05/bitcoin-down-decrypt-style-gID_7.png",
+    "source": "Decrypt"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 비트코인이 하루 만에 9% 넘게 빠졌음. 이번엔 금리가 아니라 '암호'가 이유였음 😱 ② 미국 정부 경고 한 줄에 비트코인이 2년 만의 최저까지 밀렸음 👀 ③ 양자컴퓨터 얘기에 코인 시장에서 하루 17억달러가 날아갔음 🔥",
+   "BTC 53,480달러·-9.15%는 19:27 시세 기준. 실시간으로 크게 움직이므로 올리기 직전 가격 다시 확인",
+   "'2024년 9월 이후 약 2년 만의 최저'는 해외 단독 보도(WSJ, 본문 유료라 제목·요약 기준)",
+   "청산 규모: 1시간 9.43억·24시간 17.55억달러는 코인니스 단독 출처. CoinDesk는 '14억달러 이상'으로 보도해 집계 시점이 다름",
+   "데리비트 선물 50,679달러 순간 저점은 코인니스(애널리스트 인용) 단독 출처",
+   "사토시 시절 지갑 이동: CoinDesk는 4개 지갑 각 50BTC(200BTC), 코인니스는 한 채굴자 300BTC로 보도해 수치가 다름 → 본문은 '50 BTC씩'으로만 적음",
+   "김치 프리미엄은 시세 표 5.37%(19:27), 코인니스 18:53 기준 6.3% → '5%대'로 표기",
+   "NSA 경고의 구체 내용(어떤 암호가 영향받는지)은 기사마다 표현이 달라 단정하지 않음"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
