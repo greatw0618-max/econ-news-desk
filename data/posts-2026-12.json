@@ -2308,5 +2308,100 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261203-1130-1",
+  "createdAt": "2026-12-03T02:30:00.000Z",
+  "date": "2026-12-03",
+  "slot": "11시",
+  "category": "국내 증시",
+  "topic": "[후속] 코스피 5,484.58(+3.78%, 장중 11:07) 6거래일 연속↑·5,500 턱밑 — 엔비디아 3%↓·필라델피아 반도체 -2.59%에도 삼성전자·SK하이닉스 동반 상승, 외국인 5일째·기관 순매수, 코스닥 750.56(+2.57%), 신한증권 \"6,000 회복 여부가 반등 지속의 기준\"",
+  "imageTitle": "코스피 5500 턱밑",
+  "imageHighlight": "5500",
+  "imageData": "코스피 5,484.58 (+3.78%, 장중) · 코스닥 750.56 (+2.57%) · 6거래일 연속 상승",
+  "body": "엔비디아가 3% 빠졌는데 코스피는 4% 가까이 뛰었음 🔥\n\n1) 코스피 5,484.58, 전날보다 +3.78% (장중, 11시 기준)\n6거래일 연속 상승이고, 어제 반납했던 5,400선도 다시 넘어서 5,500 바로 앞까지 옴\n\n2) 코스닥도 750.56 (+2.57%, 장중)으로 같이 강세\n\n3) 이상한 건 밤사이 미국 분위기\n필라델피아 반도체 지수 -2.59%, 엔비디아도 3%대 하락\n젠슨 황 청문회 후폭풍이 이어졌는데도 삼성전자·SK하이닉스는 오히려 같이 올랐음\n\n4) 수급은 외국인 5거래일째 순매수에 기관까지 사는 중\n어제는 개인·기관이 팔고 외국인 혼자 샀는데, 오늘은 기관이 합류한 게 차이임\n\n5) 원화도 강해짐\n달러/원 1,319.3원 (-8.2원), 원화가 강하면 외국인 입장에서 환차익까지 기대할 수 있어서 매수에 우호적임\n\n6) 증권가에선 \"지금 반등이 진짜 상승장으로 갈지, 하락장 속 반짝 반등(베어마켓 랠리)일지는 6,000선 회복 여부에 달렸다\"는 분석도 나옴\n\n그래서 우리랑 무슨 상관이냐 ⭐\n미국 반도체가 흔들려도 한국 반도체가 따로 가는 '디커플링'이 이틀째 시험 중\n다만 어제도 장중 3% 오르다 오후에 상승폭을 거의 반납했음\n오늘 마감까지 이 상승을 지키는지가 진짜 체력 테스트임\n\n개미 입장에선 장중 급등에 따라붙기보다, 종가 기준으로 5,400~5,500대가 지켜지는지 확인하고 나눠서 대응하는 게 안정적일 듯\n\n📌 투자 권유 아님, 판단과 책임은 본인에게",
+  "sources": [
+   {
+    "name": "한국경제",
+    "url": "https://www.hankyung.com/article/202612036823i"
+   },
+   {
+    "name": "글로벌이코노믹",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZnE2Z2hDZzlkU09CQko1VTVTTE9EYUE3RkVyT3dtaWRhS2EyR0ZvOHFHalI4cmdMbkM4ek1zOWpqOHQzcVlQNUhlUmRCS0Vzd1d6LVhyNHgxak9RUVI0ZzlycW1IQlhDN1FYbEZNT21NdXlfVC1lUGtTQzZIZjQwMHVEbVROTGpI?oc=5"
+   },
+   {
+    "name": "매일경제",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zUkt6Q01sTGFhVDJpd3lPNXlxcTlCazhFakRsaWFxN3B1ODdsSXpwTGJ0anNwUDZQajd3SWpKdHl6MnF5dHN1cEhqcXY5ZmlNNkE?oc=5"
+   },
+   {
+    "name": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261203030100008"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://img.yna.co.kr/photo/yna/YH/2026/12/02/PYH2026120216500001300_P2.jpg",
+    "source": "연합뉴스"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 엔비디아가 3% 빠졌는데 코스피는 4% 가까이 뛰었음 🔥 ② 코스피 5,500, 오늘 뚫을 수 있을까? 👀 ③ 미국 반도체는 빠졌는데 한국 반도체는 올랐음 😮",
+   "코스피·코스닥은 11:07 장중 수치 — 올리기 전 현재가·마감 여부 확인(어제처럼 오후 반납 가능)",
+   "외국인 5거래일 연속 순매수는 서울경제TV 기사 기준 — 최신 수급 확인",
+   "\"저점 대비 16% 반등\"은 위키리크스한국 단독 표현이라 본문에서 뺌",
+   "달러/원 1,319.3원은 야후 기준, 기사 시점과 몇 원 차이 가능"
+  ],
+  "videos": [],
+  "status": "draft"
+ },
+ {
+  "id": "20261203-1130-2",
+  "createdAt": "2026-12-03T02:30:00.000Z",
+  "date": "2026-12-03",
+  "slot": "11시",
+  "category": "코인",
+  "topic": "AI 암호 연구발 비트코인 양자공격 \"종말론\" 확산(WSJ·이데일리) vs 이론적 공격일 뿐 서명 해독 아님(Nasdaq/Motley Fool), 아담 백 \"NSA 양자 권고 새 위협 아님\", 비트코인 34% 양자공격 취약 분석(디지털애셋) / BTC 59,317달러·공포탐욕 10",
+  "imageTitle": "비트코인 종말론, 진짜일까",
+  "imageHighlight": "종말론",
+  "imageData": "BTC 59,317달러 (-0.51%) · 공포·탐욕 지수 10 (극단적 공포)",
+  "body": "AI가 비트코인 암호를 깰 수 있다? 비트코인 '종말론'이 돌고 있음 😱\n\n1) AI 기업 앤스로픽의 암호 연구 논문이 나온 뒤\n\"AI로 암호 연구가 빨라지면 코인이 쓰는 암호도 위험해질 수 있다\"는 걱정이 퍼졌음\n월스트리트저널(WSJ)도 코인·보안 업계 주요 인사들의 우려를 다뤘음\n\n2) 그런데 내용을 보면 결이 다름\n논문이 말한 건 '이론상 가능한 공격 방법'이지, 지금 비트코인 서명을 실제로 뚫는 방법은 아니라는 분석이 나왔음\n그래서 루머 자체는 금방 사그라들었음\n\n3) 양자내성 암호가 뭐냐면!\n앞으로 나올 양자컴퓨터로도 못 푸는 걸 목표로 만든 차세대 암호\n지금 비트코인은 이 방식이 아니라서 '언젠가 바꿔야 한다'는 숙제가 계속 따라다님\n\n4) 비트코인 초기 개발자 중 한 명인 아담 백은 \"미국 국가안보국(NSA)의 양자 관련 권고가 비트코인에 새로운 위협은 아니다\"라고 선을 그었음\n\n5) 다만 장기 숙제는 그대로임\n국내 한 매체 보도에선 전체 비트코인 중 34%가 양자 공격에 취약한 형태로 보관돼 있고, 대응 방식을 두고 네트워크가 갈라질 수도 있다는 분석까지 나왔음\n\n6) 타이밍이 안 좋았음\n비트코인 59,317달러로 6만달러 아래, 공포·탐욕 지수 10으로 '극단적 공포' 구간\n안 그래도 ETF 자금이 빠지는 중이라 이런 소식에 더 예민하게 반응함\n\n그래서 우리랑 무슨 상관이냐 ⭐\n당장 비트코인이 해킹된다는 얘기는 아님\n하지만 공포 구간에선 '종말론' 같은 헤드라인이 가격을 흔드는 재료로 쓰이기 쉬움\n진짜 변수는 양자 대응 업그레이드를 개발자들이 언제, 어떻게 합의하느냐임\n\n개미 입장에선 무서운 제목 하나에 바로 던지거나 줍기보다, 사실 확인이 된 뒤 움직이는 게 안정적일 듯\n단, 극단적 공포 구간은 변동성이 커서 레버리지는 특히 조심\n\n📌 투자 권유 아님, 판단과 책임은 본인에게",
+  "sources": [
+   {
+    "name": "WSJ",
+    "url": "https://www.wsj.com/cio-journal/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609?mod=rss_markets_main"
+   },
+   {
+    "name": "Nasdaq (Motley Fool)",
+    "url": "https://www.nasdaq.com/articles/ai-encryption-rumor-faded-fast-long-term-bitcoin-risk-didnt"
+   },
+   {
+    "name": "이데일리",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcnhRMDhYbnJfQURFMkxJYzFfd05iRFRjMl82aTdJTk9idmdEYk9xZHRURjBwdENPeXdSU2RkOGRKcE5NSGtsRWZsWGlLLUhFNmVIVXhxaVlrdG9LVWdZM0ljb0NrRm5zNlJpcjRDZFg1WDhad21QbExGU1dQRDJFRg?oc=5"
+   },
+   {
+    "name": "디지털애셋",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0tWC1TeEd4ZjQwd0Y0eDh1bEwxZ1FPNkJKUjlXb1BDWTFiT3VIeHRUVGlFOFFRYU5rVmlrLVBJSDZsOXlhYnY5dmFRa1RnWWRqU091OWhoZjNnMnRUd0lZTDFqZzBuZ0pHbDBGTXgzM1UyZw?oc=5"
+   },
+   {
+    "name": "BeInCrypto",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jcDRWMjI2ZzFadGcwbVJOcnFnZnNNc2duZVlIajFoV3dSUGdUbHkwbUVRV1NEcEQ2eTFFWFRrTVhYd3JsbTlob1M4MWdjR1VibDlGcWJTdUZlSHg2dWRJc09zbDBmbE80aFhFWVFwanRIR1E?oc=5"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://images.wsj.net/im-40669279",
+    "source": "WSJ"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① AI가 비트코인 암호를 깰 수 있다? 😱 ② 비트코인 종말론, 팩트체크 해봄 👀 ③ 공포지수 10인데 이번엔 양자 공포까지 🔥",
+   "WSJ 기사는 유료라 제목·요약 내용만 사용 — 해외 단독 보도(WSJ)",
+   "\"이론적 공격이지 서명 해독 아님\"은 해외 단독 보도(Nasdaq/Motley Fool) 요약 기준",
+   "\"비트코인 34% 양자공격 취약·네트워크 분열 가능성\"은 디지털애셋 단독 출처 — 원문 확인",
+   "아담 백 발언은 BeInCrypto 제목 기준 — 원문 확인",
+   "비트코인 59,317달러는 11:27 기준, 공포·탐욕 지수 10은 코인니스 09시 기준 — 올리기 전 현재값 확인"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
