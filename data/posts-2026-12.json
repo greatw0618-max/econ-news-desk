@@ -2998,5 +2998,107 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261204-0130-1",
+  "createdAt": "2026-12-03T16:30:00.000Z",
+  "date": "2026-12-04",
+  "slot": "01시",
+  "category": "미국 증시",
+  "topic": "[후속] 젠슨 황 상원 청문회 진행(12/3 밤 KST) — 엔비디아 칩 탑재 컴퓨터 밀수 가능성 인정 취지 발언(Investing.com), 워런 의원 '트럼프 엔비디아 지분은 부패 스캔들', 러트닉 상무장관 칩 조사 개입 CBS 보도 / 뉴욕증시 하락 출발 후 S&P 7,404(+0.04%, 장중)·나스닥 24,803(+0.47%, 장중)로 회복, 다우 -0.31%(장중)",
+  "imageTitle": "젠슨 황 청문회, 시장은 버텼다",
+  "imageHighlight": "버텼다",
+  "imageData": "S&P 500 7,404.38 (+0.04%, 장중) · 나스닥 24,803.90 (+0.47%, 장중) · 다우 -0.31% (장중)",
+  "body": "엔비디아 CEO가 미국 상원에 불려 나갔는데, 시장 반응이 의외임 👀\n\n1) 젠슨 황 엔비디아 CEO가 한국시간 어젯밤 미국 상원 청문회에 처음으로 공개 출석했음\n주제는 AI 칩 수출통제와 중국 문제\n\n2) 청문회에서 엔비디아 칩이 들어간 컴퓨터가 밀수됐을 가능성이 있다는 취지로 답했다고 함\n\n3) 같은 날 워런 상원의원은 트럼프 대통령의 엔비디아 지분 보유를 두고 \"큰 부패 스캔들\"이라고 비판했고\n러트닉 상무장관이 칩 관련 조사에 개입했다는 CBS 보도까지 나왔음\n\n4) 뉴욕증시는 엔비디아 약세 + 비트코인 급락發 보안 우려로 하락 출발했지만\nS&P500은 7,404(+0.04%, 장중), 나스닥은 24,803(+0.47%, 장중)으로 다시 올라옴\n다우만 -0.31%(장중)\n\n수출통제가 뭐냐면!\n미국 정부가 첨단 AI 칩을 중국 같은 특정 국가에 팔지 못하게 막는 규제임\n\n그래서 우리랑 무슨 상관이냐 ⭐\n엔비디아가 흔들리면 AI 반도체 공급망에 있는 삼성전자·SK하이닉스도 같이 출렁이는 경우가 많음\n이번 청문회는 '실적' 문제가 아니라 '규제·정치' 문제라서 결론이 나오기까지 뉴스가 계속 나올 수 있음\n\n개미 입장에선 청문회 같은 이벤트 당일엔 급변동이 크니, 하루 이틀 방향이 확인된 뒤 대응하는 게 안정적일 듯\n단, 오늘 밤 장 마감까지 남아 있어서 숫자는 바뀔 수 있음\n\n📌 투자 권유 아님, 투자 판단과 책임은 본인에게 있습니다",
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/nvidia-shares-slip-ahead-of-huang-appearance-before-senate-committee-5064148"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/senator-warren-calls-trump-ownership-of-nvidia-stock-huge-corruption-scandal-5065052"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/nvidia-faces-fresh-scrutiny-as-cbs-reports-lutnick-interference-in-chip-probes-5065046"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html"
+   },
+   {
+    "name": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261204000300009"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://content-media.investing.com/news/moved_LYNXNPEMAG1HA_L.jpg",
+    "source": "Investing.com"
+   },
+   {
+    "url": "https://img.yna.co.kr/photo/reuters/2026/12/03/PRU20261203299301009_P2.jpg",
+    "source": "연합뉴스"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 엔비디아 CEO가 미국 상원에 불려 나갔는데, 시장 반응이 의외임 👀 ② 젠슨 황 청문회, 주가는 어떻게 됐을까? 🔥 ③ '칩이 밀수됐을 수도' 엔비디아 CEO 입에서 나온 말 😱",
+   "청문회 진행 중(01:27 KST 기준) — 지수는 모두 장중 수치, 올리기 전 마감 수치로 바꿀 것",
+   "'칩 탑재 컴퓨터 밀수 가능성' 발언은 Investing.com 라이브 헤드라인 기준(해외 단독 보도, 본문 미확인) — 정확한 발언 확인 필요",
+   "러트닉 개입은 CBS 보도를 인용한 Investing.com 기사(해외 단독 보도)",
+   "필라델피아 반도체 +4.05%는 엔비디아 약세 보도와 맞지 않아 본문에서 뺌 — 시세 재확인 필요"
+  ],
+  "videos": [],
+  "status": "draft"
+ },
+ {
+  "id": "20261204-0130-2",
+  "createdAt": "2026-12-03T16:30:00.000Z",
+  "date": "2026-12-04",
+  "slot": "01시",
+  "category": "거시경제·금리",
+  "topic": "금 3,784달러(+2.84%, 장중) 2주 만의 최고·은 4%↑ vs 비트코인 54,333달러(-7.70%) — 양자·AI 암호 보안 우려에 '디지털 금' 대신 실물 금으로 안전자산 수요 이동(CNBC·WSJ), 美10년물 5.093%·달러인덱스 105.01에도 금 상승",
+  "imageTitle": "비트코인 빠질 때 금은 뛰었다",
+  "imageHighlight": "금",
+  "imageData": "금 3,784달러 (+2.84%, 장중) · 비트코인 54,333달러 (-7.70%)",
+  "body": "'디지털 금'이 무너지는 날, 진짜 금은 웃었음 🔥\n\n1) 금 가격이 3,784달러로 하루 새 +2.84%(장중) 올랐음\n약 2주 만의 최고 수준이고, 은도 4%가량 뛰었다고 함\n\n2) 같은 시간 비트코인은 54,333달러로 -7.70%\nAI 발전으로 지금의 암호 체계가 위험해질 수 있다는 경고가 나오면서 급락한 영향\n\n3) 해외 언론도 비트코인 안전성 우려가 투자자들을 금·은 쪽으로 이동시켰다고 분석했음\n\n4) 신기한 건 미국 10년물 금리 5.093%, 달러인덱스 105.01로 금리·달러가 모두 높은 상황인데도 금이 올랐다는 점\n\n'디지털 금'이 뭐냐면!\n비트코인은 발행량이 정해져 있어서 금처럼 가치 저장 수단이라고 불려 왔음\n그런데 이번엔 위기 때 돈이 비트코인이 아니라 진짜 금으로 갔음\n\n그래서 우리랑 무슨 상관이냐 ⭐\n보통 금리·달러가 오르면 금은 약해지는 편인데, 이번엔 '불안 심리'가 그걸 이겼음\n시장이 지금 얼마나 겁먹었는지 보여주는 신호로 볼 수 있음\n금요일(12/5) 미국 고용, 12/10 새벽 FOMC(미국 기준금리 결정) 결과에 따라 이 흐름이 바뀔 수도 있음\n\n개미 입장에선 하루에 3% 가까이 뛴 자산을 쫓아가기보단, 며칠 흐름을 보고 나눠서 대응하는 게 안정적일 듯\n\n📌 투자 권유 아님, 투자 판단과 책임은 본인에게 있습니다",
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html"
+   },
+   {
+    "name": "WSJ",
+    "url": "https://www.wsj.com/finance/commodities-futures/gold-stays-under-pressure-from-firm-dollar-higher-oil-f236f27c?mod=rss_markets_main"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/economy-news/gold-extends-gains-as-markets-brace-for-key-us-jobs-report-5063785"
+   },
+   {
+    "name": "NDTV Profit",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbGJGUUZzVkR2OFJUUEJ4T0Flb2IzODdLdGRmZ256aFUyNkg3Z2Y4YjVnNHpjRmxKQ0FmTUd5Zkpmd0ZocUZyNzRlYVNXQ2xIZTE0Ny03b3BodmdJRzZIRnMyVm5Pa2dNNzQ5ODlDSXgtVERpWF9qRVplVThRRzhkdm5fTUJJaGJsaGhVYmgtUGVTOFR3YloySUZfRlU2RWtLT3J2SFhxc29IVmVoQTVPYjF4S0h3bzhaLWMzbGRya0VKZ9IBygFBVV95cUxQbkJzUjQtU3N6dXpLTG9MaDl0VWlpTkhTTkVsVEVabXlKMHIxSXJNWUFGS2ZnX3U5SFY3cDRUT3dJbEJyRTJMNm1lOGxVclZLSDFLVTk1S1RnTzM1RTZmbmp5ZFFlZ1lqZW5kMXo5QXBoc09Ha3JGWmM5QVRMMWtZN29ydk1RQ2FFVDNLamVKSU5DdS1MTnI3ZXlvZDRzSzdFeV9TZTZuQWRlNjl5bDRFdHVhaWZaSktWejlzQTY2d2VzWUlLenZMcjZR?oc=5"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://content-media.investing.com/trkd-images/LYNXMPEMB202I_L.jpg",
+    "source": "Investing.com"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① '디지털 금'이 무너지는 날, 진짜 금은 웃었음 🔥 ② 비트코인 -7%, 그 돈은 어디로 갔을까? 👀 ③ 금리 5%인데 금이 3% 뛰었다? 😱",
+   "금·비트코인은 장중 수치(01:27 KST) — 올리기 전 재확인",
+   "은 4% 상승은 NDTV Profit 제목 기준(해외 단독 보도)",
+   "WSJ 기사는 유료 — 제목·요약 내용만 사용",
+   "비트코인 급락 자체는 직전 회차에 여러 번 다뤘으므로 금 쪽에 초점"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
