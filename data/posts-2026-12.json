@@ -2459,5 +2459,111 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261203-1530-1",
+  "createdAt": "2026-12-03T06:30:00.000Z",
+  "date": "2026-12-03",
+  "slot": "15시",
+  "category": "코인",
+  "topic": "[후속] 비트코인 57,000달러 붕괴(57,045달러, -4.32%) — 1시간 새 선물 4.27억달러 강제청산(24시간 7.05억), 연준 12월 0.5%p 인상설 재부상·트럼프미디어 2억달러 대출 담보 BTC 매각권 부여(CoinDesk), 메타플래닛 2,100 BTC 코인베이스 입금, BTC 현물 ETF는 11거래일 만 1.9억달러 순유입 / 공포탐욕 13",
+  "imageTitle": "비트코인 5.7만 붕괴, 1시간 청산 폭탄",
+  "imageHighlight": "청산 폭탄",
+  "imageData": "BTC 57,045달러 (-4.32%) · 1시간 청산 4.27억달러 · 공포탐욕 13",
+  "body": "오후 들어 비트코인이 또 한 칸 내려갔음 😱\n\n1) 비트코인 57,045달러, 하루 새 -4.32%\n오전까지 59,000달러대에서 버티다가 오후에 5만8천, 5만7천이 차례로 깨졌음. 이더리움도 1,600달러 아래로 밀렸다고 함\n\n2) 1시간 만에 선물 4.27억달러 강제 청산\n24시간 기준으로는 7.05억달러. 하락 때마다 레버리지 롱이 쌓였다가 한꺼번에 털리면서 낙폭을 키운 모습\n강제 청산이 뭐냐면! 빚 내서 산 포지션이 증거금보다 더 손실 나면 거래소가 자동으로 팔아버리는 것임\n\n3) 왜 하필 오늘?\n시장에서 연준이 이달 금리를 0.5%p 올릴 수도 있다는 얘기가 다시 나왔고, 트럼프미디어가 2억달러 대출 담보로 잡힌 비트코인을 대출기관이 팔 수 있게 해준 사실이 알려지면서 심리가 더 나빠졌다고 함\n\n4) 비트코인 매집 기업도 움직였음\n일본 상장사 메타플래닛이 2,100 BTC(약 1.2억달러)를 코인베이스로 옮겼음. 거래소 입금은 보통 매도 준비로 해석됨. 이 회사 평균 매입가는 9.6만달러대라고 함\n\n5) 그래도 ETF는 11거래일 만에 들어왔음\n미국 비트코인 현물 ETF로 하루 1.9억달러 순유입. 반면 이더리움 ETF는 12거래일째 빠져나가는 중\n\n그래서 우리랑 무슨 상관이냐 ⭐\n지금 하락은 '팔 사람이 많아서'보다 '레버리지가 털려서' 커지는 구간임. 이런 날은 몇 분 새 1~2%씩 위아래로 튀기 쉬움. 공포탐욕지수도 13, 극단적 공포 구간\n\n개미일수록 바닥 잡겠다고 레버리지 쓰지 말고, 청산 물량이 정리되고 방향이 확인된 뒤 나눠서 대응하는 게 안정적일 듯\n단, 12/10(목) 새벽 FOMC(미국 금리 결정) 전까지는 금리 뉴스 한 줄에 크게 흔들릴 수 있음\n\n📌 투자 권유 아님. 판단과 책임은 본인에게 있어요.",
+  "sources": [
+   {
+    "name": "CoinDesk",
+    "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces"
+   },
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1177722"
+   },
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1177720"
+   },
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1177721"
+   },
+   {
+    "name": "CoinDesk (트럼프미디어 대출)",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcm5GaFpDWXJBczBxOUVPMlFNZmVNVEkybmNXSWJ1eGZNczYyX0x4SjY3TUk1czd0aGctM0pUc3lOOW1wQTI0WXRVUkxiM0JGd1FtYVFVcUhQR2N6Nk9zX1V4ZVEyUHkyUTVoaTk0dzB2Q05hekpqTjl6Ylh2VUl1Vy1IUDF2QW9nYTZjeU45dlctd2o5Ri02aW9ucVVUSjZPcnB6SmdQNk5ULXdPNGxvNjByRk1meXZSS2ZFbDItVmpKVWNBSXBDS1o1RGNVSnA0cFE?oc=5"
+   },
+   {
+    "name": "블루밍비트",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zZHF5T0doNzMwdV9rYU9qMU82QzE3S2NxYkpyS2ZmNEtwNFV3ck4wbmpKbXNDTl93NXVyWVhtclpBQTlKRFVkYXMwYzJiQmtu?oc=5"
+   },
+   {
+    "name": "CBC뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0MU42NGtRRVFtcm5RcmJrdEluWGIyaDl4RUhRd1pqUl9MTzUySnBMVDI4QXRZNWpucGJoc2U5VnZyOEhZLXpZMVM3Y2MtdlMxM2tGZnpwcVk1b1ZnQmlOVUd1NkZ1dHNG?oc=5"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://cdn.sanity.io/images/s3y3vcno/production/7466ff63da4d649311766dcea617416522c0d5af-2183x1077.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "source": "CoinDesk"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 오후 들어 비트코인이 또 한 칸 내려갔음 😱 ② 1시간 만에 6천억원어치가 강제로 팔렸음 🔥 ③ 비트코인 5만7천, 오늘 오후에 무슨 일이? 👀",
+   "BTC 57,045달러·-4.32%는 15:27 시세 표 기준(장중). 올리기 전 현재가 확인",
+   "청산 4.27억달러·메타플래닛 2,100 BTC 입금은 코인니스 단독 출처",
+   "연준 0.5%p 인상설·트럼프미디어 BTC 매각권은 해외 단독 보도(CoinDesk)",
+   "이더리움 1,600달러 하회는 국내 기사(블록체인투데이·코인리더스) 기준, 시세 표는 원화만 있음",
+   "BTC ETF 1.9억달러 순유입·ETH ETF 12거래일 연속 유출은 블루밍비트·디지털애셋·코인니스 기준"
+  ],
+  "videos": [],
+  "status": "draft"
+ },
+ {
+  "id": "20261203-1530-2",
+  "createdAt": "2026-12-03T06:30:00.000Z",
+  "date": "2026-12-03",
+  "slot": "15시",
+  "category": "거시경제·금리",
+  "topic": "서울 아파트값 95주(2년8개월) 만에 주간 하락 전환 — 대출 규제·금리 인상 여파(쿠키뉴스·연합뉴스), 국토장관 '한 주 하락보다 한 채의 착공', 금리 세 차례 인상에 가계·기업 이자 부담 21조원↑(중앙일보)",
+  "imageTitle": "서울 아파트값, 95주 만에 꺾였다",
+  "imageHighlight": "꺾였다",
+  "imageData": "서울 아파트 주간 매매가 95주 만에 하락 전환 · 美10년물 5.076%",
+  "body": "서울 아파트값이 드디어 방향을 틀었음 👀\n\n1) 서울 아파트 주간 매매가격, 95주 만에 하락 전환\n상승 폭이 계속 줄어들다가 2년 8개월여 만에 처음으로 마이너스가 나왔음\n\n2) 원인으로는 대출 규제 + 금리 인상이 꼽힘\n대출 한도는 줄고, 이자는 올라가니 사려는 사람이 주춤해진 것\n\n3) 금리 얼마나 부담되냐면!\n금리를 세 차례 올린 뒤 가계·기업 이자 부담이 21조원 불어났다는 분석이 나왔음\n\n4) 정부 반응은 담담\n국토부 장관은 \"한 주의 하락보다 한 채의 착공을 보겠다\"며, 단기 가격보다 공급에 집중하겠다는 입장\n\n5) 앞으로가 관건\n이게 한 주짜리 숨 고르기인지, 추세적 하락의 시작인지는 금리와 대출 흐름에 달렸다는 게 시장 시각임\n\n그래서 우리랑 무슨 상관이냐 ⭐\n집값은 금리에 가장 늦게, 그러나 가장 크게 반응하는 자산임. 미국 10년물 금리가 5%를 넘는 고금리가 이어지고 있어서, 대출 끼고 집 사려는 사람에겐 가격보다 '이자 감당 가능 여부'가 먼저 봐야 할 숫자가 됐음\n\n한 주 하락만 보고 바닥·고점을 판단하기보다는, 몇 주간 흐름이 이어지는지 확인하고 움직이는 게 안전할 듯\n\n📌 투자 권유 아님. 판단과 책임은 본인에게 있어요.",
+  "sources": [
+   {
+    "name": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261203130800003"
+   },
+   {
+    "name": "연합뉴스 (국토장관)",
+    "url": "https://www.yna.co.kr/view/AKR20261203142500003"
+   },
+   {
+    "name": "쿠키뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SWm9iWVpEV3pFRmJPdFZoY0Q1dmtTUXZNT1loV2lTUkgybTNoZlV5M2tveHl3QXhkM2VMSnZIMVRNLURWYVk0T3BIM0JCQmFXSzVSMTRyazhTTVVUVFY2bmg0SQ?oc=5"
+   },
+   {
+    "name": "중앙일보",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjUXJXdy1BbkxUM3Ntd1ZwNUR0UUZoOHlfeXdaT0p1aDVod0t5Z2ZKMl9fZTBFNF9mZXY2V3BUaWV2Zk1kWmp2NFVtU0dESWhGbnQ1dEtB?oc=5"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://img.yna.co.kr/photo/yna/YH/2026/11/26/PYH2026112617460001300_P2.jpg",
+    "source": "연합뉴스"
+   },
+   {
+    "url": "https://img.yna.co.kr/etc/inner/KR/2026/12/03/AKR20261203142500003_01_i_P2.jpg",
+    "source": "연합뉴스"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 서울 아파트값이 드디어 방향을 틀었음 👀 ② 2년 8개월 만에 처음 보는 마이너스 😱 ③ 집값 하락 시작? 한 주짜리 숨 고르기? 🔥",
+   "주간 하락 폭(%)이 수집 기사 요약에 없음. 한국부동산원 주간 통계 원문으로 하락률 확인 후 데이터 카드에 넣을 것",
+   "'금리 세 차례 인상·이자 부담 21조원'은 중앙일보 단독 출처, 기간·주체(한은 인상 기준인지) 확인 필요",
+   "국토장관 발언은 연합뉴스 기준"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
