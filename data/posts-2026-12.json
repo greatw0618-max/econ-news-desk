@@ -4054,5 +4054,99 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261204-2330-1",
+  "createdAt": "2026-12-04T14:30:00.000Z",
+  "date": "2026-12-04",
+  "slot": "23시",
+  "category": "거시경제·금리",
+  "topic": "[후속] 美 11월 비농업 고용 -6,000명(예상 +9만 안팎) 쇼크·실업률 4.0%(예상 4.1%) — 美10년물 5.036%·달러인덱스 104.94 하락, 달러/원 1,318.2, 그래도 12/10 새벽 FOMC 인상 전망 우세(이데일리·블루밍비트)",
+  "imageTitle": "美 일자리, 오히려 줄었다",
+  "imageHighlight": "줄었다",
+  "imageData": "11월 비농업 고용 -6,000명 (예상 +9만 안팎) · 실업률 4.0%",
+  "body": "미국 일자리가 늘 줄 알았는데… 오히려 줄었음 😱\n\n1) 오늘 밤 10시 30분 발표된 미국 11월 고용(비농업 일자리)이 6,000명 감소로 나왔음\n2) 시장은 9만 명 안팎 증가를 예상했었는데 정반대 숫자가 나온 거임\n3) 대신 실업률은 4.0%로 예상(4.1%)보다 오히려 낮아졌음. 숫자끼리 방향이 엇갈림\n\n비농업 고용이 뭐냐면!\n농업을 뺀 민간·정부에서 한 달 동안 일자리가 얼마나 늘었는지 보여주는 숫자임. 연준이 금리 정할 때 제일 먼저 보는 지표 중 하나\n\n4) 발표 직후 미 국채금리와 달러가 같이 내려갔음. 미 10년물 5.036%(-0.040%p), 달러인덱스 104.94\n5) 금 선물도 낙폭을 줄였고, 달러/원은 1,318.2원까지 내려왔음\n6) 그런데 국내 언론들은 \"고용이 줄었어도 다음 주 연준 금리 인상 전망은 여전히 우세\"라고 전하고 있음. 실업률이 낮아진 게 변수\n\n그래서 우리랑 무슨 상관이냐 ⭐\n요즘 시장은 '연준이 금리를 더 올리냐'가 제일 큰 걱정이었음. 이번 숫자로 인상 속도가 느려질 수 있다는 기대와, 그래도 올린다는 전망이 동시에 나오는 중. 결국 12월 10일 새벽(한국시간) FOMC 결과가 진짜 방향을 정해줄 듯\n\n개미 입장에선 지표 발표 직후 출렁임에 바로 따라 들어가기보다, FOMC까지 확인하고 움직이는 게 안전할 듯\n\n📌 이 글은 정보 정리용이며 투자 권유가 아닙니다. 투자 판단과 책임은 본인에게 있어요.",
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/economy-news/us-economy-unexpectedly-shed-jobs-in-november-unemployment-rate-falls-to-40-5067429"
+   },
+   {
+    "name": "WSJ",
+    "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-decline-as-stock-markets-remain-jittery-employment-data-awaited-67afecc1?mod=rss_markets_main"
+   },
+   {
+    "name": "WSJ",
+    "url": "https://www.wsj.com/finance/currencies/yens-danger-zone-seen-at-162-163-per-dollar-cfa0a60b?mod=rss_markets_main"
+   },
+   {
+    "name": "이데일리",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTE9YTjM1M3l0c1JQS3hRQjhzVlQ5ZFJNamZGUnNfM2lJUXowWUJqc0I4Y0FIb2RDWkE2TTQ2Y3FsbTJFLXpQemVjTm9pbFNLWVJmejhnZE83QWJhdTJZNy11MjhoaDBJMWlfaTlUWEhkaXFkaUQ4VDhxdnB6R1JHQQ?oc=5"
+   },
+   {
+    "name": "블루밍비트",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE11WmhoQ2JFVG5VVDZyck9Ha05XazNsUEJMc0NEdXVEY3dPS0I1R0J6OHlGUWpVcy1KZkdwUVdfb1FOQVFickd0R05xY0xWOUJR?oc=5"
+   },
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1178033"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://content-media.investing.com/trkd-images/LYNXMPEMB3151_L.jpg",
+    "source": "Investing.com"
+   },
+   {
+    "url": "https://images.wsj.net/im-63308618",
+    "source": "WSJ"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 미국 일자리가 늘 줄 알았는데… 오히려 줄었음 😱 ② 예상 +9만, 실제 -6천… 미국 고용 쇼크 🔥 ③ 일자리는 줄었는데 실업률은 내려갔다? 👀",
+   "예상치가 매체마다 다름(CNBC 다우존스 8.6만, 코인니스 9.2만, 국내 기사 9만) → 본문은 \"9만 명 안팎\"으로 씀",
+   "미 10년물·달러인덱스·달러/원은 23시대 실시간 값(시세 표 기준), 올리기 전 다시 확인",
+   "FOMC 일정 12/8~9(미국시간), 결과 12/10 새벽(KST) — 기존 게시글 기준",
+   "\"인상 전망 여전히 우세\"는 국내 기사(이데일리·블루밍비트) 표현, 금리선물 확률 수치는 확인 못 함",
+   "17:30 게시글(고용 발표 예고)의 후속 글"
+  ],
+  "videos": [],
+  "status": "draft"
+ },
+ {
+  "id": "20261204-2330-2",
+  "createdAt": "2026-12-04T14:30:00.000Z",
+  "date": "2026-12-04",
+  "slot": "23시",
+  "category": "국내 증시",
+  "topic": "SK하이닉스, 美 뉴욕주 북부 450억달러 낸드 공장 계획 철회(Reuters 소식통·CNBC·한경 속보) — 트럼프 정부 미국 생산 확대·관세 압박 속, 같은 날 코스피 5,241.55(-5.01%)·코스닥 -5.92%",
+  "imageTitle": "SK하이닉스, 美 공장 접었다",
+  "imageHighlight": "접었다",
+  "imageData": "뉴욕주 낸드 공장 계획 450억 달러 철회 (로이터 소식통)",
+  "body": "SK하이닉스가 미국에 짓기로 했던 초대형 공장… 접었다는 보도 나왔음 👀\n\n1) 로이터가 소식통을 인용해 SK하이닉스가 미국 뉴욕주 북부에 추진하던 낸드 공장 계획을 철회했다고 보도했음\n2) 규모가 무려 450억 달러(약 60조 원 안팎)짜리 계획이었음\n3) 트럼프 정부가 \"미국에 공장 지어라, 아니면 관세\"라고 압박하는 상황에서 협의 중이던 건이라 눈길이 쏠림\n\n낸드가 뭐냐면!\n전원이 꺼져도 데이터가 남는 저장용 메모리임. SSD, 스마트폰 저장공간에 들어감. 요즘 AI 열풍의 주인공인 HBM(D램)과는 다른 제품\n\n4) 오늘 국내 증시는 이미 크게 흔들렸음. 코스피 5,241.55(-5.01%), 코스닥 711.39(-5.92%) 마감\n5) 오픈AI 성장 둔화 보도로 AI 투자 우려가 커지면서 반도체주가 직격탄을 맞은 날이었음\n6) 아직 회사의 공식 발표가 아니라 '소식통 인용 보도' 단계임\n\n그래서 우리랑 무슨 상관이냐 ⭐\nSK하이닉스는 개인 투자자가 많이 가진 대표 종목임. 대형 미국 투자를 접은 이유가 비용 부담인지, 관세 협상 변수인지에 따라 해석이 갈릴 수 있음. 관세 압박 이슈가 다시 불거질지도 지켜볼 부분\n\n개미일수록 보도 하나에 바로 반응하기보다, 회사 공식 입장과 다음 날 시장 반응을 확인한 뒤 대응하는 게 안정적일 듯\n\n📌 이 글은 정보 정리용이며 투자 권유가 아닙니다. 투자 판단과 책임은 본인에게 있어요.",
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/sk-hynix-drops-45-billion-factory-plan-in-upstate-new-york.html"
+   },
+   {
+    "name": "한국경제",
+    "url": "https://www.hankyung.com/article/2026120408677"
+   }
+  ],
+  "images": [],
+  "checks": [
+   "첫 줄 후보: ① SK하이닉스가 미국에 짓기로 했던 초대형 공장… 접었다는 보도 나왔음 👀 ② 60조짜리 미국 공장, 없던 일로? 😱 ③ 코스피 -5% 날, SK하이닉스에 또 하나의 뉴스 🔥",
+   "해외 단독 보도(Reuters, 소식통 인용) — 회사 공식 확인 전. 올리기 전 SK하이닉스 입장 확인",
+   "\"약 60조 원 안팎\"은 450억 달러 × 달러/원 1,318원 환산치(약 59조), 기사 표기 아님",
+   "철회 이유는 기사에 없음 → 본문에서 추측하지 않고 \"해석이 갈릴 수 있음\"으로만 씀",
+   "코스피·코스닥은 마감 수치(시세 표 기준)"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
