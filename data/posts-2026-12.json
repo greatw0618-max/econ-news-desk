@@ -3536,5 +3536,100 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261204-1130-1",
+  "createdAt": "2026-12-04T02:30:00.000Z",
+  "date": "2026-12-04",
+  "slot": "11시",
+  "category": "미국 증시",
+  "topic": "앤트로픽 12/21 나스닥100 편입 확정 — 11/19 상장 한 달여 만, 신규상장 '패스트 엔트리' 규정 적용, 패시브 펀드 매수 수요 약 16조원(연합뉴스), 시총 메타 제쳐(한경)",
+  "imageTitle": "상장 한 달 만에 나스닥100 직행",
+  "imageHighlight": "한 달",
+  "imageData": "앤트로픽 나스닥100 편입일 12/21 · 패시브 수요 약 16조원",
+  "body": "상장한 지 한 달밖에 안 된 회사가 나스닥100에 바로 들어감 👀\n\n1) 지난달 19일 나스닥에 상장한 AI 회사 앤트로픽이 12월 21일 나스닥100 지수에 편입된다고 함\n2) 보통은 상장 후 일정 기간이 지나야 들어가는데, 이번엔 신규 상장 대형주를 빨리 넣어 주는 '패스트 엔트리' 규정이 적용됐음\n3) 나스닥100이 뭐냐면! 나스닥 상장사 중 금융주를 뺀 시가총액 상위 100개를 묶은 지수임. QQQ 같은 대형 ETF가 이 지수를 그대로 따라감\n4) 그래서 편입되면 이 지수를 따라가는 펀드(패시브 펀드)들이 기계적으로 주식을 사야 함. 국내 보도 기준 그 수요가 약 16조원으로 추산됨\n5) 상장 뒤 주가가 크게 출렁였지만 시가총액은 메타를 넘어선 것으로 보도됐음\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 나스닥100 ETF를 갖고 있다면 12월 말부터 내 ETF 안에 앤트로픽이 새로 담기는 것\n→ 신규 편입 종목 비중만큼 기존 종목 비중은 조금씩 줄어드는 구조라, 편입일 전후로 대형 기술주 수급이 흔들릴 수 있음\n\n개미 입장에선 '편입 = 무조건 오른다'로 보기보다, 편입일 전후 리밸런싱 물량으로 변동성이 커질 수 있다는 정도로 보고 차분히 대응하는 게 안정적일 듯\n\n📌 투자 권유가 아닌 정보 공유 목적의 글입니다. 투자 판단과 책임은 본인에게 있습니다.",
+  "sources": [
+   {
+    "name": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261204069900009"
+   },
+   {
+    "name": "한국경제",
+    "url": "https://www.hankyung.com/article/202612049396i"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/anthropic-to-join-nasdaq100under-fast-entry-rule-a-month-after-record-ipo-5065945"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://img.yna.co.kr/photo/reuters/2026/11/26/PRU20261126023201009_P2.jpg",
+    "source": "연합뉴스"
+   },
+   {
+    "url": "https://content-media.investing.com/news/moved_LYNXMPEM9I0YO_L.jpg",
+    "source": "Investing.com"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 상장한 지 한 달밖에 안 된 회사가 나스닥100에 바로 들어감 👀 ② 내 나스닥100 ETF에 새 종목이 들어온다 🔥 ③ 16조원짜리 '자동 매수'가 예정돼 있음 👀",
+   "패시브 수요 '약 16조원'은 연합뉴스 제목 기준 추산치 — 원문에서 달러 기준·출처(증권사 등) 확인",
+   "'시총 메타 제침'은 한국경제 제목 기준 — 단독 출처, 원문 확인",
+   "편입일 12/21(현지 기준인지, 장 시작 기준인지) 확인. 12/21은 일요일이므로 '12/21 이전 거래일 리밸런싱 후 편입'인지 원문 확인",
+   "기존 종목 중 어떤 종목이 빠지는지 보도 없음 — 쓰지 않았음",
+   "작성자 소속 회사 관련 기사이므로 표현 중립성 재확인"
+  ],
+  "videos": [],
+  "status": "draft"
+ },
+ {
+  "id": "20261204-1130-2",
+  "createdAt": "2026-12-04T02:30:00.000Z",
+  "date": "2026-12-04",
+  "slot": "11시",
+  "category": "거시경제·금리",
+  "topic": "[후속] 원·엔 환율 820원대 19년 만에 최저(뉴시스) — 美日 재무 공조 확인에도 금리차로 엔화 매도 지속(연합뉴스), 달러 6주 연속 강세 전망(Investing.com)에도 원/달러 1,316.7원(11:27)으로 원화는 강세(수출 네고·외국인 매수)",
+  "imageTitle": "엔화 820원대, 19년 만에 최저",
+  "imageHighlight": "19년",
+  "imageData": "원·엔 820원대(100엔당) · 원/달러 1,316.7원(장중 11:27)",
+  "body": "100엔이 820원대까지 내려왔음 😱\n\n1) 원·엔 환율이 100엔당 820원대로 떨어지면서 19년 만에 가장 낮은 수준이 됐다고 함\n2) 어제 밤 미국·일본 재무 수장이 '과도한 환율 변동엔 단호히 대응'하자고 했지만, 시장은 엔화를 계속 팔고 있음\n3) 이유는 금리차! 미국은 금리를 더 올릴 수 있다는 전망이 나오는데 일본 금리는 여전히 낮아서, 돈이 엔화에서 달러로 빠져나가는 중\n4) 반대로 원화는 오히려 강해지는 중. 원/달러는 1,316.7원(장중)까지 내려왔음. 수출기업 달러 매도와 외국인 코스피 순매수가 겹친 영향\n5) 달러는 강하고(6주 연속 강세 흐름 전망), 원화도 강하고, 엔화만 약한 그림임\n\n원·엔 환율이 뭐냐면! 엔화 100엔을 사는 데 원화가 얼마 드는지임. 숫자가 낮을수록 엔화가 싸다는 뜻\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 일본 여행·엔화 환전은 19년 만에 가장 싼 구간\n→ 반대로 일본과 경쟁하는 자동차·기계 같은 수출 업종은 가격 경쟁에서 불리해질 수 있음\n→ 엔화 약세가 너무 빠르면 일본 정부가 시장에 직접 개입할 수 있어서, 그때는 하루 만에 크게 튈 수 있음\n\n단, 환전도 한 번에 다 하기보다 나눠서 하는 게 안정적일 듯. 개입 소식 하나에 방향이 바로 바뀔 수 있음\n\n📌 투자 권유가 아닌 정보 공유 목적의 글입니다. 투자 판단과 책임은 본인에게 있습니다.",
+  "sources": [
+   {
+    "name": "뉴시스",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5X1pldE9qNUl0ZUpTUWZZdnk1Y3h6YmVTaVNxTDV4clE0ZmVvYTRLYnk2aF9VWDNaYkVGUlNfZnBpNmxtLUpxdnRXNHgzQ1BneGNOdndOc19aQTZVZC00atIBeEFVX3lxTFBneHk5TjFBZmhNbExQbXhlY3ZwVjBTQWNKZjJhZnpYRGtJZlNwMDY2NnQ4cHRRZGUtTTVRcm5JLWE0Y0E0WWRkRldFZ3g1NVdPc2lMbFg2QnVORGtoYXpPV0RLcTdxYUNzeWVMTUM5ZDlxSC1GR0swSg?oc=5"
+   },
+   {
+    "name": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261204070400073"
+   },
+   {
+    "name": "뉴데일리 경제",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE40VmF6ZlptSEtfNEN6SWctTVUtMWRCX2dXZDJGZm00alNvNEt6Y1lDVHFqb0U4bmhvajBSSjEzLTFIX1FDcmNRMHFzN1RDQkwwSE9BVWRGR244R1JwdkZNTzV5TnJaU2ttSENGVTJkMjUtclRWQlFWWXlnNNIBgAFBVV95cUxOTjdyWVVhVFNTSmpQNV9sY25FUWQ1ZVBVSExtUzQzXzU5bmYwMWpEV0xyZEQ4dzFHd3g3eTd1SmsxNE9MSkRfTEliZ1l3RzdJdEhMdXY0MkhIeGZqVG5nUlV0M0hyOHIxVHB5Z2RQa3JBcVhDLXJlR3J1Vk9iWmtrZw?oc=5"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/economy-news/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow-5065973"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://img.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204070400073_01_i_P2.jpg",
+    "source": "연합뉴스"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 100엔이 820원대까지 내려왔음 😱 ② 일본 여행 갈 사람 주목, 엔화 19년 만에 최저 👀 ③ 달러도 원화도 강한데 엔화만 무너지는 중 🔥",
+   "원·엔 '820원대·19년 만에 최저'는 뉴시스 단독 출처 — 정확한 수치(예: 820.xx원)와 기준 시각 확인",
+   "원/달러 1,316.7원은 야후(KRW=X) 11:27 장중 값 — 기사 기준 서울환시 수치와 몇 원 차이 날 수 있음",
+   "'달러 6주 연속 강세'는 주간 마감 전 전망(Investing.com, 해외 단독 보도) — 금요일 마감 후 확정 여부 확인",
+   "어제 03:30 美日 회담 글과 겹치지 않게 '19년 최저' 숫자 중심으로 씀"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
