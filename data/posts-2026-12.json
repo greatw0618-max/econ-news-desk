@@ -3631,5 +3631,97 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261204-1330-1",
+  "createdAt": "2026-12-04T04:30:52.369Z",
+  "date": "2026-12-04",
+  "slot": "13시",
+  "category": "국내 증시",
+  "topic": "[후속] 코스피 7거래일 연속 상승 장중 마감 위기 — 오전 5,700선 문턱·SK하이닉스 시총 1,000조 탈환 후 12시께 하락 전환, 오픈AI 매출 목표 미달 소식에 AI 투자 우려 재점화(아시아 증시 동반 약세), 개인 매도·차익실현 / 코스피 5,362.54(-2.82%)·코스닥 726.17(-3.96%) 13:07 장중",
+  "imageTitle": "코스피 7연승, 점심에 꺾였다",
+  "imageHighlight": "꺾였다",
+  "imageData": "코스피 5,362.54 (-2.82%, 장중) · 코스닥 726.17 (-3.96%, 장중)",
+  "body": "오전엔 5,700 코앞이었던 코스피… 점심 지나고 분위기가 확 바뀌었음 😱\n\n1) 오늘 코스피는 반도체 강세로 1%대 상승 출발, 장중 5,600선을 넘어 5,700선 문턱까지 갔음\n2) SK하이닉스는 오전에 시가총액 1,000조원을 다시 넘기기도 했음\n3) 그런데 낮 12시 무렵 하락 전환 → 13시 기준 코스피 5,362.54(-2.82%, 장중), 코스닥 726.17(-3.96%, 장중)\n4) 계기는 오픈AI가 매출 목표에 못 미쳤다는 소식. 아시아 증시 전반에서 'AI 투자 과열' 걱정이 다시 살아났음\n5) 7거래일 연속 오르며 단기에 많이 뛴 만큼 차익실현 매물도 쏟아졌고, 개인 매도가 1조원 가까이 나왔다는 보도도 있음\n\nAI 투자 우려가 뭐냐면!\n→ 빅테크들이 AI에 엄청난 돈을 쏟는데, 정작 AI 회사 매출이 기대만큼 안 나오면 \"투자한 만큼 벌 수 있나?\" 의심이 커지는 것. 그러면 반도체 주문도 줄 수 있다는 걱정으로 번짐\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 최근 코스피 랠리의 중심이 삼성전자·SK하이닉스 같은 AI 반도체였음. AI 수익성 의심이 커지면 이 종목들이 가장 먼저 흔들릴 수 있음\n→ 오늘 밤엔 미국 11월 고용 발표, 다음 주(12/10 새벽)엔 FOMC까지 있어서 변동성이 이어질 수 있음\n\n개미일수록 하루 급등락을 따라 사고팔기보다, 마감 흐름과 고용 지표 결과까지 확인한 뒤 나눠서 대응하는 게 안정적일 듯\n\n📌 투자 권유 아님, 정보 공유 목적의 글임",
+  "sources": [
+   {
+    "name": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261204081851008"
+   },
+   {
+    "name": "머니투데이",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sN1lKN1g3TVpKcXFyLVZLdlc4UmFDNHl0UUpXb08yU1RwWTJBVmdDUERZbmtJUzhpWldyaHh0MXZuWU1qaDhPMHllcGFlYjE3WTNnTzRHZ1E3a0kwbHZjTnA0cW9hVS0w0gFuQVVfeXFMUFVidm5mbm8wUFBpZ0hlZEhhc3dKc1FMSmdKbHNTWHRyMHFMVDJsVnZYZXZIbDBNRVpTMm1fcEhrNGQ3VU5BOTFpWEtTd21NN25OTVRIUURWbWdQYWVtcWlQb2ZsYVUxU0N6R0F4TWc?oc=5"
+   },
+   {
+    "name": "Chosunbiz",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcVc0YndsVXJvcC00WEdPOEdidlF4Qnd2M2locHZsOGxHNEZTNG0wRmpIcEZPRnJXWmRZVXNLSzUweGhKdUhXZ0g0eWxuTXVRUXhYNmlsWnE1WlNJYWlWWnJCLURJVnFuTGs4S2FtR2lpTTR3RDVkVjNsYVNIY1dBT0ZuRXZyTXFl0gGcAUFVX3lxTE83em8yZFBBT29wT3ExdlcwY0JLR0RhaExVcFhXUUpZWllneHlsQTltZnhLbUdiSFY2NU1qZDBRdUxxZE85VzFHYTRWZjVKOWhwcVFVaUw4S1RCRUFydjE3UWZ0NU41Zm9la2RKVTRRYUZlUkpKRUwxbUtvTzBBNnF1cUIyRDhHXzA3dDgya2FvTm9wZnk4dHQwQ0t5Nw?oc=5"
+   },
+   {
+    "name": "뉴스1",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZYzlTalM1MmRkZGRNV3NFMkxLV3laQk9HM0lseG9wN0o3VDVrRktWY1VfWl80TjAtODJJMW51ZTJGcHllN0pNRWpmWHN5TFIwSGJsYThGUHRJdlE?oc=5"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/asian-stocks-slide-as-openai-revenue-shortfall-rekindles-ai-spending-fears-5066099"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://img.yna.co.kr/photo/yna/YH/2026/12/04/PYH2026120402790001300_P2.jpg",
+    "source": "연합뉴스"
+   },
+   {
+    "url": "https://content-media.investing.com/news/LYNXMPEC050CV_M.jpg",
+    "source": "Investing.com"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 오전엔 5,700 코앞이었던 코스피… 점심 지나고 분위기가 확 바뀌었음 😱 ② 7일 연속 오르던 코스피, 오늘은 반나절 만에 꺾였음 👀 ③ 오픈AI 소식 하나에 코스피가 3% 가까이 빠졌음 🔥",
+   "코스피·코스닥 수치는 13:07 장중 기준 → 올리기 전 마감(15:30) 수치로 바꿀 것",
+   "오픈AI '매출 목표 미달'의 구체 수치는 수집 기사에 없음(Investing.com 제목·국내 보도 제목 기준). 숫자는 쓰지 않음",
+   "개인 매도 규모: Chosunbiz '1조', 뉴데일리 '9,000억원'으로 시점별 엇갈림 → '1조원 가까이'로 표기",
+   "SK하이닉스 시총 1,000조 탈환은 오전 시황 기준(한국경제)",
+   "美 11월 고용 발표 시각(12/4 밤 22:30 KST) 확인"
+  ],
+  "videos": [],
+  "status": "draft"
+ },
+ {
+  "id": "20261204-1330-2",
+  "createdAt": "2026-12-04T04:30:52.369Z",
+  "date": "2026-12-04",
+  "slot": "13시",
+  "category": "코인",
+  "topic": "[후속] 메타플래닛 연내 10만 BTC·21만 BTC 목표 기한 철회, 최대 6,600 BTC(약 4억달러) 매도 가능성(CoinDesk·코인니스) — 보유 44,000 BTC·평단 96,639달러 vs BTC 51,955달러, 공개 지갑 공시 중단 / 공포탐욕 6",
+  "imageTitle": "10만 BTC 목표, 결국 접었다",
+  "imageHighlight": "접었다",
+  "imageData": "메타플래닛 보유 44,000 BTC · 평단 96,639달러 vs 현재 51,955달러",
+  "body": "비트코인을 사 모으던 회사가, 이제는 팔 수도 있다고 함 👀\n\n1) 일본 상장사 메타플래닛이 '연내 10만 BTC 확보' 목표를 철회했음\n2) 더 길게 잡았던 21만 BTC 목표도 달성 기한을 없앴다고 함\n3) 대신 보유분 중 최대 6,600 BTC(약 4억달러)를 팔아 현금 확보·자사주 매입 등에 쓸 수 있다고 함\n4) 최근 공시 기준 보유량은 44,000 BTC, 평균 매입단가는 96,639달러. 지금 비트코인 51,955달러와 비교하면 40%대 손실 구간\n5) 앞서 코인베이스 프라임에 2,100 BTC를 옮긴 데 이어, 공개 지갑 주소 공시도 중단하기로 함\n\n'비트코인 재무기업'이 뭐냐면!\n→ 회사 돈이나 주식·채권을 발행해 모은 돈으로 비트코인을 사서 쌓아 두는 상장사. 미국 스트래티지가 대표적이고, 메타플래닛은 일본판으로 불려 왔음\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 이런 회사들은 그동안 시장의 '꾸준한 매수 세력'이었음. 사는 쪽이 파는 쪽으로 돌아설 수 있다는 신호라 심리에 부담\n→ 양자 암호 공포로 코인 공포·탐욕 지수가 6(극단적 공포)까지 내려간 상황이라, 이런 소식에 더 예민하게 반응할 수 있음\n\n개미일수록 바닥을 맞히려 하기보다, 큰손 물량이 실제로 나오는지 확인하고 추세가 돌아선 뒤 움직이는 게 안정적일 듯. 단, 실제 매도 여부와 시점은 아직 확정 아님\n\n📌 투자 권유 아님, 정보 공유 목적의 글임",
+  "sources": [
+   {
+    "name": "CoinDesk",
+    "url": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target"
+   },
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1177952"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://cdn.sanity.io/images/s3y3vcno/production/ca2bce4dae5116a25566d49125e6287a980ee2e8-1900x1268.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "source": "CoinDesk"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 비트코인을 사 모으던 회사가, 이제는 팔 수도 있다고 함 👀 ② '10만 BTC 모으겠다'던 회사, 목표를 접었음 😱 ③ 평단 9만6천달러에 산 비트코인, 지금은 5만2천달러 🔥",
+   "6,600 BTC 매도는 '가능성' 단계(CoinDesk·언폴디드 경유 코인니스). 확정 표현 쓰지 말 것",
+   "보유 가치 표기 엇갈림: 23억달러(언폴디드) vs 25억달러(최근 공시) → 본문엔 BTC 개수만 씀",
+   "21만 BTC 목표 기한 철회는 해외 단독 보도(CoinDesk)",
+   "BTC 51,955달러(13:27 기준), 공포·탐욕 6 → 올리기 전 최신 시세 확인",
+   "40%대 손실은 평단 96,639달러 대비 단순 계산(약 -46%)"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
