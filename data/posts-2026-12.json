@@ -5118,5 +5118,116 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261206-0530-1",
+  "createdAt": "2026-12-05T20:29:10.610Z",
+  "date": "2026-12-06",
+  "slot": "05시",
+  "category": "코인",
+  "topic": "주말 비트코인 체크 3가지 — AI 암호 공포(오픈AI·앤트로픽 양자내성 표준 영향 없음), 초기 채굴 BTC 4.14억달러 이동은 사토시 아닌 초기 채굴자(The Block), 채굴자 손익분기 위기 / BTC 43,414달러(-4.29%)·24시간 청산 44.82억달러·7,140 BTC 코인베이스 프라임 이체·공포탐욕 9",
+  "imageTitle": "비트코인, 주말에 볼 3가지",
+  "imageHighlight": "3가지",
+  "imageData": "BTC 43,414달러 (-4.29%) · 공포·탐욕 9 (극단적 공포)",
+  "body": "비트코인 한 달 새 반토막 났는데, 주말에 볼 건 딱 3개임 👀\n\n1) 지금 가격부터\n비트코인 43,414달러(-4.29%), 새벽에 43,000달러 밑으로도 내려갔음\n원화로는 5,983만 원대, 코인 공포·탐욕 지수는 9로 '극단적 공포'\n\n2) 첫 번째, AI 암호 공포\n이번 급락의 출발점은 \"AI·양자컴퓨터가 코인 암호를 깰 수 있다\"는 공포였음\n오픈AI·앤트로픽은 AI가 암호 취약점을 찾았다고 밝히면서도, 양자내성암호 표준에는 영향이 없다는 입장을 냈음\n\n양자내성암호가 뭐냐면!\n양자컴퓨터로도 풀기 어렵게 새로 설계한 암호 방식임. 코인들이 지금 이쪽으로 갈아타는 계획을 앞당기는 중\n\n3) 두 번째, '사토시 지갑이 움직였다'는 소문\n이번 주 가장 초창기에 채굴된 비트코인 약 4억1,400만 달러어치가 처음으로 움직였음\n그런데 전문가들은 대부분 초기 채굴자 한 명의 물량이고, 사토시(비트코인 창시자)가 아니라고 봤음\n→ 사토시 매도설은 사실과 다르다는 쪽\n\n4) 세 번째, 채굴자들 버티기\n가격이 반토막 나면서 채굴기 상당수가 전기료도 못 건지는 구간에 들어왔다는 분석이 나옴\n채굴자들이 버티지 못하고 보유 코인을 팔면 매도 물량이 더 나올 수 있음\n\n5) 수급도 여전히 무거움\n지난 24시간 선물 강제 청산 44.82억 달러\n익명 주소에서 코인베이스 프라임으로 7,140 BTC(약 3.2억 달러) 이체도 잡혔음\n\n그래서 우리랑 무슨 상관이냐 ⭐\n공포의 핵심이던 'AI 암호 해독'과 '사토시 매도'는 당사자 해명·분석으로 일부 진정됐음\n남은 건 채굴자 매도와 청산 물량 같은 수급 문제라, 소문보다 실제 매물이 얼마나 나오는지가 더 중요해짐\n\n공포 지수 한 자릿수 구간은 하루에도 위아래가 크게 흔들림. 개미일수록 바닥을 맞히려 하지 말고, 반등이 확인된 뒤 나눠서 대응하는 게 안정적일 듯. 레버리지는 특히 조심!\n\n📌 투자 권유가 아닌 정보 공유 목적의 글입니다. 투자 판단과 책임은 본인에게 있습니다.",
+  "sources": [
+   {
+    "name": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261206002000091"
+   },
+   {
+    "name": "이코노미블록",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pNTFjX09iSlhXX3owYlpJS0ZmSVJ0VW5JQlZhaDktWjl2VVpja0J4YlFMSUlJbk9YamlhWjRraUZVMDZ6dWVBbTU0bW4zaGV6?oc=5"
+   },
+   {
+    "name": "Investing.com (Reuters)",
+    "url": "https://www.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-5069120"
+   },
+   {
+    "name": "The Block",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781"
+   },
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1178240"
+   },
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1178239"
+   },
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1178241"
+   },
+   {
+    "name": "크립토 토마토 (유튜브)",
+    "url": "https://www.youtube.com/watch?v=ess1Xlod-Tg"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://img.yna.co.kr/photo/reuters/2026/12/05/PRU20261205049701009_P2.jpg",
+    "source": "연합뉴스"
+   },
+   {
+    "url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/valentin-Mg1ITBnXIag-unsplash.jpg",
+    "source": "The Block"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 비트코인 한 달 새 반토막 났는데, 주말에 볼 건 딱 3개임 👀 ② 사토시 매도설, 결국 사실이 아니었음 🔥 ③ 공포 지수 9… 이번 주말 비트코인 체크리스트 😱",
+   "BTC 원화 5,983만 원은 업비트 59,839,000원 기준(05:27), 올리기 전 시세 갱신",
+   "4.14억달러 초기 채굴 BTC 이동은 해외 단독 보도(The Block)",
+   "채굴기 다수 전기료 못 건짐은 전날(12/5 21시) 코인니스 인용 F2Pool 분석, 영상 제목에도 \"채굴자 대위기\" — 수치 미기재",
+   "7,140 BTC 이체·24시간 청산 44.82억달러는 단독 출처(코인니스)",
+   "자막 못 가져옴: 영상 반영은 제목 기준"
+  ],
+  "videos": [
+   "ess1Xlod-Tg"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "20261206-0530-2",
+  "createdAt": "2026-12-05T20:29:10.610Z",
+  "date": "2026-12-06",
+  "slot": "05시",
+  "category": "거시경제·금리",
+  "topic": "연준 추가 긴축 전망 — 12월 인상 거의 확실(Yahoo Finance·Nasdaq), 내년 3월까지 3차례 인상 관측(SBS·연합뉴스TV) vs 11월 고용 감소 후 美 국채금리 하락(10년물 5.022%, 한때 5.01% 글로벌이코노믹) / 나스닥 -2.37%·VIX 21.67",
+  "imageTitle": "연준, 3번 더 올린다?",
+  "imageHighlight": "3번",
+  "imageData": "美 10년물 금리 5.022% (-0.054%p) · 12/10 FOMC",
+  "body": "연준이 12월에 이어 내년 3월까지 금리를 3번 더 올릴 수 있다는 관측까지 나왔음 😱\n\n1) 12월 인상은 사실상 기정사실 분위기\n다음 주 12월 10일 새벽(한국 시간) FOMC(미국 금리 결정 회의)에서 인상이 거의 확실하다는 전망이 해외에서도 이어지는 중\n\n2) 여기서 끝이 아닐 수도\n국내 방송들은 \"내년 3월까지 3차례 인상 관측도 있다\"고 전했음\n한 번 올리고 끝이 아니라, 긴축(돈줄 죄기)이 길어질 수 있다는 얘기\n\n긴축이 뭐냐면!\n금리를 올려서 시중에 도는 돈을 줄이는 것. 물가는 잡히지만 주식·코인 같은 위험자산엔 부담이 됨\n\n3) 그런데 채권시장은 반대로 움직였음\n미국 11월 고용이 줄었다는 발표 뒤 국채금리는 오히려 내려갔음\n10년물 금리 5.022%(-0.054%p), 한때 5.01%까지 밀렸다는 보도\n\n4) 주식시장은 이미 몸을 사리는 중\n나스닥 -2.37%, 필라델피아 반도체 -6.40%, 공포지수(VIX) 21.67로 +17.39%\n\n그래서 우리랑 무슨 상관이냐 ⭐\n'금리는 더 오른다'는 연준 쪽 전망과 '경기가 식는다'는 고용 지표가 부딪히는 중\n12월 10일 FOMC에서 연준이 내년 인상 횟수를 어떻게 말하느냐가 다음 방향을 정할 가능성이 큼\n\n발표 직후엔 지수·환율·코인이 위아래로 크게 흔들리기 쉬움. 개미일수록 발표 전에 미리 베팅하기보다, 발표 뒤 방향이 잡히는 걸 확인하고 움직이는 게 안정적일 듯\n\n📌 투자 권유가 아닌 정보 공유 목적의 글입니다. 투자 판단과 책임은 본인에게 있습니다.",
+  "sources": [
+   {
+    "name": "SBS 뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kSlpuOFZULTNIejRyU0g3NjJxZEtiSmh5SGIwc2pWZjI5bVEwUGhVZXhWd3dDc09iMkxiNWZWVGxOUVZuRnJScF9PSHNZVUlmQU95WE1KVVZJNzRUNldwRXdHLXgyRlBPdFE?oc=5"
+   },
+   {
+    "name": "연합뉴스TV",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RNEtmTlVnT3I3a2JhLU5xUE4tRjBzT3JhWE9td05LejQxRTBFRTJZR1RONUlUNUw4S25QczVMUEJ6M3p3TnVmeHJCTHlhdndrdHJVRkloY3p0akZPdEtOSUxveXh3MnM?oc=5"
+   },
+   {
+    "name": "Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZG9rVnFVRWZqRFZNQ250RGtNQS0xNkNhQ19zV0JRZTN1aHY3d2p0M2Mwd2hMRURFTjB5OW5HYXpfblJKSWxJeVJidk0zMTdJUk80OF9KamxRSDFhUzc5V3dkQ21sam1tdm0yWnRvN01SU0VrVHNEZVhCRm5na1pYTFEtakZHdGRzdWpMMEdUcGJjZjlVY2pPa1hqeERidw?oc=5"
+   },
+   {
+    "name": "글로벌이코노믹",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPY0xwVXdmNkpWYXF1ckhOOU9MSHZqWXdhdkJ5QU9aZlVaSVI5UzEtTEg2a1BXOG5NbmY1aHRDRm9QaTVORVI4SHRiZ3ZwallBelBsVDJHeW9kVjh2ZVYtQkFNSVYwdUxXOWtyZEtFd0dxMkJyLUNmVzRCYVQtS01jUktR?oc=5"
+   },
+   {
+    "name": "Oz Arab Media",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5xMFp0Wk9seGJ1LXA3NUV4NGp4dkloNzhkblhwTHRvMm1QRXMyTVJ5TVozdEpuMEJlc0NGMFhkQzB1Vl9BZ2phUFhSaVhmakNyc19VbG5HamdHVEJoMGRqVHozR2l2bk54OURLbWt2X3doaG9NSERnZkpn?oc=5"
+   }
+  ],
+  "images": [],
+  "checks": [
+   "첫 줄 후보: ① 연준이 내년 3월까지 금리를 3번 더 올릴 수 있다는 관측까지 나왔음 😱 ② 12월 인상이 끝이 아닐 수도 있음 👀 ③ 고용은 줄었는데 금리는 더 오른다? 🔥",
+   "\"3차례 인상 관측\"은 기사 제목 기준 — 어느 기관 전망인지 본문 확인 필요",
+   "FOMC 결과 발표 시각(12/10 새벽 KST) 확인",
+   "10년물 금리 0.054는 %p 표기(시세 표는 -1.06%)"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
