@@ -4436,5 +4436,108 @@
    "um439qDL8w4"
   ],
   "status": "draft"
+ },
+ {
+  "id": "20261205-0930-1",
+  "createdAt": "2026-12-05T00:30:00.000Z",
+  "date": "2026-12-05",
+  "slot": "09시",
+  "category": "코인",
+  "topic": "[후속] 비트코인 4만5천달러 하회(BTC 45,059달러 -14.60%, 장중 4만3천 하회 블루밍비트) — 1시간 선물 청산 22.95억달러·24시간 36.5억달러 역대 5위(코인니스), 이더리움 시총 테더에 밀려 3위, 유통량 58% 손실권(연합뉴스), 스트래티지 평가손실 259억달러(평단 75,424달러) / 공포탐욕 9",
+  "imageTitle": "1시간에 3조 원 청산",
+  "imageHighlight": "3조 원",
+  "imageData": "BTC 45,059달러 (-14.60%) · 1시간 청산 22.95억달러 · 공포탐욕 9",
+  "body": "새벽 사이 비트코인 시장, 1시간 만에 3조 원어치가 강제로 털렸음 😱\n\n1) 비트코인이 4만5천 달러 아래까지 밀렸음. 오전 9시 반 기준 45,059달러, 하루 새 -14.60%\n2) 한때는 4만3천 달러 선도 내줬다가 4만5천 달러대로 일부 되돌린 상태\n3) 지난 1시간 동안에만 22.95억 달러(약 3조 원) 규모 선물 포지션이 강제 청산됐음\n4) 24시간 청산은 36.5억 달러로 집계 기준 역대 5번째 규모라고 함\n\n강제 청산이 뭐냐면!\n빚을 내서(레버리지) 산 포지션이 일정 가격 아래로 내려가면 거래소가 자동으로 팔아 버리는 것. 이게 연달아 터지면 매도가 매도를 부르면서 낙폭이 커짐\n\n5) 이더리움은 시가총액에서 스테이블코인 테더(USDT)에 밀려 3위로 내려갔음\n6) 전체 비트코인 유통량의 58%가 사들인 가격보다 낮은 '손실 구간'에 들어갔다는 분석도 나옴\n7) 비트코인을 가장 많이 가진 상장사 스트래티지는 평균 매입가가 7만5천 달러대라 평가손실이 약 259억 달러(36조 원)로 불어났음\n\n그래서 우리랑 무슨 상관이냐 ⭐\n이번 하락은 '양자컴퓨터·AI가 암호를 뚫을 수 있다'는 공포에 빚을 낸 포지션 청산이 겹친 것. 공포·탐욕 지수는 9로 극단적 공포 구간이고, 국내 거래소 가격이 해외보다 5% 넘게 비싼 김치 프리미엄도 붙어 있어 원화 시세만 보면 낙폭이 덜해 보일 수 있음\n\n개미일수록 이런 날엔 빚투·레버리지는 특히 조심하고, 바닥을 맞히려 하기보다 변동성이 줄고 방향이 확인된 뒤 나눠서 대응하는 게 안정적일 듯\n\n📌 이 글은 투자 권유가 아닌 정보 공유 목적입니다. 투자 판단과 책임은 본인에게 있습니다.",
+  "sources": [
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1178117"
+   },
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1178133"
+   },
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1178119"
+   },
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1178134"
+   },
+   {
+    "name": "블루밍비트",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5aNFBuSUo0XzJQb0dvbXN5NDExcjlKaFR3cE16YkxKaUMydmRMT3c4R1JhR3hDWTVsRW9rSDJRM0ZOX2VOZ1ZjaUVnSnRRaTdW?oc=5"
+   },
+   {
+    "name": "연합인포맥스",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03UjRlb1hVUVFIY3Y3MmJVUTgwU1NtWEtzZjF3QjlWakpCRm9ZWVRZNWgxYXRXcjJMbGhYdmg2d0JlVG1iWjFKSkplSmtRRDBrX1BvN0FmekozM2hMN3VubklzMnhCUGZGU2NQbXFYWlU?oc=5"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://asset.coinness.com/news-content/01a24356-76c4-744e-8578-25b32f2923f7.webp",
+    "source": "코인니스"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 새벽 사이 비트코인 시장, 1시간 만에 3조 원어치가 강제로 털렸음 😱 ② 비트코인 4만5천 달러도 깨졌음… 역대 5번째 청산 🔥 ③ 이더리움이 테더한테 2위를 뺏겼음 👀",
+   "BTC 45,059달러(-14.60%)는 09:27 수집 시점 수치, 올리기 전 다시 확인",
+   "청산 22.95억·36.5억달러, 역대 5위, 스트래티지 평가손실은 코인니스 단독 출처",
+   "22.95억달러 ≈ 3조 원은 환율 1,318원 기준 어림값",
+   "김치 프리미엄 5.11%(수집 시점)는 수시로 바뀜"
+  ],
+  "videos": [],
+  "status": "draft"
+ },
+ {
+  "id": "20261205-0930-2",
+  "createdAt": "2026-12-05T00:30:00.000Z",
+  "date": "2026-12-05",
+  "slot": "09시",
+  "category": "거시경제·금리",
+  "topic": "다음 주(12/7~11) 체크포인트 — 12/10 새벽 FOMC 금리 인상 전망 유지(美 11월 고용 -6,000명에도, KBS·오피니언뉴스) vs 트럼프 '금리 올려선 안 돼' 압박(연합인포맥스·YTN), 같은 날 젠슨 황 하원 정보위 출석(Reuters), 美 CPI·브로드컴 실적, 국내 경상수지·IPO 7곳 수요예측",
+  "imageTitle": "다음 주, 12월 10일이 고비",
+  "imageHighlight": "12월 10일",
+  "imageData": "FOMC · 젠슨 황 청문회 · 美 CPI · 브로드컴 실적",
+  "body": "다음 주 시장, 12월 10일 하루에 변수가 몰렸음 👀\n\n1) 첫 번째, 미국 FOMC(연준 금리 회의). 한국 시간 12월 10일 새벽 결과가 나옴\n2) 11월 미국 일자리가 6,000명 줄었다는 쇼크에도, 금리 인상 전망은 여전히 유지되고 있다는 보도가 나왔음\n3) 트럼프 대통령은 \"연준이 잘못된 사고방식을 바꿔야 한다, 금리를 올려선 안 된다\"며 공개 압박에 나섰음\n\nFOMC가 뭐냐면!\n미국 기준금리를 정하는 연준의 회의. 금리가 오르면 대출·투자 비용이 커져서 주식·코인 같은 위험자산에 부담이 됨\n\n4) 두 번째, 같은 날 엔비디아 젠슨 황 CEO가 미 하원 정보위원회에 출석함. 분기보고서 제출 지연 이후라 어떤 말이 나올지가 관심\n5) 세 번째, 미국 소비자물가(CPI)와 브로드컴 실적. AI 반도체 투자 심리를 다시 가늠할 숫자들임\n6) 국내에선 경상수지 발표가 있고, IPO 시장은 신규 상장 없이 7개사가 수요예측에 나섬\n\n그래서 우리랑 무슨 상관이냐 ⭐\n이번 주 코스피 -5%, 나스닥 -2.37%, 비트코인 4만5천 달러 붕괴까지 공포가 커진 상태에서, 금리와 AI 대장주 문제가 같은 날 확인됨. 결과에 따라 방향이 크게 갈릴 수 있음\n\n개미일수록 발표 직후 급변동에 바로 올라타기보다, 결과를 확인하고 시장 방향이 잡힌 뒤 대응하는 게 안정적일 듯\n\n📌 이 글은 투자 권유가 아닌 정보 공유 목적입니다. 투자 판단과 책임은 본인에게 있습니다.",
+  "sources": [
+   {
+    "name": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261205016000002"
+   },
+   {
+    "name": "KBS 뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzZ3F2UDBpYTFBM20tOXZJOXhCY090M3V1M2Z1YkFwd2dpNV9NN3EtN3VZaUV3R252UFMtQlA3S2FMWUlub3RSb25oZkhQLXN5RlZ5SWlsWnplRFk?oc=5"
+   },
+   {
+    "name": "연합인포맥스",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jYktYS2Y2UXF3SUNDUGYtMGUzaFVhNkVUcTFEMzEzSHBmYkpBU0F5Yk1NSjkwWXM5OTNzbG5hZlRwR2VBNTdpNE5WN3ozYjRpek1wRlN5V1FmTUVEWnVaRzdpenRYRE5lQjBVSi1OMFItQ29I?oc=5"
+   },
+   {
+    "name": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbzVFMmp3QTJtanFhWTA1V0hyam9weGVwQUdfNGVpV0Nhc0dZOEo4OEt6UEpReGtFYi15LTNHeV9JVDcwR1VZR2dyTGNhSkFqM3NBZXE1LVZfcWFRTmlRRjFBRTNQUG9BeGRLelNKMVFrVDVmQVp2UWRmUDdTcDBtREdZN1J0cXFQMlNpUkV1TF8tQ012TEd2S1RObXpEME0wMHQ5OGhEdnhPcEZWM2NtajVpODY?oc=5"
+   },
+   {
+    "name": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261204139500008"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://img.yna.co.kr/photo/yna/YH/2026/11/26/PYH2026112616880005100_P2.jpg",
+    "source": "연합뉴스"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 다음 주 시장, 12월 10일 하루에 변수가 몰렸음 👀 ② 금리 올릴까, 말까… 트럼프까지 나섰음 🔥 ③ 폭락 다음 주, 이 3가지만 보면 됨 ⭐",
+   "FOMC 결과 발표 시각(12/10 새벽, 한국 시간)과 美 CPI·브로드컴 실적 발표 날짜는 수집 기사 제목만으로는 확인 못 함 — 올리기 전 일정 확인",
+   "젠슨 황 하원 정보위 출석 12/10은 Reuters(미 현지 날짜) 보도, 한국 시간 확인 필요",
+   "'금리 인상 전망 유지'는 KBS·오피니언뉴스 제목 기준",
+   "코스피 -5%는 12/4 마감 기사 기준(시세 표의 -2.01%는 야후 전일 기준 차이)",
+   "저녁 시간대(내일·이번 주 예고) 게시 권장"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
