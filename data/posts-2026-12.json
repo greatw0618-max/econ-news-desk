@@ -4539,5 +4539,98 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261205-1130-1",
+  "createdAt": "2026-12-05T02:30:00.000Z",
+  "date": "2026-12-05",
+  "slot": "11시",
+  "category": "미국 증시",
+  "topic": "美 증시 야간거래 도입, 하루 23시간 거래(23/5) — 기사 기준 6일부터, 나스닥·NYSE 아르카 등 5개 거래소 참여(서울경제TV·MarketWatch), 서학개미 한국 낮 시간 거래, 국내 증권사 주간거래 서비스 확대 / 나스닥 24,186.78(-2.37%)",
+  "imageTitle": "美 주식, 하루 23시간 연다",
+  "imageHighlight": "23시간",
+  "imageData": "평일 5일 × 하루 23시간 | 나스닥·NYSE 아르카 등 5곳",
+  "body": "밤새 안 자고 미국 주식 보던 시절, 이제 끝나는 걸까? 👀\n\n1) 미국 주요 증권거래소들이 야간거래를 도입함\n기사 기준 6일부터, 미국 주식 거래 시간이 하루 23시간으로 늘어남\n\n2) 나스닥, NYSE 아르카 등 5개 거래소가 참여\n기존 정규장·프리마켓·애프터마켓 뒤에 '오버나이트(야간) 세션'이 새로 붙는 구조라고 함\n\n3) 이름하여 '23/5 거래'\n23/5가 뭐냐면! 평일 5일 동안 하루 23시간 거래된다는 뜻임. 쉬는 시간은 하루 1시간뿐\n\n4) 한국 시간으로 보면 낮에도 미국 주식을 사고팔 수 있게 됨\n국내 증권사들도 미국주식 주간거래 호가·시세 서비스를 늘리는 중\n\n5) 타이밍도 묘함\n이번 주 나스닥 24,186.78(-2.37%), 필라델피아 반도체 -6.40%로 변동성 큰 장에서 새 제도가 시작됨\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 서학개미는 한국 낮 시간에 뉴스가 터져도 바로 대응할 수 있게 됨\n→ 대신 야간 세션은 거래량이 적어서 가격이 크게 튀거나, 사고팔 때 가격 차이(호가 차이)가 벌어질 수 있음\n\n개미일수록 거래 시간이 늘었다고 매매를 늘리기보다, 거래량 적은 시간대 주문은 지정가로 신중하게 하는 게 안정적일 듯\n\n📌 투자 권유가 아닌 정보 정리용 글입니다. 투자 판단과 책임은 본인에게 있습니다.",
+  "sources": [
+   {
+    "name": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261205027400009"
+   },
+   {
+    "name": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories"
+   },
+   {
+    "name": "서울경제TV",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RNWstQWRXdVlwWVdYY0QtYUhuX0wtOHhGalhjZjNBS0lJY1pCeXZOSGdKcXl2S3lJc29XTlNBcFNPT2NnUmJZeThBV2tNdGZoWVJwaGM1bzdGd25RTWVTOThXS0w?oc=5"
+   },
+   {
+    "name": "헤럴드경제",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlV0Nzby1va0RwYnBjZFhqZnNjbWhSdUwzcExQeTZuNzg5UzU3TVZ6b0xKWFN1QUNHa3o0SVVQM1c5OVY4R09ONmFtZFh2UDVOenZhb3NR?oc=5"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://img.yna.co.kr/photo/etc/epa/2026/12/03/PEP20261203004101009_P2.jpg",
+    "source": "연합뉴스"
+   },
+   {
+    "url": "https://images.mktw.net/im-88911176",
+    "source": "MarketWatch"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 밤새 안 자고 미국 주식 보던 시절, 이제 끝나는 걸까? 👀 ② 미국 주식, 이제 점심시간에도 사고판다 🔥 ③ 서학개미 수면 패턴 바뀌는 소식 하나 👀",
+   "시작일 \"6일\"이 미국 현지 기준인지 한국 시간 기준인지, 야간 세션 정확한 시간(한국 시간) 원문 확인",
+   "\"5개 거래소 참여\"는 서울경제TV 보도 기준 — 거래소 이름 확인",
+   "국내 증권사별 야간 세션 주문 가능 여부·적용 시점은 증권사마다 다를 수 있음"
+  ],
+  "videos": [],
+  "status": "draft"
+ },
+ {
+  "id": "20261205-1130-2",
+  "createdAt": "2026-12-05T02:30:00.000Z",
+  "date": "2026-12-05",
+  "slot": "11시",
+  "category": "코인",
+  "topic": "[후속] 비트코인 4만4천달러 하회(10:01 43,997달러, 11:27 44,083달러 -16.45%) — \"오픈AI 암호 무력화(P=BQP) 알고리즘\" 루머에 오픈AI 사이언티스트 댄 로버츠 \"사실무근\"(코인니스), 트럼프 미디어 마진콜에 2,500만달러 투입(Reuters·The Block), 24시간 청산 36.5억달러 / 공포탐욕 9",
+  "imageTitle": "비트코인 폭락 부른 소문, 가짜?",
+  "imageHighlight": "가짜",
+  "imageData": "BTC 44,083달러 (-16.45%) | 공포·탐욕 9",
+  "body": "비트코인 폭락 불씨였던 '오픈AI 암호 해독' 소문, 사실 아니라고 함 😱\n\n1) 비트코인 4만4천 달러까지 깨짐\n오늘 오전 10시께 바이낸스 기준 43,997달러 거래, 11시 27분 현재 44,083달러(-16.45%)\n\n2) 시장에 돌던 소문\n\"오픈AI가 기존 암호 체계를 무력화하는 알고리즘(P=BQP 증명)을 갖고 있다\"는 주장이 퍼짐\n\nP=BQP가 뭐냐면!\n양자컴퓨터로 풀 수 있는 문제를 일반 컴퓨터로도 빠르게 풀 수 있다는 뜻이라, 사실이면 지금 암호가 위험해진다는 얘기임\n\n3) 오픈AI 쪽 반응\n오픈AI 사이언티스트 댄 로버츠가 SNS에서 \"그런 연구 결과는 보유하고 있지 않다\"고 확인함\n\n4) 그래도 상처는 남음\n소문과 양자 공포가 겹치며 24시간 선물 청산이 36.5억 달러(역대 5위급)까지 커졌음\n유통 중인 비트코인 58%가 손실 구간이라는 분석도 나옴\n\n5) 담보대출도 흔들리는 중\n트럼프 미디어가 비트코인 담보대출 마진콜(추가 담보 요구)을 막으려고 2,500만 달러를 넣었다고 보도됨\n\n그래서 이게 왜 중요하냐 ⭐\n→ 이번 하락은 '양자·AI가 비트코인 암호를 뚫는다'는 공포가 키운 부분이 큼\n→ 소문 하나는 부인됐지만, 공포·탐욕 지수 9(극단적 공포)라 작은 뉴스에도 위아래로 크게 출렁일 수 있음\n\n개미일수록 바닥 맞히기보다, 반등이 확인된 뒤 나눠서 대응하는 게 안정적일 듯. 단, 레버리지는 지금 같은 장에서 특히 주의!\n\n📌 투자 권유가 아닌 정보 정리용 글입니다. 투자 판단과 책임은 본인에게 있습니다.",
+  "sources": [
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1178139"
+   },
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1178142"
+   },
+   {
+    "name": "The Block",
+    "url": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761"
+   },
+   {
+    "name": "블루밍비트",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uZjlvcF92RGlnS2o1dVI0Z25GRXJsVzR4d3Q1Vmx1WlhEQzlMMURHN2I4TGt5blhVSEtCVkYwYTNHOExLd0Fnc3FUbElhSXZE?oc=5"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2252063606-scaled.jpg",
+    "source": "The Block"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 비트코인 폭락 불씨였던 '오픈AI 암호 해독' 소문, 사실 아니라고 함 😱 ② 비트코인 4만4천 달러 붕괴, 그런데 소문은 가짜였다? 👀 ③ 36억 달러 청산 부른 그 소문의 정체 🔥",
+   "오픈AI 루머 부인은 코인니스 단독 출처 — 오픈AI 공식 입장 여부 확인",
+   "BTC -16.45%는 시세 표 기준 변동률(비교 시점 확인), 올리기 직전 가격 재확인",
+   "트럼프 미디어 2,500만달러는 Reuters 보도 인용(The Block)·룩온체인 추정",
+   "P=BQP 쉬운 풀이 문장 표현 검토"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
