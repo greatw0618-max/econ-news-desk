@@ -5070,5 +5070,53 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261206-0330-1",
+  "createdAt": "2026-12-05T18:28:32.970Z",
+  "date": "2026-12-06",
+  "slot": "03시",
+  "category": "코인",
+  "topic": "[후속] 오픈AI·앤트로픽 AI 암호 취약점 공동성명 '양자내성암호 표준엔 영향 없어'(이코노미블록·Investing.com), 리플 XRP 양자 대비 2027년 최우선으로 앞당김(Decrypt) / BTC 4만1천 하회 후 43,915달러(-3.18%)·공포탐욕 9",
+  "imageTitle": "AI 암호 공포, 당사자가 답했다",
+  "imageHighlight": "당사자",
+  "imageData": "비트코인 43,915달러 (-3.18%) · 공포·탐욕 9",
+  "body": "AI가 찾은 암호 취약점, 결국 당사자들이 직접 입을 열었음 👀\n\n1) 오픈AI와 앤트로픽이 AI 모델이 암호 기술의 취약점을 찾아냈다고 공동으로 밝혔음\n2) 다만 \"양자내성암호 표준에는 영향이 없다\"는 입장도 함께 냈다고 함\n\n양자내성암호가 뭐냐면!\n→ 양자컴퓨터가 나와도 쉽게 뚫리지 않도록 새로 만든 암호 방식임. 코인 업계가 요즘 앞다퉈 옮겨 가려는 그 방식!\n\n3) 이번 주 비트코인을 흔든 게 바로 이 \"AI·양자로 암호가 뚫린다\" 공포였음\n4) 비트코인은 한때 4만1천 달러 아래까지 밀렸다가 지금은 43,915달러(-3.18%) 근처\n5) 리플도 XRP 원장 양자 대비를 2027년 최우선 과제로 앞당기겠다고 함 (CEO \"2028년은 더 이상 충분히 빠르지 않다\")\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 이번 폭락은 숫자보다 \"불안\"이 만든 하락이었음\n→ 당사자 설명이 나왔다고 공포가 바로 사라지진 않음. 공포·탐욕 지수는 아직 9(극단적 공포)\n→ 앞으로는 \"누가 얼마나 빨리 양자 대비로 옮기느냐\"가 코인별 차이를 만들 수 있음\n\n개미 입장에선 공포 뉴스 한 줄에 따라 움직이기보다, 반등이 며칠 이어지는지 확인한 뒤 나눠서 대응하는 게 안정적일 듯. 레버리지는 특히 조심!\n\n📌 투자 권유가 아닌 정보 공유 목적의 글입니다. 투자 판단과 책임은 본인에게 있습니다.",
+  "sources": [
+   {
+    "name": "이코노미블록",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pNTFjX09iSlhXX3owYlpJS0ZmSVJ0VW5JQlZhaDktWjl2VVpja0J4YlFMSUlJbk9YamlhWjRraUZVMDZ6dWVBbTU0bW4zaGV6?oc=5"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/anthropic-and-openai-say-ai-models-found-encryption-flaws-5069107"
+   },
+   {
+    "name": "Decrypt",
+    "url": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp"
+   },
+   {
+    "name": "파이낸셜뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xdFVwOXl6RTg4US15VVExaUFhejJZZnNQcE81Sm1raUdWczdmQnZyanBWVndjZFRuZ2ZMWVdFTTRyNFREVHIxRHNFSXN5NnB1TzN1ZUh2NWtqdw?oc=5"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://content-media.investing.com/news/moved_LYNXMPEM54006_L.jpg",
+    "source": "Investing.com"
+   },
+   {
+    "url": "https://cdn.decrypt.co/wp-content/uploads/2025/07/brad-garlinghouse-xrp-ripple-decrypt-style-2-scaled-gID_7.jpg",
+    "source": "Decrypt"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① AI가 찾은 암호 취약점, 결국 당사자들이 직접 입을 열었음 👀 ② 비트코인 폭락 부른 그 공포, 오픈AI·앤트로픽이 답했음 🔥 ③ 암호 뚫린다던 AI, 정작 만든 회사들은 뭐라고 했을까? 👀",
+   "공동성명 세부 내용(어떤 암호의 어떤 취약점인지)은 제목만 확인됨 — 본문 확인 후 표현 다듬기",
+   "리플 2027년 우선순위는 해외 단독 보도(Decrypt)",
+   "비트코인 가격은 03:27 기준, 올리기 전 최신 시세로 확인"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
