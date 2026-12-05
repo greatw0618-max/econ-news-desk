@@ -4691,5 +4691,57 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261205-1530-1",
+  "createdAt": "2026-12-05T06:35:00.000Z",
+  "date": "2026-12-05",
+  "slot": "15시",
+  "category": "코인",
+  "topic": "美 비트코인 현물 ETF 2거래일 연속 순유출(12/4 5억3,570만달러, 블랙록 IBIT -5억2,840만, 이틀 새 12억달러 블루밍비트)·이더리움 현물 ETF 14거래일 연속 순유출(12/4 7,000만달러) / BTC 44,705달러(-15.27%)·공포탐욕 9",
+  "imageTitle": "비트코인 ETF, 돈이 빠진다",
+  "imageHighlight": "빠진다",
+  "imageData": "BTC 현물 ETF 12/4 하루 -5억3,570만달러 · ETH ETF 14거래일 연속 유출",
+  "body": "가격만 빠진 게 아님, 돈도 같이 빠지는 중 😱\n\n1) 4일(현지시간) 미국 비트코인 현물 ETF에서 하루 5억3,570만 달러(약 7,068억 원)가 순유출됐음. 2거래일 연속 유출임\n\n2) 그중 블랙록 IBIT 한 곳에서만 -5억2,840만 달러. 사실상 유출 대부분이 블랙록에 몰렸음. 이틀 합치면 약 12억 달러가 빠졌다고 함\n\n3) 이더리움은 더 길게 이어지는 중. 이더리움 현물 ETF는 하루 7,000만 달러 순유출, 무려 14거래일 연속 유출임\n\n4) 같은 날 비트코인은 44,705달러(-15.27%, 24시간 기준)까지 밀렸고, 코인 공포·탐욕 지수는 9로 '극단적 공포' 구간\n\n현물 ETF 순유출이 뭐냐면!\n주식처럼 사고파는 비트코인 상품에서, 새로 들어온 돈보다 빠져나간 돈이 더 많았다는 뜻임. 유출이 생기면 운용사가 그만큼 실제 비트코인을 내다 팔 수 있음\n\n그래서 우리랑 무슨 상관이냐 ⭐\n그동안 비트코인을 받쳐 주던 게 기관·ETF 자금이었는데, 그 돈이 거꾸로 나가는 중이라는 것. 특히 가장 큰 블랙록에서 대부분이 빠졌다는 게 포인트임. 이 흐름이 멈추는지(유입 전환)가 바닥을 가늠하는 신호 중 하나가 될 듯\n\n개미일수록 '많이 빠졌으니 싸다'로 한 번에 들어가기보다, ETF 자금이 다시 들어오는 게 확인된 뒤 나눠서 대응하는 게 안정적일 듯. 레버리지는 특히 조심!\n\n📌 투자 권유가 아닌 정보 정리 글임. 판단과 책임은 본인에게 있음",
+  "sources": [
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1178166"
+   },
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1178167"
+   },
+   {
+    "name": "블루밍비트",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvNE4wQzFRcGFUdm4wZ19VeDhhZDhTcWRTcy1vVjVnelBPMUgwcTBOZVFZY3FjVG5xb0NWRkY0ZFBfbDJLU1FTTW92clU0eFpH?oc=5"
+   },
+   {
+    "name": "디지털애셋",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE55TXN3TWd1MHB0VGo0M092aVVYWFAtdTQzaVJDLUJGTllOZkp3Q1pUbUd6b2QtdEFBaVlZQWY4dzV3RTJtS0pJM0JCdXo0QVlhenRuc2cyUnZSWXZqM0ZLSS10cGM4MFpRdWM3aE92dGtsUQ?oc=5"
+   },
+   {
+    "name": "블루밍비트",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1HUGJ2cDJnWUtKOFdGaE1XR2VkckxtUU5LQkEwcDVxeFRlWHhmMnpPN0dnRW5kV1htOFJVRlg1U3ctVEhNU3dMNjBFOGRSQmVi?oc=5"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://asset.coinness.com/news-content/01a2449e-0381-73da-89e9-14c0ad96d4fd.webp",
+    "source": "코인니스"
+   },
+   {
+    "url": "https://asset.coinness.com/news-content/01a2449f-1615-76ef-9ca9-2f1e8dac3d5f.webp",
+    "source": "코인니스"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 가격만 빠진 게 아님, 돈도 같이 빠지는 중 😱 ② 블랙록에서만 하루 7천억 원이 나갔음 👀 ③ 이더리움 ETF, 14일 연속 돈이 빠졌다 🔥",
+   "ETF 유출 수치는 파사이드인베스터 집계(코인니스 인용) 기준. '이틀 새 12억달러'는 블루밍비트 제목 기준, 3일 유출액 확인 필요",
+   "비트코인 44,705달러(-15.27%)는 15:27 시세 표 기준 24시간 변동. 올리기 전 최신 가격 확인",
+   "원화 환산(7,068억 원)은 코인니스 기사 기준"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
