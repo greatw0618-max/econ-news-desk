@@ -5034,5 +5034,41 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261206-0130-1",
+  "createdAt": "2026-12-05T16:30:00.000Z",
+  "date": "2026-12-06",
+  "slot": "01시",
+  "category": "코인",
+  "topic": "[후속] 이더리움 1,300달러 하회(자정 1,299달러, 4시간 -7.46% 토큰포스트)·원화 1,776,000원(-9.25%) — 대출 고래 4곳 12만4,700 ETH 추가 청산(토큰포스트), 코인 선물 24시간 청산 5조8,080억원·롱 83.9%(이코노미블록) / BTC 42,214달러(-6.93%)·공포탐욕 9",
+  "imageTitle": "이더리움, 1,300달러 깨졌다",
+  "imageHighlight": "1,300달러",
+  "imageData": "ETH 1,299달러(자정) · 원화 177.6만원 -9.25% · 고래 12.47만 ETH 추가 청산",
+  "body": "이더리움, 1,400달러 깨진 지 반나절 만에 1,300달러까지 내려옴 😱\n\n1) 이더리움이 자정 무렵 1,299달러까지 밀림. 4시간 새에만 7% 넘게 빠졌다고 함\n2) 원화로는 177만 6천원. 어제 0시보다 9% 넘게 떨어져서 비트코인(-7%)보다 낙폭이 더 큼\n3) 저녁에 15만 개가 청산됐는데, 이번엔 대출 고래 4곳에서 12만 4,700개가 또 강제 청산됐음\n4) 담보 청산이 뭐냐면! 이더리움을 맡기고 돈을 빌렸는데 가격이 기준선 아래로 내려가면, 맡긴 이더리움이 자동으로 팔려 나가는 것임\n5) 코인 선물시장 전체로는 24시간 동안 약 5조 8천억 원이 청산됐고, 그중 84%가 오름에 건 롱 포지션이었음\n6) 코인 공포·탐욕 지수는 9로 '극단적 공포' 구간 그대로\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 가격이 떨어지면 청산 물량이 시장에 나오고, 그 물량이 또 가격을 누르는 '연쇄 청산' 구간임\n→ 이런 때는 하락 이유(양자 보안 공포)보다 빚으로 산 물량이 얼마나 남았는지가 단기 방향을 좌우함\n\n개미일수록 바닥을 맞히려 하기보다, 청산이 잦아들고 반등이 확인된 뒤 나눠서 대응하는 게 안정적일 듯. 특히 지금 같은 장에서 레버리지는 정말 조심!\n\n📌 이 글은 투자 권유가 아니며, 투자 판단과 책임은 본인에게 있습니다.",
+  "sources": [
+   {
+    "name": "토큰포스트",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fVVZjckRCUnVhMkZRTWpEU21mdXZZN3lNVmM3QWt0MmZNQmRiOU9ud08tSVpYcmxyT3MwdUpsWmxDb3poNDdya09NQThVMXdCODhGN2wxQ27SAV5BVV95cUxQUlliTUx3Xy1LazlVVmxRdFlLcjFPYVM2azZEUlZpaDBSOElHWWlZT0xZMVBodFpyLUh1cHB6clE2NDJoZy12dm82RWNzOFYtYmZ1clZySUJkc1dFX2NB?oc=5"
+   },
+   {
+    "name": "토큰포스트",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWMXhLTV81RXA0OWhINDFEeGZhWVNVSS1RdnVtaklib2UxcDhPWGZNNnBoN19ZQVR0S0xhcWlwZnRMOWxyU0M0X1JXbDdMR2ZUMVQ0a3puWVNpLXI0VXfSAV5BVV95cUxQVjF4S01fNUVwNDloSDQxRHhmYVlTVUktUXZ1bWpJYm9lMXA4T1hmTTZwaDdfWUFUdEtMYXFpcGZ0TDlsclNDNF9SV2w3TEdmVDFUNGt6bllTaS1yNFV3?oc=5"
+   },
+   {
+    "name": "이코노미블록",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5yV21pZktnckFycDFtSHVqbnlScERQbWY0WEd5dzh1eDVjazU0V2RjVGc4dzJvT3Q5UFN5VmZRenNrR1hmd1Rwc0lmRWM?oc=5"
+   }
+  ],
+  "images": [],
+  "checks": [
+   "첫 줄 후보: ① \"이더리움, 1,400달러 깨진 지 반나절 만에 1,300달러까지 내려옴 😱\" ② \"비트코인보다 더 아픈 코인이 있음 👀\" ③ \"이더리움 담보 대출, 반나절 만에 또 털렸음 🔥\"",
+   "1,299달러·4시간 -7.46%·12만4,700개 추가 청산은 토큰포스트 단독 보도 — 올리기 전 시세 확인",
+   "24시간 청산 5조8,080억원·롱 83.9%는 이코노미블록 단독 보도(집계 시점 다를 수 있음)",
+   "ETH 원화 1,776,000원(-9.25%)·BTC 42,214달러(-6.93%)는 01:27 수집 시세, 올리기 전 최신 시세로 확인",
+   "일요일 새벽이라 코인니스 속보 제공 축소 시간대 — 추가 급변동 여부 확인"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
