@@ -5312,5 +5312,91 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261206-1130-1",
+  "createdAt": "2026-12-06T02:30:00.000Z",
+  "date": "2026-12-06",
+  "slot": "11시",
+  "category": "거시경제·금리",
+  "topic": "은행 정기예금 금리 줄인상·연 4%대 상품 등장 — 한은 기준금리 인상·시장금리 상승 영향, KB·우리 이어 하나도 수신금리 인상(연합뉴스·머니투데이), 연말 수신 경쟁 / 美 10년물 5.022%",
+  "imageTitle": "예금금리 다시 4% 시대",
+  "imageHighlight": "4%",
+  "imageData": "은행 정기예금 연 4%대 상품 등장 · 美 10년물 5.022%",
+  "body": "예금이자 다시 4%대 돌아왔음 👀\n\n1) 은행들이 정기예금 금리를 줄줄이 올리고 있음\n2) 연 4%대 정기예금 상품이 하나둘 다시 나오는 중\n3) KB·우리에 이어 하나은행도 수신금리 인상에 합류했다고 함\n4) 배경은 한국은행 기준금리 인상 + 시장금리 상승\n\n수신 경쟁이 뭐냐면!\n은행들이 예금(=수신)을 더 끌어오려고 이자를 경쟁적으로 올리는 것. 연말에는 자금 확보 때문에 더 치열해지는 편임\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 주식·코인이 크게 흔들리는 사이, 확정 이자 4%대가 다시 선택지로 올라옴\n→ 대신 예금금리가 오른다는 건 대출금리도 같이 오를 수 있다는 뜻이라 대출 있는 사람은 부담\n\n개미 입장에선 급락장에 한 번에 다 빼거나 다 넣기보다, 비상금·대기자금부터 나눠서 굴리는 게 마음 편할 듯\n단, 금리와 조건(우대금리, 가입 기간)은 은행마다 다르니 꼭 확인!\n\n📌 본 글은 정보 제공 목적이며 투자 권유가 아닙니다.",
+  "sources": [
+   {
+    "name": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261205042600002"
+   },
+   {
+    "name": "이투데이",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41bl93a21vSFRqVDRITVR1OEM1WEF1aFVXMGNOUmEyR0tDWklLOU4xc0xwV2ZYeWllY2IzUGxwd2tFMUZiTWY3c1F1VzJ4dG44V2Fldw?oc=5"
+   },
+   {
+    "name": "아시아경제",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9fOFBzYW1ZUkhRVnFQQnpaaDA5ZmpWLUNEMmVpQm1NVVloS3JiTVhYbjVSdHlZQk9DNU1wSDFaM2p0TU50VDNMWGpDTHNJWnI4cjMyakhFMnVFUjkwWS03eg?oc=5"
+   },
+   {
+    "name": "헤럴드경제",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RRjg2d1daYm5oVTFKSER0QmNldU5kN24yaFpRZGRMUE5IMThQS3hMNzJOWVpkNU9xZnQ3S050U09jd3d6aUQwY1BJMEZoSGRLT0JPZkRn?oc=5"
+   },
+   {
+    "name": "머니투데이",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pZWVST0VzNDZKTEVjcVlzajZmYmpJbURHVjhkT3dZaU5OUTVQR2hsdzRoc3BpTTBtb2l0aE9JMTNraTI3RXdZcmtWY2JhUjZmWGR3RDFMQTlzYnZGalhUX0hpcDF6a1dNNmlJ0gFwQVVfeXFMTU4yZVFZcFJuakZYbldLNHVZeUM2VndRTTI1Vlp0M3F2X0J0cm5CeXFrVTAwMUdTck9scVdYa1JnNUxtTmZkQW50OXQ1MVBYeGp4aG5RMGNJY0N0Z2ZqdEg0Uk8yaTRpYk12cHd1SEZtcQ?oc=5"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://img.yna.co.kr/photo/yna/YH/2026/09/13/PYH2026091307140001300_P2.jpg",
+    "source": "연합뉴스"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 예금이자 다시 4%대 돌아왔음 👀 ② 은행들이 이자 경쟁 붙었음 🔥 ③ 주식 대신 예금? 4%대 상품 다시 나옴 👀",
+   "은행별 실제 최고 금리·상품명은 기사 본문으로 확인(이번 글은 제목·요약 기준)",
+   "우대조건 포함 금리인지 확인"
+  ],
+  "videos": [],
+  "status": "draft"
+ },
+ {
+  "id": "20261206-1130-2",
+  "createdAt": "2026-12-06T02:30:00.000Z",
+  "date": "2026-12-06",
+  "slot": "11시",
+  "category": "미국 증시",
+  "topic": "개인투자자 하반기 美 주식·채권 33조원 순매수, 반기 역대 최대(KBS·이투데이·서울경제TV) — 코스피 급락 속 해외 이동, 7일부터 美 주식 23시간 거래 / 코스피 5,241.55(-5.01%)·나스닥 -2.37%·달러/원 1,322.7",
+  "imageTitle": "개미 돈 33조, 미국으로",
+  "imageHighlight": "33조",
+  "imageData": "하반기 美 주식·채권 순매수 역대 최대 · 코스피 5,241.55(-5.01%)",
+  "body": "국장 대신 미장, 숫자로 나왔음 😱\n\n1) 올해 하반기 개인투자자의 미국 주식·채권 순매수가 약 33조원\n2) 반기 기준 역대 최대라고 함\n3) 같은 기간 코스피는 크게 출렁였음. 12/4에도 코스피 -5.01%(5,241.55), 코스닥 -5.92%\n4) 그런데 미국도 편하진 않음. 지난 금요일 나스닥 -2.37%, 필라델피아 반도체 -6.40%\n5) 내일(7일)부터는 미국 주식 23시간 거래가 시작돼 한국 낮 시간에도 사고팔 수 있음\n\n순매수가 뭐냐면!\n산 금액에서 판 금액을 뺀 것. 33조원어치를 '더 많이 샀다'는 뜻임\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 해외 투자는 주가에 더해 환율(달러/원 1,322.7원)까지 같이 움직임\n→ 이번 주 FOMC(미국 금리 결정)·CPI(소비자물가)·브로드컴 실적이 미국장 방향을 가를 변수\n\n개미일수록 낮 시간 거래가 열렸다고 자주 사고팔기보다, 호가가 얇은 시간대 급변동은 조심하고 추세 확인 후 나눠서 대응하는 게 안정적일 듯\n\n📌 본 글은 정보 제공 목적이며 투자 권유가 아닙니다.",
+  "sources": [
+   {
+    "name": "KBS 뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TbHpMVk50cGw4N2VNYU16a1NKd2NTb1FCZ0pJZVpjT1g0cm1uLU1Sb3B5TmpRRThYNVJPTWpZTUxJekYxZl9ET2ZneGhfb0Z4NC15eUlPaDFoeVE?oc=5"
+   },
+   {
+    "name": "이투데이",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1CTmdmWHFLWTNabXRVOTFSTUoxYVZ2MWFHWVQtM1BOem81MlBnbEN3V1pkbVBzNXljMWtzUXk5emtYdmtMUEQwR2ZNVFdNdkdiNnVKNg?oc=5"
+   },
+   {
+    "name": "서울경제TV",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQSHczNDR6dTR0VTJNZS0wUDlmdHV0SUpaRnM0ZHk3R2dIckhDMmdaRWtjdzhDbFg3VDB4NHhJSGd6WVIzYlJ2YklTWkwxbTV4N3VlZEZ2VWJXcXpwUXhacUV6RlM?oc=5"
+   },
+   {
+    "name": "이투데이",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ncGpVSnZZdFNIOVhGandnR09tSW5WVzRHVmZ5V3BhNmJTOG1nazdrNTc0akgwMjVNSVc0cTZ4emtmTmhyY20td0NBOWFYZF80SUN1ag?oc=5"
+   }
+  ],
+  "images": [],
+  "checks": [
+   "첫 줄 후보: ① 국장 대신 미장, 숫자로 나왔음 😱 ② 개미 돈 33조가 미국으로 갔음 👀 ③ 반기 역대 최대, 서학개미 또 기록 🔥",
+   "33조원 집계 기준(주식·채권 합산, 기간) 기사 본문 확인",
+   "23시간 거래 시작일은 기사 기준 7일(전날 11:30 글은 6일로 적음 — 최신 기사 기준 7일)",
+   "환율 1,322.7원은 야후 기준, 기사 시점과 차이 가능"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
