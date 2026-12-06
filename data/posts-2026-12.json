@@ -5677,5 +5677,61 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261206-2330-1",
+  "createdAt": "2026-12-06T14:30:00.000Z",
+  "date": "2026-12-06",
+  "slot": "23시",
+  "category": "코인",
+  "topic": "[후속] 비트코인 한때 47,000달러 상회 후 45,896달러(+6.69%)·원화 6,305만원 — 머스크 \"비트코인 양자·AI 위협에도 안전\" 글에 \"True\" 동의(매일신문·이데일리·BeInCrypto), 바이낸스→익명 BTC 4건 대량 이체 최대 47,581 BTC(코인니스) / 7일 -27.5%(코인리더스)·공포탐욕 8",
+  "imageTitle": "비트코인, 4만7천 찍고 숨고르기",
+  "imageHighlight": "4만7천",
+  "imageData": "BTC 45,896달러(+6.69%) · 원화 6,305만원 · 공포탐욕 8",
+  "body": "머스크 한마디에 비트코인이 하루 만에 6% 넘게 뛰었음 👀\n\n1) 비트코인이 오늘 밤 한때 47,000달러를 넘었다가 지금은 45,896달러(+6.69%)\n원화로는 6,305만원(+6.22%), 이더리움도 195만7천원(+6.76%)\n\n2) 계기는 일론 머스크\n\"비트코인은 양자·AI 암호 위협에도 극도로 안전하다\"는 글에 \"True(맞음)\" 한 마디로 동의함\n\n3) 이번 주 하락의 핵심이 바로 \"AI가 암호 체계를 뚫을 수 있다\"는 공포였음\n앞서 오픈AI·앤트로픽도 \"양자내성암호 표준엔 영향 없다\"고 선을 그었음\n\n4) 같은 시간, 바이낸스 지갑에서 익명 주소로 BTC 대량 이동이 4건 연속 잡힘\n가장 큰 건이 47,581 BTC(약 21.9억달러). 목적은 아직 확인 안 됨\n\n5) 고래 이동이 뭐냐면!\n큰 물량이 거래소 밖으로 나가는 것. 보관용일 수도, 거래소 내부 지갑 정리일 수도 있어서 바로 호재·악재로 단정하긴 어려움\n\n그래서 우리랑 무슨 상관이냐 ⭐\n반등은 했지만 7일 기준으론 여전히 -27% 안팎, FTX 때보다 깊은 하락이라는 분석까지 나왔음\n공포탐욕 지수 8 = 아직 \"극단적 공포\". 한 사람의 말로 오른 반등은 쉽게 되돌려질 수도 있음\n다음 주 美 FOMC·CPI까지 겹쳐 있어서 변동성은 계속 클 듯\n\n개미일수록 머스크 한 마디에 따라 뛰어들기보다, 반등이 며칠 이어지는지 확인한 뒤 나눠서 대응하는 게 안정적일 듯\n단, 이번 주 청산이 수십억 달러 단위였던 만큼 레버리지는 특히 조심!\n\n📌 정보 공유 목적이며 투자 권유가 아닙니다. 투자 판단과 책임은 본인에게 있습니다.",
+  "sources": [
+   {
+    "name": "매일신문",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5CdHRYbms5WmY5dUNZMnNVWXlqc0ZHczF5bWhIYTBZanpIUEl6Rm9oZEJjZENwYjEtelU3dXpnWW56N1A2UEZsb3piM3lVblpEODE0REppbzhmaDdHWlRKQS1n?oc=5"
+   },
+   {
+    "name": "이데일리",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbzJRdUdhbFlxZ3hDcjlpNnFCUTdGWC1fc3l6cHpmb1UwVHZRd0V6UjlqbFBVbGNTUUo3SVdXbUdJbVR4dTR4eTlVbVlxTk1iaENzTEJ5U0NlMWJYZFpCdlJJcEJOaFVMbDVtVDAwdUdWQ09Hc3B1aEhFaS1iRnk1aA?oc=5"
+   },
+   {
+    "name": "BeInCrypto",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBaRi01UGItc1ZsS3dpMElhcFdmUm9jZFhTVDBPampkSWJ1dGNfNi1NQk9rQ09iS3FzQTZMenVwN2ticE5zOVFOUm1RMDhnN1JFdlpwbFg5bzFUTkNnQ3dVaTNwanV5OXVKcXo0UngxTFlRaEdEZnl5ei16VEo?oc=5"
+   },
+   {
+    "name": "Decrypt",
+    "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai"
+   },
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1178258"
+   },
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1178250"
+   },
+   {
+    "name": "코인리더스",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1fREFJZmFSeDFqSXNNT2ZZemdWeTlhcE9KLUM1YmI1VUVFTUJSMEVwVFJ1d3cwSzNTVVZsMzBtSUQ2cmpWMkxUem13?oc=5"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://cdn.decrypt.co/wp-content/uploads/2025/05/AI-decrypt-style-03-gID_7.png",
+    "source": "Decrypt"
+   }
+  ],
+  "checks": [
+   "BTC·ETH 가격은 23:26 기준(장중). 올리기 직전 다시 확인",
+   "47,000달러 상회·바이낸스 BTC 이체는 코인니스 단독 출처(웨일 얼럿 인용), 이체 목적 미확인",
+   "\"7일새 27.5%, FTX 때보다 깊다\"는 코인리더스 보도 기준",
+   "첫 줄 후보: ① 머스크 한마디에 비트코인이 하루 만에 6% 넘게 뛰었음 👀 ② 비트코인 4만7천 찍었는데, 아직 안심하긴 이름 🔥 ③ \"True\" 네 글자에 비트코인이 움직였음 😱"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
