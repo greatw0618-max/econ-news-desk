@@ -5571,5 +5571,79 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261206-1930-1",
+  "createdAt": "2026-12-06T10:30:00.000Z",
+  "date": "2026-12-06",
+  "slot": "19시",
+  "category": "미국 증시",
+  "topic": "엔비디아, 재무보고 내부통제 문제로 3분기 보고서(10-Q) 제출 연기·기한 넘김(한국경제) / 필라델피아 반도체 -6.40%·나스닥 -2.37%(12/5 종가), 다음 주 브로드컴 실적·FOMC",
+  "imageTitle": "엔비디아, 보고서 못 냈다",
+  "imageHighlight": "못 냈다",
+  "imageData": "필라델피아 반도체 9,362.48 (-6.40%) · 나스닥 24,186.78 (-2.37%) · 12/5 종가",
+  "body": "AI 대장주 엔비디아가 숙제를 제때 못 냈음 😱\n\n1) 엔비디아가 3분기 실적 보고서(분기보고서) 제출을 연기했음\n2) 이유는 \"재무보고 체계에 구멍이 뚫렸다\"는 것, 제출 기한도 이미 넘긴 상태라고 함\n\n내부통제 문제가 뭐냐면!\n회사 숫자가 제대로 집계·검증되는지 확인하는 내부 장치에 허점이 있다는 뜻임. 숫자가 틀렸다는 확정은 아니지만, 다시 들여다봐야 한다는 신호임\n\n3) 시장에서는 회계 처리에 대한 의견 차이가 있었던 것 아니냐는 우려도 나오는 중\n4) 그 전부터 AI주는 이미 흔들리던 중이었음. 금요일 미국장에서 필라델피아 반도체지수 -6.40%, 나스닥 -2.37%로 마감\n5) 다음 주에는 브로드컴 실적과 올해 마지막 FOMC(미국 금리 회의)까지 몰려 있음\n\n그래서 우리랑 무슨 상관이냐 ⭐\n엔비디아는 AI 반도체 흐름의 기준점이라, 여기서 불확실성이 커지면 삼성전자·SK하이닉스 같은 국내 반도체주 심리에도 바로 번질 수 있음. 월요일 장 시작 전 추가 설명이 나오는지가 관건임\n\n개미일수록 소식 나온 직후 급변동에 따라 들어가기보다, 회사 해명과 브로드컴 실적까지 확인한 뒤 방향을 보는 게 안정적일 듯\n\n📌 투자 권유가 아닌 정보 공유 목적의 글이며, 투자 판단과 책임은 본인에게 있습니다.",
+  "sources": [
+   {
+    "name": "한국경제",
+    "url": "https://www.hankyung.com/article/2026120623901"
+   },
+   {
+    "name": "한국경제",
+    "url": "https://www.hankyung.com/article/2026120622557"
+   },
+   {
+    "name": "펜앤마이크",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tWjBkcl9DOWdnVkM3NUNpVDM4SDZBOEZVb0NsYUdxVGlBWEV0LVJERE5PM2VYTV9ESUltbzhYT1RTUjc4Y1lfdUhQZnlLaWJMREZJaldWZVhLU0otMkJtQldLbUxrSjNKUTI00gFvQVVfeXFMTlJpVzU0WW9xaU5iRVk3VTl0QzdUZHhKaW5zSlhjelBWeWhwcjRhNnVtaVFUckRhSUo0MUlFdFh4Q2tMT3JBVTlydmg4RExSXzM4YUJSOUtiR3Z4cVhTYzJuNTM5TXM5UzEycVBBcFRF?oc=5"
+   }
+  ],
+  "images": [],
+  "checks": [
+   "첫 줄 후보: ① AI 대장주 엔비디아가 숙제를 제때 못 냈음 😱 ② 엔비디아 실적 보고서가 멈췄다 👀 ③ 반도체 -6% 다음 날 나온 엔비디아 소식 🔥",
+   "기사 본문 요약이 수집되지 않아 제목 기준으로 작성함. 연기 사유(내부통제 취약점)·제출 기한 경과·'젠슨황과 회계 불일치 우려'의 정확한 의미는 한국경제 원문으로 확인 필요",
+   "사실상 한국경제 단독 보도(국내). 해외 원문(엔비디아 공시·Reuters 등) 확인 권장",
+   "필라델피아 반도체·나스닥 수치는 12/5(금) 종가. 지수 하락은 보고서 연기 보도 전이므로 인과로 쓰지 않음"
+  ],
+  "videos": [],
+  "status": "draft"
+ },
+ {
+  "id": "20261206-1930-2",
+  "createdAt": "2026-12-06T10:30:00.000Z",
+  "date": "2026-12-06",
+  "slot": "19시",
+  "category": "코인",
+  "topic": "[후속] 비트코인 반등, 45,000달러 회복(코인니스·이코노미블록, 현재 44,911달러 +4.40%)·이더리움 1,400달러 돌파(토큰포스트, 원화 195만원 +6.38%) — 그래도 공포탐욕 8 극단적 공포·한 달 새 반토막(매일경제) / 김프 4.37%",
+  "imageTitle": "비트코인, 4만5천 다시 넘었다",
+  "imageHighlight": "다시",
+  "imageData": "BTC 44,911달러 (+4.40%) · ETH 195만원 (+6.38%) · 공포탐욕 8",
+  "body": "주말 저녁, 코인이 고개를 들었음 👀\n\n1) 비트코인이 45,000달러를 다시 넘었음 (19시 기준 44,911달러, +4.40%)\n2) 어제 밤 41,000달러 아래까지 밀렸던 걸 생각하면 꽤 빠른 되돌림임\n3) 이더리움도 1,400달러를 돌파, 원화로는 195만원(+6.38%)까지 올라옴\n4) 솔라나 +5.89%, 도지코인 +4.72% 등 주요 코인도 같이 반등 중\n\n근데 아직 분위기는 차가움\n5) 코인 공포·탐욕 지수는 8로 여전히 '극단적 공포' 구간\n6) 비트코인은 한 달 새 거의 반토막 난 상태라, 이번 반등은 낙폭의 일부를 되돌린 수준임\n\n공포·탐욕 지수가 뭐냐면!\n가격 변동성, 거래량, SNS 분위기 등을 모아 0~100으로 시장 심리를 나타낸 숫자임. 낮을수록 겁먹은 상태\n\n그래서 우리랑 무슨 상관이냐 ⭐\n급락 뒤 첫 반등은 진짜 바닥인지, 잠깐 숨 고르기인지 아직 알 수 없음. 다음 주 미국 FOMC와 AI 암호 공포 관련 후속 소식에 따라 다시 크게 흔들릴 수 있음\n\n개미일수록 반등 첫날 따라붙기보다, 반등이 며칠 이어지는지 확인한 뒤 나눠서 대응하는 게 안정적일 듯. 단, 김치 프리미엄이 4%대라 국내 가격이 해외보다 비싼 점도 체크\n\n📌 투자 권유가 아닌 정보 공유 목적의 글이며, 투자 판단과 책임은 본인에게 있습니다.",
+  "sources": [
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1178245"
+   },
+   {
+    "name": "이코노미블록",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5HVmx5ZldIRnR4Rl9hcEFHVzRQaG9HRTgzSXBmeEpRajQ3ZjNFSDdrcUJDaHd4SUhrMVpNSndEajBrVnNubG9hQ1daOXU?oc=5"
+   },
+   {
+    "name": "토큰포스트",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Pa1lNa25IRGJKNmoyd2loa2NxeHRYdENaZzhFblN0ejNaMW01bDUxZW41eEx3SkdQTksxVGktUmVNc092N0tRNk5CUDFHdFVSTldDbkJzTDU?oc=5"
+   },
+   {
+    "name": "매일경제",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ycWFEQVRRZFBtcDhPYUxnUXg0U1pDSng2bkVQU2RnLXM2aFVESVBnLTMtRElYYlBRVnNwejRWRGNjMG85VUpZZXNQSEc5Q0cwOXc?oc=5"
+   }
+  ],
+  "images": [],
+  "checks": [
+   "첫 줄 후보: ① 주말 저녁, 코인이 고개를 들었음 👀 ② 비트코인 4만5천, 다시 찍었다 🔥 ③ 반토막 코인, 반등 시작일까? 👀",
+   "코인 가격은 19:26 수집 시점 기준, 올리기 직전 다시 확인",
+   "'41,000달러 아래까지 밀림'은 12/5 23시 회차 게시글(코인니스) 기준",
+   "이더리움 1,400달러 돌파는 토큰포스트 단독 출처"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
