@@ -5442,5 +5442,83 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261206-1530-1",
+  "createdAt": "2026-12-06T06:28:06.889Z",
+  "date": "2026-12-06",
+  "slot": "15시",
+  "category": "미국 증시",
+  "topic": "다음 주부터 나스닥 23시간 거래 — 한국 낮 시간에도 美 주식 매매, 얇은 호가 주의(한국경제), 삼전닉스가 엔비디아와 같은 시간대 경쟁·코스피 수급 영향 관심(매일경제·한국경제) / 나스닥 -2.37%·코스피 5,241.55",
+  "imageTitle": "이제 낮에도 미국 주식",
+  "imageHighlight": "낮에도",
+  "imageData": "나스닥 23시간 거래 · 다음 주부터",
+  "body": "다음 주부터 미국 주식, 밤에만 하는 게 아님 👀\n\n1) 나스닥이 23시간 거래 체제로 바뀜\n한국 시간 기준 낮·점심시간에도 미국 주식을 사고팔 수 있게 됐음\n\n2) 지금까지 서학개미는 밤 11시 반(정규장) 전후에만 제대로 매매할 수 있었음\n이제는 출근길·점심시간에도 주문 가능\n\n3) 23시간 거래가 뭐냐면!\n정규장 앞뒤로 쉬는 시간을 거의 없애서 하루 23시간 동안 거래가 열려 있는 방식임\n\n4) 다만 낮 시간대는 거래하는 사람이 적음\n사려는 사람·팔려는 사람 주문(호가)이 얇아서 생각보다 비싸게 사거나 싸게 팔릴 수 있다고 함\n\n5) 국내 증시 쪽도 변화\n삼성전자·SK하이닉스가 같은 낮 시간에 엔비디아랑 투자금을 놓고 경쟁하는 구도가 됐다는 분석\n코스피 수급에 어떤 영향 줄지도 관심\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 밤새 엔비디아 보고 아침에 삼전닉스 대응하던 흐름이 낮에도 실시간으로 섞이게 됨\n→ 이번 주 나스닥 -2.37%처럼 변동이 큰 장에서는 낮 시간 가격이 더 크게 튈 수 있음\n\n개미일수록 거래 얇은 시간에 시장가로 급하게 사고팔기보다, 지정가로 나눠서 대응하는 게 안정적일 듯\n\n📌 투자 권유 아님. 투자 판단과 책임은 본인에게 있음",
+  "sources": [
+   {
+    "name": "한국경제",
+    "url": "https://www.hankyung.com/article/202612061870i"
+   },
+   {
+    "name": "한국경제",
+    "url": "https://www.hankyung.com/article/2026120512396"
+   },
+   {
+    "name": "매일경제",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1EVW1OZUt4SWI4SWtXaVVOcGRNR0tBYVZiY1QyTVJHMy1HYXZDTVZBRkRCa1NLZ2tGX3BTVVNvVkpqUWFzZkEtcHFCRWRuQ2JPcUNzWQ?oc=5"
+   },
+   {
+    "name": "아주경제",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGYnBMRnRtaTVXZ2lWSHNsalF4M1ZrSi15ZXZ3UXJzUTZWOHhwZ01FeWpmLVRPb2tQWDlqSjU0aV9LVlVpZGpUWFVZMWwxU0VYbHQwSEVSelV3d9IBWEFVX3lxTE93MS1WR3B0WTJiNXdFVFhMeV90akpsSkU1QnN3YUI0NjE4cXIyNTRHSTQ3MGdwQlZxcmhjUEhUX1RYeTFwME95SWtDTlVVN0RnN1IxaFJLZjE?oc=5"
+   }
+  ],
+  "images": [],
+  "checks": [
+   "시작일·정확한 거래 시간대(한국 시간)는 기사 본문으로 확인 필요 — 수집 기사는 '다음 주부터'로만 표기(11시 30분 회차 글은 '7일부터')",
+   "국내 증권사별 낮 시간 주문 지원 여부·범위 확인",
+   "첫 줄 후보: ① 다음 주부터 미국 주식, 밤에만 하는 게 아님 👀 ② 점심시간에 엔비디아 산다? 진짜 됨 🔥 ③ 서학개미 밤샘 끝? 낮에도 열리는 나스닥 👀"
+  ],
+  "videos": [],
+  "status": "draft"
+ },
+ {
+  "id": "20261206-1530-2",
+  "createdAt": "2026-12-06T06:28:06.889Z",
+  "date": "2026-12-06",
+  "slot": "15시",
+  "category": "거시경제·금리",
+  "topic": "다음 주 美 올해 마지막 FOMC·CPI 대기 + 日·英·캐나다·유럽까지 12월 금리인상 행렬 관측, 세계 긴축모드(머니투데이·이투데이·한국경제·연합인포맥스) / 美 10년물 5.022%·달러/원 1,322.7·VIX 21.67",
+  "imageTitle": "12월, 세계가 동시에 올린다",
+  "imageHighlight": "동시에",
+  "imageData": "美 10년물 5.022% · 달러/원 1,322.7",
+  "body": "다음 주, 금리가 한꺼번에 움직일 수도 있음 😱\n\n1) 다음 주 미국 연준이 올해 마지막 금리 결정(FOMC)을 함\n고용이 부진했는데도 시장은 인상 쪽에 무게를 두고 있다고 함\n\n2) FOMC가 뭐냐면!\n미국 기준금리를 정하는 연준 회의임. 여기서 올리면 전 세계 돈값이 같이 움직임\n\n3) 미국만이 아님\n일본·영국도 이달 기준금리를 올릴 거라는 전망이 나왔고, 캐나다·유럽까지 대기 중이라는 분석\n'세계 긴축 모드'라는 표현까지 나옴\n\n4) 같은 주에 미국 소비자물가(CPI)와 중국 수출·물가 지표도 나옴\n물가가 높게 나오면 '추가 인상' 얘기가 다시 커질 수 있음\n\n5) 지금 숫자\n미국 10년물 국채금리 5.022%, 달러/원 1,322.7원, 공포지수(VIX) 21.67\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 여러 나라가 동시에 금리를 올리면 주식·코인 같은 위험자산엔 부담\n→ 이번 주 코스피 -5%, 나스닥 -2%대, 비트코인 4만달러대까지 흔들린 상태라 발표 결과에 더 민감할 수 있음\n→ 국내 예금금리 4%대 경쟁도 이 흐름과 연결됨\n\n개미일수록 발표 직후 급변동에 바로 올라타기보다, 결과와 시장 반응을 확인한 뒤 움직이는 게 안정적일 듯\n단, 연준이 내년 인상 속도를 늦추겠다는 신호를 주면 시장이 반대로 반응할 수도 있음\n\n📌 투자 권유 아님. 투자 판단과 책임은 본인에게 있음",
+  "sources": [
+   {
+    "name": "머니투데이",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HQmRXTXlOY25velJUNzJybHl0ZFJmd1NVZ0hlZzM1blpvUDNBYktwVEtpWnZsYVJubjN1TXh6M2RqVzlhMXQ3TWo4ZWZKYUtKSGdINndqLUljZ1hmZUFxTS1hQkN2V1da0gFuQVVfeXFMT2hBdjBKUkVMb3BPbUhYaHpPd0ZoMkRuUW55cXk4dEJLN0xEMmV3LW9vYjJmVFFsSTN1a2xra3pIZVRQSFJCd3YtTVlaQU9fWmk2UTdsdWtrRmU5UmVscGVESGx5cktTNE5rYUJEOXc?oc=5"
+   },
+   {
+    "name": "이투데이",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XcnliUmhFN2NfLU1MOG8tcFNPUVJTZDJnNVRMM1A2ZGs4Uk4tOG5XWHZudzlvTVNpODJSTlE5TG9pUUNQZy1Sa1VSc2FiRUJUTGNycw?oc=5"
+   },
+   {
+    "name": "한국경제",
+    "url": "https://www.hankyung.com/article/202612062032i"
+   },
+   {
+    "name": "메트로신문",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84TDdmU0U0UEw5N1FxN3lkcUg5M3Vna2NBV3lOMnhGb3RTLWdsdFpwbzY2MVhsSDVQSk9YUTM2WXdhamk3ck1Na0NVZ19TbkxZU0pGbE82dzJJaVZMbnFNSg?oc=5"
+   }
+  ],
+  "images": [],
+  "checks": [
+   "FOMC·CPI·일본·영국 금리 결정의 정확한 날짜(한국 시간)는 기사 본문으로 확인 후 넣을 것 — 수집 기사 제목엔 날짜 없음",
+   "일본·영국·캐나다 인상은 '전망'임(확정 아님)",
+   "JTBC 기사(3-33) '미 연준 금리 동결' 제목은 다른 국면 보도로 보여 제외 — 올리기 전 최신 상황 확인",
+   "05시 30분 회차 '연준, 3번 더 올린다?'와 겹치지 않게 글로벌 동시 인상·주간 일정 중심으로 작성",
+   "첫 줄 후보: ① 다음 주, 금리가 한꺼번에 움직일 수도 있음 😱 ② 미국만 올리는 게 아니었음 👀 ③ 12월, 세계 중앙은행들이 줄줄이 올린다? 🔥"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
