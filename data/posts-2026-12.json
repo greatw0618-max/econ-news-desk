@@ -5919,5 +5919,68 @@
    "미국 지수는 12/5(금) 종가, 오늘 장 시작 전 재확인"
   ],
   "videos": []
+ },
+ {
+  "id": "20261207-0730-1",
+  "createdAt": "2026-12-06T22:30:00.000Z",
+  "date": "2026-12-07",
+  "slot": "07시",
+  "category": "코인",
+  "topic": "비트코인 반토막 배경 'AI가 암호 약점 찾았다' — 오픈AI·앤트로픽 미공개 모델이 일부 인터넷 암호 약점 발견 공개, NSA AI 암호연구 제한 검토·구글/오픈AI/앤트로픽 연구 중단(Reuters·The Block), 세계 최대 거래소 새 지갑 이전(조선일보), 하루 실현손실 사상 최대 40억달러(99Bitcoins) / BTC 46,229달러(+7.46%) 반등·공포탐욕 8",
+  "imageTitle": "비트코인 반토막, 범인은 AI 공포",
+  "imageHighlight": "AI 공포",
+  "imageData": "비트코인 46,229달러 (+7.46%) · 공포·탐욕 지수 8 (극단적 공포)",
+  "body": "비트코인이 한 달 새 반토막 난 진짜 이유, 'AI가 암호를 뚫는다'는 공포였음 😱\n\n1) 시작은 지난 토요일. 오픈AI와 앤트로픽이 아직 공개 안 한 AI 모델이 일부 인터넷 암호에서 약점을 찾아냈다고 밝혔음\n\n2) 이어서 미국 국가안보국(NSA)이 AI로 암호를 연구하는 작업 자체를 제한하는 방안을 검토 중이라는 보도가 나왔고, 구글·오픈AI·앤트로픽은 관련 연구를 멈췄다고 함\n\n3) 코인에 왜 치명적이냐면! 비트코인 지갑도 결국 '암호 서명'으로 지켜지는 구조라서 이 암호가 약해지면 지갑 보안 자체가 흔들림\n\n4) 실제로 세계 최대 거래소가 보관 중인 코인을 새 지갑으로 옮기기로 했고, 오래된 방식의 지갑 약 200만 개가 위험할 수 있다는 경고도 나왔음\n\n5) 공포가 매도로 이어지면서 비트코인 보유자들이 하루에 확정한 손실이 사상 최대인 약 40억 달러(약 5조 원)로 집계됐음\n\n6) 지금은 하루 만에 7%대 반등해서 46,229달러(+7.46%)까지 올라왔지만, 공포·탐욕 지수는 8로 여전히 '극단적 공포' 구간임\n\n그래서 우리랑 무슨 상관이냐 ⭐\n이번 하락은 금리나 실적이 아니라 '기술 보안'에 대한 공포가 원인이라 숫자로 바닥을 재기 어려움. 앞으로는 가격보다 거래소·지갑 보안 대응 뉴스가 방향을 정할 가능성이 큼\n\n개미일수록 반등 첫날에 쫓아가기보다, 보안 이슈가 정리되고 추세가 확인된 뒤 나눠서 대응하는 게 안정적일 듯. 단, 이번 주 목요일 FOMC(미국 금리 결정)도 겹쳐 있어서 변동성은 한 번 더 커질 수 있음\n\n거래소에 코인 맡겨 둔 분들은 내 거래소의 보안 공지부터 한 번 확인해 보자!\n\n📌 투자 권유가 아닌 정보 공유 목적의 글이며, 투자 판단과 책임은 본인에게 있습니다.",
+  "sources": [
+   {
+    "name": "The Block",
+    "url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823"
+   },
+   {
+    "name": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ?oc=5"
+   },
+   {
+    "name": "조선일보",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORGd2T0dIWTNYQndzaUlTbkRKVXotTkQ3ZDBXS0hVdnh0aEZyVnNlTGdwclBHbDB1R2FVNTZrb1dLR000RTZnaWVjUUg0SGlNZXpjaV83X2NzR2o1cEJFQnNvSjJxdFcxSVEyNXRQWm9iOEJpVWFvM2lPOW5WQXFQcmxaZw?oc=5"
+   },
+   {
+    "name": "포커스온경제",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02bzlaY0dIaEwwN0NySGNqNzJBNDltT0FjOUpia2JTVUNqYV94VzN2T1RZSWh0SVhIZmltbk43MnhVSEJUWnhMUHo1RHJSRHNHQ1pJLUliVklORHBKTG1R?oc=5"
+   },
+   {
+    "name": "99Bitcoins",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcEZOdW1DOTVYR1lRVXM2RlZnSnV5MDBGZFk3UnRUYk9VWGFJU3RkMVcwSk9YSHZ2TjlDM0o5cHhaV3hpU0E0blMwV0FJYTMtb0dZdHUweDB2MTlOSFRsYWhvSFJJTmhHMHpBR3VlSFVCWnJ1WG1GUF9PdWJaLTFMUg?oc=5"
+   },
+   {
+    "name": "부산일보",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16Z2tNQi0yUVZxTWZIcnU2Mlc0RENkVkZobFpGeDJvUnczUGpwNGlaZXJTdEY4RWdGdVFkdVJTaHh4YnRkUUZIWnJMUkJQTE5NQWlyN0UyQXNxdF9YVXN5c2FET1lOZU5lT203anBMU3FCRnNj?oc=5"
+   },
+   {
+    "name": "크립토tv (유튜브)",
+    "url": "https://www.youtube.com/watch?v=k67pkPfGJhU"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-57585409.jpg",
+    "source": "The Block"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보 1: 비트코인이 한 달 새 반토막 난 진짜 이유, 'AI가 암호를 뚫는다'는 공포였음 😱",
+   "첫 줄 후보 2: 코인 폭락의 범인이 금리가 아니라 AI라고?? 👀",
+   "첫 줄 후보 3: 하루에 5조 원 손실 확정… 비트코인 시장에 무슨 일이 있었냐면 🔥",
+   "NSA 제한 검토·구글/오픈AI/앤트로픽 연구 중단은 해외 단독 보도(Reuters, The Block 인용)",
+   "'세계 최대 거래소 새 지갑 이전'은 조선일보 단독, 거래소 이름은 기사 본문에서 확인 필요",
+   "'구식 지갑 200만 개 위험'은 포커스온경제 단독 출처",
+   "'하루 실현손실 사상 최대 40억 달러'는 99Bitcoins 단독 출처, 원화 환산(약 5조 원)은 달러/원 1,317원 기준 어림값",
+   "비트코인 46,229달러(+7.46%)는 07:26 KST 시세, 올리기 직전 다시 확인",
+   "유튜브 자막 못 가져옴(이 PC 크롬 연결 없음) — 영상 내용은 제목·설명만 반영"
+  ],
+  "videos": [
+   "k67pkPfGJhU"
+  ],
+  "status": "draft"
  }
 ]
