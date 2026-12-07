@@ -6939,5 +6939,135 @@
    "268GgwJWLm0"
   ],
   "status": "draft"
+ },
+ {
+  "id": "20261208-0730-1",
+  "createdAt": "2026-12-07T22:35:00.000Z",
+  "date": "2026-12-08",
+  "slot": "07시",
+  "category": "미국 증시",
+  "topic": "[후속·마감] 뉴욕증시 마감 — 나스닥 -1.49%·필라델피아 반도체 -3.96%·테슬라 -10.37%(368.08달러, 스페이스X 합병 결렬)·엔비디아 약 -5.7%(법무책임자 의회 면담 기록이 젠슨 황 설명과 엇갈림, CNBC)·번스타인 메모리 정점 경고로 마이크론 급락, VIX 23.26 → 오늘 코스피 5,200선 시험대, 이번 주 FOMC·CPI·브로드컴 슈퍼위크",
+  "imageTitle": "반도체 -4%, 국장 5200 시험대",
+  "imageHighlight": "-4%",
+  "imageData": "필라델피아 반도체 8,991.85 (-3.96%) · 나스닥 23,826 (-1.49%) · VIX 23.26",
+  "body": "미국장 마감 성적표 나왔음… 오늘 국장 첫 시험대 👀\n\n1) 어젯밤 뉴욕증시 3대 지수 일제히 하락 마감\n나스닥 -1.49%, S&P500 -1.02%, 다우 -0.67%\n\n2) 제일 크게 빠진 건 반도체\n필라델피아 반도체지수 -3.96%, 엔비디아 약 -5.7%\n\n3) 테슬라는 -10.37%(368.08달러)로 마감\n스페이스X와 합병 협상이 기업가치 이견으로 결렬된 게 직격탄\n\n4) 엔비디아엔 악재가 하나 더 붙었음\n미 하원 위원회가 엔비디아 법무책임자 면담 기록을 공개했는데, 고객사 '메가스피드' 판매 차단 건에 대한 설명이 젠슨 황 CEO 말과 엇갈린다는 보도\n\n5) 메모리 쪽도 찬바람\n번스타인이 \"메모리 가격 정점 임박\"이라며 마이크론 투자의견을 낮췄고, 마이크론·샌디스크 급락\n\nVIX(공포지수)가 뭐냐면!\n미국 증시가 앞으로 얼마나 출렁일지 시장이 예상하는 지표임. 지금 23.26(+7.34%), 20을 넘으면 불안이 커졌다는 신호로 봄\n\n그래서 우리랑 무슨 상관이냐 ⭐\n코스피는 삼성전자·SK하이닉스 비중이 커서 미국 반도체 흐름을 따라가는 날이 많음\n어제 코스피 마감 5,223.94 → 오늘은 5,200선을 지키느냐가 첫 관문이라는 분석\n게다가 이번 주는 FOMC(미국 금리 결정)·CPI(소비자물가)·브로드컴 실적이 몰린 '슈퍼위크'\n\n개미일수록 장 시작 직후 급변동에 따라붙기보다, 오전 흐름 확인하고 나눠서 대응하는 게 안정적일 듯\n단, 이번 주는 큰 일정이 줄줄이라 하루 움직임만 보고 방향을 단정하긴 이름\n\n📌 이 글은 투자 권유가 아닌 정보 공유 목적이며, 투자 판단과 책임은 본인에게 있음",
+  "sources": [
+   {
+    "name": "연합인포맥스",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5STkxwZlpGem0yQ2FZQmF4RFd4T1Vsa1ZteGRaY2YtRElFMHdkOE4xNEIyeW1xQnFzbFpuVUdjbkk3T0FFa3NzV2pNZWdjQVJ6em56YnMwTGlxOXB2MEg3RXRkWXlsYzd2ckFVQm5XSEs?oc=5"
+   },
+   {
+    "name": "머니투데이",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zeDR5V014cFBvR2NVdmIzMnpXNUk3S08wbmNDRkhSbGlGNWo1Y2lmeG52MmloMmNLR21wWkVLNVBtYWs5R1Q0ODlEQUZfbWVmRFBUT1BTb0VlZWFMMG52bzJKUGFoNnhk0gFuQVVfeXFMTVYwNHRMeXFWMzBCZGtYYkNDa3l6V0xPTzJudDNpcHItdHg3ZXZKaEM3Zm4yMkNYb0Y2Sy0wYjIybDlrc2hSTko5Um9OZ3RaNmd3UWx3TlNIQ0lVWnNuN1ZuM1RnU3BKaFR3OEgzM2c?oc=5"
+   },
+   {
+    "name": "Nasdaq",
+    "url": "https://www.nasdaq.com/articles/stock-market-today-dec-7-tesla-and-spacex-call-historic-merger-sending-tesla-stock"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html"
+   },
+   {
+    "name": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261208011700009"
+   },
+   {
+    "name": "EBN",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sY1ljT0kyb3FQVmhHaUF3YzUxaXE0T2xMOHY5b3IxUGdZcThSbzN6dXRPNnREQmFGMXlsNWdfR3hRZWM0SlI4T2x0amVxM1YxU0R2OXczVTV4Z2tUZ2xDd1RIdmlCVmp3?oc=5"
+   },
+   {
+    "name": "아시아경제",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBEbzRyUGRWbTFNNjVreXYyZlZGWDhBa1l2Y1lXUTZ6d1poOGRsVTBWbEs4SVRnRi1fZjR1ZHZQSDlWaENCRDlUS1QyXzNTdHRqWU1sWjBhMU9MNmFwM2tTOA?oc=5"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://content-media.investing.com/trkd-images/LYNXMPEMB60VD_L.jpg",
+    "source": "Investing.com"
+   },
+   {
+    "url": "https://img.yna.co.kr/photo/etc/af/2026/12/08/PAF20261208004401009_P2.jpg",
+    "source": "연합뉴스"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 미국장 마감 성적표 나왔음… 오늘 국장 첫 시험대 👀 ② 반도체 -4%, 밤사이 무슨 일이 있었냐면 🔥 ③ 테슬라 -10%·엔비디아 -6%… 오늘 코스피는? 😱",
+   "엔비디아 -5.7%는 기사 기준(시세 표에 없음). 마감 등락률 확인 필요",
+   "시세 표의 코스피 변동률(-5.33%)은 전일 기준값 오류로 보여 본문엔 마감 지수(5,223.94)만 씀. 어제 마감 등락률 확인 필요",
+   "엔비디아 법무책임자 면담 기록·메가스피드 건은 해외 단독 보도(CNBC). 본문 유료 여부와 세부 내용 확인 필요",
+   "'5,200선 방어 시험대'는 EBN 단독 분석",
+   "01시 게시글(테슬라 정규장 장중 -11.93%) 후속: 마감치로 갱신하고 오늘 국장 관점 추가"
+  ],
+  "videos": [],
+  "status": "draft"
+ },
+ {
+  "id": "20261208-0730-2",
+  "createdAt": "2026-12-07T22:35:00.000Z",
+  "date": "2026-12-08",
+  "slot": "07시",
+  "category": "코인",
+  "topic": "비트코인 바닥 논쟁 — 양자컴퓨터 FUD 투매 뒤 BTC 47,741달러(+2.87%)·2월 이후 최대 상승(코인리더스) vs 공포·탐욕 6 극단적 공포, 갤럭시 '하락 과도' vs 비트파이넥스 '3.6만달러 시험 가능성', 김치 프리미엄 3.23%·국내 거래대금 2.3배(연합뉴스), 이번 주 FOMC",
+  "imageTitle": "공포지수 6, 비트코인 바닥?",
+  "imageHighlight": "바닥",
+  "imageData": "BTC 47,741달러 (+2.87%) · 공포·탐욕 지수 6 (극단적 공포) · 김프 3.23%",
+  "body": "비트코인 다시 4만7천 달러대… 근데 공포지수는 아직 바닥 😱\n\n1) 비트코인 47,741달러, 하루 +2.87%\n원화로는 6,469만9천원(+1.88%)\n\n2) 지난주엔 'AI·양자컴퓨터가 비트코인 암호를 깰 수 있다'는 공포(FUD)에 투매가 쏟아졌음\n\nFUD가 뭐냐면!\n공포(Fear)·불확실성(Uncertainty)·의심(Doubt)의 줄임말. 확인 안 된 불안이 퍼지면서 매도가 몰리는 현상임\n\n3) 반등은 나왔지만 코인 공포·탐욕 지수는 6, '극단적 공포' 구간 그대로\n\n4) 바닥이냐 아니냐, 시장 시각은 갈림\n- \"하락이 과도했다, 보안 업그레이드에 확신이 생기면 반등\"(갤럭시디지털)\n- \"바닥 잡기 전 3만6천 달러선 시험 가능성\"(비트파이넥스)\n시장에서 주목하는 가격대는 위로 5만 달러 회복 여부, 아래로 3만6천 달러선\n\n5) 이번 주 가장 큰 변수는 미국 금리 결정(FOMC)\n0.25%p 인상이 유력하다는 전망이 많음. 금리가 오르면 코인 같은 위험자산엔 부담\n\n그래서 우리랑 무슨 상관이냐 ⭐\n김치 프리미엄 3.23%, 해외보다 국내에서 비트코인이 비싸게 거래 중\n급락 뒤 국내 거래소 거래대금이 2.3배로 늘었다는 보도 → 국내 개미들이 반등 기대하고 몰렸다는 뜻\n해외 가격이 그대로여도 프리미엄이 줄면 국내 가격은 더 빠질 수 있음\n\n개미일수록 '바닥 맞히기' 하려 말고, FOMC 결과 나오고 추세가 확인된 뒤 나눠서 대응하는 게 안정적일 듯\n단, 변동성이 큰 구간이라 레버리지는 특히 조심\n\n📌 이 글은 투자 권유가 아닌 정보 공유 목적이며, 투자 판단과 책임은 본인에게 있음",
+  "sources": [
+   {
+    "name": "크립토tv (유튜브)",
+    "url": "https://www.youtube.com/watch?v=YNSHazut9B8"
+   },
+   {
+    "name": "코인리더스",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5OblQ4ckNUdmlodmhBeUJhdE9MM3luTUJxQ2JuaDItREpPbVBHMDJvdmpoTTRBNERBLXBveEJscnVxb0lzdU1SV0V3?oc=5"
+   },
+   {
+    "name": "코인리더스",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5EaVZvYVBjOTNfUDc2OW01MlFWMEx5cTRSYkphTjRYNW1lRXFFY20wX3E4TTVnVHZFdTJFY3ZDRWpIMHNoV25KTmlR?oc=5"
+   },
+   {
+    "name": "이데일리",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMVkycVNDdE11cmRQTFpFRjA0d3J3OWR0YndiRUV5TzRCdFFaQS1ET0tnU0Y1WmE5WWZNNXo0SDJnNklVc05raVppcU9OZVJIdzl2bEtkT0JQS3JUN0F3eVc1Zlh2UUVqX2FQckFmdkM4TjlPOVFTY3ZRYXhKZjc5bA?oc=5"
+   },
+   {
+    "name": "TMGM",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOHJlaDVacFpPdmI1MTRCS05odjVBYUlHUTJTZkVicjBqcENkVmpPUldBeFNJaUVsVFdURzVYQVdLMnhrU2JDUFBBTElXcWh4WnZIQkNfNEw5UHFLaUQyRllCUjB0bldIbjlXR2dUaVB3Q3pub2FlSjJ1SUJXQTBuUm1tdWRBdFZHdFNweGk2ZUZDTEd1SUVwYXhrbXUwbEhzeko2bTlNbUczbkhsNERVZlh6Sk90NDd4Ul9MeHhn?oc=5"
+   },
+   {
+    "name": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261207154700002"
+   },
+   {
+    "name": "뉴시안",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mUFhiT3lMdGVoNHdRT0xEeDc2QzhLSGRxYW40Z3pnOFkxbFNnWGhFdVA1RW1mUUpmRUFReTlwWnY4ZnhqNEpycU5DNmlTaFJSYlNOYXVsZGx5TDhxOEpUYjFHUmdTYUo1eWFBLQ?oc=5"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/07/bitcoin-is-bottoming-heres-how-mike-khouw-is-playing-it.html"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://img.yna.co.kr/photo/yna/YH/2026/12/06/PYH2026120604070001300_P2.jpg",
+    "source": "연합뉴스"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 비트코인 다시 4만7천 달러대… 근데 공포지수는 아직 바닥 😱 ② 비트코인 바닥 나왔을까? 지금 갈리는 시각 정리 👀 ③ 반등은 했는데 공포지수 6… 이거 뭐임? 🔥",
+   "비트코인 가격·공포탐욕 지수·김프는 07:27 시세 기준(장중 변동). 올리기 직전 갱신",
+   "'3만6천 달러선 시험 가능성'은 비트파이넥스 리포트를 인용한 단일 매체(TMGM) 보도, '하락 과도'는 이데일리 단독. 전망이라 단정 표현 피함",
+   "국내 거래대금 2.3배는 연합뉴스 보도(김프는 매일경제가 5% 육박으로 보도 — 시점 차이)",
+   "유튜브 영상(YNSHazut9B8) 반영 글: 자막 못 가져와 제목·설명(양자컴 FUD 패닉셀 후 바닥 여부, 이번 주 핵심 이벤트)만 반영. 영상 속 '이것'이 FOMC인지는 확인 못 함 — 본문의 FOMC는 기사 기준",
+   "05시 게시글(BTC 47,670달러·공포탐욕 6, 양자 방어 컨소시엄)과 숫자 일부 겹침 — 각도는 '바닥 논쟁·김프'로 다름"
+  ],
+  "videos": [
+   "YNSHazut9B8"
+  ],
+  "status": "draft"
  }
 ]
