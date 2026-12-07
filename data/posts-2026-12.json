@@ -6191,5 +6191,41 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261207-1330-1",
+  "createdAt": "2026-12-07T04:28:04.777Z",
+  "date": "2026-12-07",
+  "slot": "13시",
+  "category": "코인",
+  "topic": "美 BTC 현물 ETF 지난주 약 18억달러 순유출·2025년 2월 이후 최대, ETH ETF 10주 연속 유출(코인니스/The Block·경향게임스) + 스탠다드차타드 내년 전망 20만→10만달러(문화일보) vs 숏청산 67%로 가격 반등 / BTC 47,295달러(+9.94%)·공포탐욕 6",
+  "imageTitle": "비트코인 ETF, 18억달러 빠졌다",
+  "imageHighlight": "18억달러",
+  "imageData": "美 BTC 현물 ETF 지난주 약 -18억$ · 2025년 2월 이후 최대 유출",
+  "body": "반등은 했는데, 큰손 돈은 아직 빠지는 중 👀\n\n1) 미국 비트코인 현물 ETF에서 지난주 약 18억 달러가 순유출됐다고 함\n2) 주간 기준으로 2025년 2월 이후 가장 큰 유출임\n3) 이더리움 현물 ETF도 약 3억 6,460만 달러가 빠지면서 10주 연속 순유출 중\n\n현물 ETF가 뭐냐면!\n비트코인을 실제로 사서 담아두는 상장 펀드. 기관·연금 같은 큰돈이 코인에 들어오는 대표 통로임\n\n4) 전망도 낮아지는 중. 스탠다드차타드는 내년 비트코인 전망을 20만 달러에서 10만 달러로 내렸다고 함\n5) 그런데 가격은 반등. 비트코인 47,295달러(+9.94%)\n6) 최근 24시간 비트코인 강제청산 약 3억 3천만 달러 중 67%가 숏(하락 베팅) 쪽이었음\n7) 그래도 코인 공포·탐욕 지수는 6, 여전히 '극단적 공포'\n\n그래서 우리랑 무슨 상관이냐 ⭐\n가격은 숏 청산이 밀어 올렸지만, ETF로 들어오는 '진짜 매수 자금'은 아직 돌아오지 않았다는 뜻\n반등이 이어지려면 ETF 자금이 다시 들어오는지가 확인 포인트임\n이번 주 목요일(한국시간) FOMC까지 겹쳐 있어서 변동성은 계속 클 수 있음\n\n개미일수록 청산 반등에 바로 따라붙기보다, ETF 자금 유입 전환처럼 흐름이 바뀐 게 확인된 뒤 나눠서 대응하는 게 안정적일 듯. 레버리지는 특히 조심!\n\n📌 투자 권유가 아닌 정보 공유 목적의 글입니다. 투자 판단과 책임은 본인에게 있습니다.",
+  "sources": [
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1178307"
+   },
+   {
+    "name": "경향게임스",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vYl9WdGlnaVVIVzF6RnBBV2UwUWFnT2pGS2hadHFhZzAtdXlDZGZJQ2dQcFk3QXR6ZERFcTNwcWJrcXV2RTdXSTk2b05kcy1xdTR4SmMwUjJqV2EzS3psMHA4cEs3dG1WV2hFUQ?oc=5"
+   },
+   {
+    "name": "문화일보",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qNDdRRndmX2QzR05VaGtaTkE4bjdoRW5jaGNpRGNsREhlb2FUVlJfeEFwQkJpT1A1Y1NLV2NRMDFsVm4wZVlLVV9JVVZPZGpf?oc=5"
+   }
+  ],
+  "images": [],
+  "checks": [
+   "첫 줄 후보: ① 반등은 했는데, 큰손 돈은 아직 빠지는 중 👀 ② 비트코인 올랐는데 ETF에선 돈이 나갔다?! 🔥 ③ 1년 10개월 만에 최대 탈출 😱",
+   "ETF 18억달러 순유출·ETH ETF 3억6,460만달러 10주 연속은 코인니스(더블록 인용) 단일 출처 — 원문 수치 확인",
+   "스탠다드차타드 20만→10만달러는 문화일보 제목 기준 — 본문 확인",
+   "청산 규모(BTC 3억3,194만달러, 숏 67.13%)는 코인니스 단독 출처, 24시간 기준",
+   "BTC 47,295달러(+9.94%)는 13:26 KST 시세, 올리기 전 최신 가격으로 갱신"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
