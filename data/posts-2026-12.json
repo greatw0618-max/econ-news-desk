@@ -6529,5 +6529,62 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261207-2130-1",
+  "createdAt": "2026-12-07T12:28:02.178Z",
+  "date": "2026-12-07",
+  "slot": "21시",
+  "category": "미국 증시",
+  "topic": "테슬라·스페이스X 합병 협상 결렬(기업가치 이견) — 테슬라 주가 정규장 전 하락(Reuters·CNBC·WSJ·MarketWatch·Investing.com), 23시간 거래 첫날·이번 주 FOMC",
+  "imageTitle": "테슬라·스페이스X 합병 무산",
+  "imageHighlight": "무산",
+  "imageData": "합병 협상 종료 · 사유: 기업가치 이견 · 테슬라 정규장 전 하락",
+  "body": "머스크의 '두 회사 합치기' 계획, 결국 없던 일이 됐음 😱\n\n1) 테슬라와 스페이스X가 합병 협상을 끝냈다고 함\n몸값(기업가치)을 얼마로 칠지 서로 합의하지 못한 게 이유\n\n2) 머스크는 그동안 자기 대표 회사 두 곳을 하나로 합치려고 해 왔음\n전기차 회사와 우주·위성 회사를 한 몸으로 묶는 그림이었음\n\n3) 소식이 나오자 테슬라 주가는 미국 정규장 전 거래에서 미끄러지는 중\n로이터·CNBC·WSJ·마켓워치 등 미국 주요 매체가 일제히 보도함\n\n4) 오늘은 미국 증시가 하루 23시간 거래를 시작한 날이기도 함\n우리 낮·저녁 시간에도 미국 주식 가격이 움직이니, 한국 투자자도 실시간으로 영향을 받는 구조임\n\n밸류에이션 교착이 뭐냐면!\n\"내 회사가 더 비싸다\" vs \"아니다, 그 값은 너무 높다\"로 서로 가격표가 안 맞아 협상이 멈춘 상태를 말함\n\n그래서 우리랑 무슨 상관이냐 ⭐\n테슬라는 국내 개인투자자 관심이 특히 큰 미국 종목임\n합병 기대가 주가에 일부 들어가 있었다면 그 몫이 빠지는 과정이 나올 수 있음\n게다가 이번 주는 목요일(한국 시간) 연준 금리 결정까지 겹쳐 변동성이 큰 주간임\n\n개미일수록 뉴스 직후 급변동에 바로 따라 들어가기보다, 정규장 마감 흐름이 확인된 뒤 대응하는 게 안정적일 듯\n\n📌 투자 권유가 아닌 정보 공유 목적의 글이며, 투자 판단과 책임은 본인에게 있습니다.",
+  "sources": [
+   {
+    "name": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTW1FcjQ2X05zd2t2bWJFTnBmNzRtYkFUcWVQeDEtaW5yNElTQlhZNjFjV29RR01pSFlTNEJ5VUVCRkotVk82aWlqOFN5a1FEeWhaNURibDhINEVITF9ZRnJvYVM2TEZLSDVzcDlMRlhHc1F0T1otNVhncDZpNGJ6QzhwdEctcTdEdFRUS256emhuQQ?oc=5"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+   },
+   {
+    "name": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories"
+   },
+   {
+    "name": "WSJ",
+    "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026?mod=rss_markets_main"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/tesla-spacex-end-merger-talks-5070553"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/tesla-tumbles-as-musks-spacex-merger-plan-falls-apart-5070662"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://content-media.investing.com/trkd-images/LYNXMPEMB60ZM_L.jpg",
+    "source": "Investing.com"
+   },
+   {
+    "url": "https://images.mktw.net/im-99203827",
+    "source": "MarketWatch"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 머스크의 \"두 회사 합치기\" 계획, 결국 없던 일이 됐음 😱 ② 테슬라+스페이스X 합병, 협상 테이블 접었다 👀 ③ 테슬라 주가 미끄러진 이유, 이거 하나임 🔥",
+   "테슬라 하락률은 수집 기사 제목에 없음 — 올리기 전 프리마켓(정규장 전) 등락률 확인 후 숫자 넣을지 결정",
+   "합병 결렬 사유(기업가치 이견)는 Reuters·Investing.com 제목 기준. WSJ 본문은 유료라 제목·요약만 사용",
+   "\"국내 개인투자자 관심이 큰 종목\"은 일반 설명 — 보유 순위 수치는 쓰지 않음",
+   "FOMC 결과 발표 시각(한국 시간 목요일 새벽) 재확인"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
