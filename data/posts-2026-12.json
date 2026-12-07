@@ -6473,5 +6473,61 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261207-1930-1",
+  "createdAt": "2026-12-07T10:27:53.766Z",
+  "date": "2026-12-07",
+  "slot": "19시",
+  "category": "국내 증시",
+  "topic": "中 CXMT HBM3E 양산 시작(한국경제) + 번스타인 삼성전자·SK하이닉스·CXMT 목표주가 하향(Investing.com)·마이크론 범용 D램 약점 경고(MarketWatch) / 코스피 5,223.94(-0.34%)·삼전·하닉 1%대 하락",
+  "imageTitle": "삼전닉스에 中 도전장",
+  "imageHighlight": "도전장",
+  "imageData": "코스피 5,223.94 (-0.34%) · 삼전·하닉 1%대 하락 마감",
+  "body": "중국 메모리 업체가 HBM까지 들어왔다고 함 👀\n\n1) 중국 D램 업체 CXMT가 지난달 HBM3E 양산을 시작했다는 보도가 나왔음\n2) HBM3E는 지금 AI 칩에 들어가는 최신 고대역폭 메모리로, 그동안 SK하이닉스·삼성전자가 앞서 있던 분야임\n3) HBM이 뭐냐면! D램을 여러 층 쌓아서 데이터를 한꺼번에 많이 보내는 메모리. 엔비디아 같은 AI 칩 옆에 붙는 핵심 부품임\n4) 같은 날 미국 증권사 번스타인은 삼성전자·SK하이닉스·CXMT의 목표주가를 낮췄고, 마이크론에 대해선 \"범용 D램 비중이 높은 게 앞으론 약점이 될 수 있다\"고 경고했음\n5) 오늘 코스피는 5,223.94(-0.34%)로 마감, 외국인 매도 속에 삼전·하닉은 1%대 하락했음\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 코스피를 끌고 가는 게 사실상 반도체 두 종목이라, 중국의 추격 속도와 메모리 가격 전망이 지수 전체에 영향을 줌\n→ 다만 '양산 시작'과 '엔비디아 같은 큰 고객 납품'은 다른 얘기라서, 실제 공급 여부를 따로 봐야 함\n\n개미 입장에선 경쟁 뉴스 하나에 급하게 움직이기보다, 이번 주 FOMC·엔비디아 보고서까지 확인하고 방향 잡는 게 안정적일 듯\n\n📌 투자 권유가 아닌 정보 정리입니다. 투자 판단과 책임은 본인에게 있어요.",
+  "sources": [
+   {
+    "name": "한국경제",
+    "url": "https://www.hankyung.com/article/2026120750467"
+   },
+   {
+    "name": "한국경제",
+    "url": "https://www.hankyung.com/article/2026120749411"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/bernstein-cuts-price-targets-on-samsung-sk-hynix-and-cxmt-shares-93CH-5070303"
+   },
+   {
+    "name": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories"
+   },
+   {
+    "name": "한국경제",
+    "url": "https://www.hankyung.com/article/2026120749141"
+   },
+   {
+    "name": "뉴시안",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NeXh4SnAzenB5VWhRNm9PZXBIOVAxbkpidnY4LTA1N3RqY1pLWFFiQTRwdk9QdDRKWjRVeS1qX092aFYwSl9vblhXVTdaMHZMZVVTelA1cktmS2NxVWlUODRuREI3SE4ycE9ieg?oc=5"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://content-media.investing.com/news/LYNXNPEB6J0AJ_M.jpg",
+    "source": "Investing.com"
+   },
+   {
+    "url": "https://images.mktw.net/im-67167912",
+    "source": "MarketWatch"
+   }
+  ],
+  "checks": [
+   "CXMT HBM3E 양산은 한국경제 단독 보도 — 양산 규모·고객사는 기사에 없음",
+   "번스타인 목표주가 하향은 해외 단독 보도(Investing.com), 구체 수치 미확인 — 숫자 넣지 말 것",
+   "\"삼전·하닉 1%대 하락\"은 뉴시안 마감 기사 기준",
+   "첫 줄 후보: ① 중국 메모리 업체가 HBM까지 들어왔다고 함 👀 ② 삼전닉스 독주, 중국이 따라붙었음 🔥 ③ 반도체 경쟁, 오늘 저녁 뉴스 두 개 😱"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
