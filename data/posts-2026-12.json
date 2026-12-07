@@ -6680,5 +6680,96 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261208-0130-1",
+  "createdAt": "2026-12-07T16:30:00.000Z",
+  "date": "2026-12-08",
+  "slot": "01시",
+  "videos": [],
+  "status": "draft",
+  "category": "미국 증시",
+  "topic": "[후속] 테슬라·스페이스X 합병 결렬 후 정규장 테슬라 -11.93%·엔비디아 6% 하락(10-Q 지연), 필라델피아 반도체 -4.60%·나스닥 -1.59%(장중), 헬스케어주 방어(Reuters)",
+  "imageTitle": "테슬라 하루 만에 -12%",
+  "imageHighlight": "-12%",
+  "imageData": "필라델피아 반도체 -4.60% · 나스닥 -1.59% (장중)",
+  "body": "테슬라가 하루 만에 12% 가까이 빠졌음 😱\n\n1) 스페이스X와의 합병 협상이 기업가치(몸값) 이견으로 결렬됐다는 소식이 장 전에 나왔음\n2) 개장 전엔 8%대 하락이었는데, 정규장 초반 낙폭이 11.93%까지 커졌음\n3) 엔비디아도 6% 안팎 밀렸음. 분기 보고서(10-Q) 제출이 늦어지면서 투자자 의문이 다시 커진 상황\n4) 그 결과 필라델피아 반도체지수 -4.60%, 나스닥 -1.59%, S&P500 -1.07% (모두 장중)\n5) 반면 헬스케어주는 기술주 흔들림 속에서 피난처 역할을 했다고 함\n\n필라델피아 반도체지수가 뭐냐면!\n엔비디아·마이크론 같은 미국 반도체 대표 종목을 묶은 지수. 삼성전자·SK하이닉스 다음 날 흐름에 자주 영향을 줌\n\n그래서 우리랑 무슨 상관이냐 ⭐\n지난주 코스피 -5% 급락의 출발점도 AI·반도체 매도였음. 미국 반도체가 다시 4%대 빠지면 오늘 국내 반도체주 출발도 부담일 수 있음. 게다가 이번 주 목요일(KST) FOMC 금리 결정까지 앞둔 상황이라 변동성이 커지기 쉬운 구간\n\n개미일수록 급락 다음 날 바로 반등을 노리기보다, 하락이 멈추는 게 확인된 뒤 나눠서 대응하는 게 안정적일 듯\n\n📌 투자 권유가 아닌 정보 정리입니다. 수치는 장중 기준이라 마감값과 다를 수 있습니다.",
+  "sources": [
+   {
+    "name": "뉴시안",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52bHBabUExa0tJOG9fRnJWa3RGUVVkQXVBMThWNjcxLUVTWUViNXY3WEFTNTE1V19kaS14NFNqRHRhVURGSENqdllQQkFKemQ5anhiMzMxOXhfNllLRnF2UUdYbmF0LUJCRTl3Vg?oc=5"
+   },
+   {
+    "name": "월요신문",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqQnVhcnNwQklWd0FnbTlDekZDZlBFcmV2UWxRU0x3YWZoQlZLdWlKQ3phdFM3NlZyT0FwcDFoWVV3UHNvWGk3c09fU0Rzdy1GUU1FZUVaUGxpSG15WlNaMDh5bkRoQ0N1VWc?oc=5"
+   },
+   {
+    "name": "한국경제",
+    "url": "https://www.hankyung.com/article/202612085245i"
+   },
+   {
+    "name": "WSJ",
+    "url": "https://www.wsj.com/finance/commodities-futures/u-s-stock-indexes-steady-as-23-hour-trade-arrives-9852b1ca?mod=rss_markets_main"
+   },
+   {
+    "name": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories"
+   },
+   {
+    "name": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS3Jqc1oyemdfMmM3d2FHWGVneUZabUhpOFg3TjhPOVZNU3JQT3lUUlBWQmZ1eUltN2haanpQSFFGaXpXVWkxT0hoSkVJc1ZhNUxJaHlZaGM0cFdhNnpOWkJhM3NBNnF0Rmt4Y3ZSNkhuemlzczhGcUMyUnpVSkMwZkwzb0tQV3EzZHAycjVNaGdrTXhxUWd4Q3JPcWZOYVRlRTF3?oc=5"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://content-media.investing.com/trkd-images/LYNXMPEMB60ZM_L.jpg",
+    "source": "Investing.com"
+   },
+   {
+    "url": "https://images.wsj.net/im-64169266",
+    "source": "WSJ"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 테슬라가 하루 만에 12% 가까이 빠졌음 😱 ② 머스크 빅딜 무산, 주가로 바로 계산서 나왔음 🔥 ③ 미국 반도체 또 -4%대… 오늘 삼전닉스 괜찮을까 👀",
+   "모든 지수·등락률은 장중 수치(01:27 KST). 마감값으로 바꿔 올릴 것",
+   "테슬라 -11.93%(뉴시안 장 초반), 엔비디아 6%(월요신문) 기사 시점 수치 — 마감 확인",
+   "헬스케어주 방어는 Reuters 단독(해외 단독 보도)"
+  ]
+ },
+ {
+  "id": "20261208-0130-2",
+  "createdAt": "2026-12-07T16:30:00.000Z",
+  "date": "2026-12-08",
+  "slot": "01시",
+  "videos": [],
+  "status": "draft",
+  "category": "코인",
+  "topic": "BTC 고래·상어 5주간 22만 BTC 매도·점유율 68.29→67.17%(샌티멘트) + 선물 OI 803,000 BTC 연중 최고·롱청산 29억달러에도 OI +13%(비트파이넥스) / BTC 47,629달러(+2.63%)·48,000달러 일시 상회·공포탐욕 6",
+  "imageTitle": "큰손, 5주간 22만개 팔았다",
+  "imageHighlight": "22만개",
+  "imageData": "BTC 47,629달러 (+2.63%) · 공포·탐욕 6",
+  "body": "비트코인 급락, 개인보다 '큰손'이 먼저 팔았음 👀\n\n1) 온체인 분석업체 샌티멘트에 따르면, 10~1만 BTC를 가진 고래·상어 지갑이 최근 5주간 약 22만 BTC를 팔았음\n2) 이들의 전체 공급량 점유율은 68.29% → 67.17%로 줄었고, 같은 기간 비트코인은 약 38% 빠졌음\n3) 그런데 선물 시장 미결제약정(OI)은 803,000 BTC로 올해 최고치를 찍었음 (비트파이넥스 보고서, 6일 기준)\n4) 2일 이후 롱 포지션 약 29억달러가 청산됐는데도 OI는 약 13% 늘었음 → 빠져나간 돈보다 새로 들어온 베팅이 더 많았다는 뜻\n5) 지금 비트코인은 47,629달러(+2.63%)로 48,000달러 선을 잠깐 넘기도 했음. 공포·탐욕 지수는 여전히 6(극단적 공포)\n\n미결제약정(OI)이 뭐냐면!\n아직 정리되지 않고 열려 있는 선물 계약의 총량. OI가 많을수록 한쪽으로 쏠렸을 때 강제 청산이 연쇄로 터질 여지가 커짐\n\n그래서 우리랑 무슨 상관이냐 ⭐\n큰손 보유량은 역사적으로 가격과 같이 움직이는 경향이 있었음. 큰손 매도가 멈췄는지, 선물에 쌓인 레버리지가 어느 쪽으로 풀리는지가 반등이 이어질지 가를 변수. 목요일(KST) FOMC 발표 전후가 첫 시험대\n\n개미일수록 레버리지 높은 선물은 특히 조심하고, 큰손 흐름이 바뀌는 게 확인된 뒤 나눠서 대응하는 게 안정적일 듯\n\n📌 투자 권유가 아닌 정보 정리입니다. 가격은 작성 시점 기준입니다.",
+  "sources": [
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1178408"
+   },
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1178397"
+   },
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1178404"
+   }
+  ],
+  "images": [],
+  "checks": [
+   "첫 줄 후보: ① 비트코인 급락, 개인보다 '큰손'이 먼저 팔았음 👀 ② 고래들 5주간 22만 BTC 던졌음 😱 ③ 팔린 건 현물, 쌓인 건 선물 베팅이었음 🔥",
+   "22만 BTC·점유율·38% 하락은 샌티멘트 분석(코인니스 단독 출처)",
+   "OI 803,000 BTC·롱청산 29억달러·+13%는 비트파이넥스 보고서(코인니스 단독 출처). 보고서의 '약세 지속' 전망은 본문에 옮기지 않음",
+   "BTC 가격은 01:27 KST 기준, 올리기 전 최신가 확인"
+  ]
  }
 ]
