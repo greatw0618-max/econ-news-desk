@@ -7720,5 +7720,96 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261209-0330-1",
+  "createdAt": "2026-12-08T18:30:00.000Z",
+  "date": "2026-12-09",
+  "slot": "03시",
+  "category": "미국 증시",
+  "topic": "美 법무부, 엔비디아 GPU 중국 우회 반출 첫 형사기소 — 중국인 CEO 등 3명(메가스피드 관련, 뉴욕 남부지검, CNBC·Reuters/Investing·MarketWatch) + 엔비디아 지연된 분기보고서(10-Q) 제출 기한 12/9(WSJ·Nasdaq) / 나스닥 +0.59%·필라델피아 반도체 -0.80%(장중)",
+  "imageTitle": "엔비디아 칩 밀반출, 첫 기소",
+  "imageHighlight": "첫 기소",
+  "imageData": "나스닥 +0.59% · 필라델피아 반도체 -0.80% (장중, 12/9 03:27 KST)",
+  "body": "엔비디아 칩 중국 빼돌리기, 드디어 형사재판까지 감 👀\n\n1) 미국 법무부가 엔비디아 기술을 중국으로 빼돌리려 공모한 혐의로 중국인 CEO 등 3명을 기소했음\n2) 이 CEO는 '메가스피드'라는 회사를 위해 움직인 것으로 지목됐고, 사건은 뉴욕 남부지검에서 다룸\n3) 엔비디아 GPU 중국 우회 반출과 관련한 형사 기소는 이번이 처음 알려진 사례라고 함\n4) 몇 주째 월가·실리콘밸리·워싱턴이 \"누가 수출 통제를 어기고 중국에 칩을 넘겼냐\"에 쏠려 있었는데, 첫 결과가 나온 셈임\n\n수출 통제가 뭐냐면!\n→ 미국이 첨단 AI 칩을 중국에 못 팔게 막아 둔 규제임. 제3국 회사를 끼워 우회하는 게 문제였음\n\n5) 엔비디아는 이것 말고도 숙제가 있음. 늦어진 분기 보고서(10-Q)를 오늘(현지 12/9)까지 내야 하는 상황\n6) 시장은 일단 숨 고르기. 나스닥 +0.59%, 다만 반도체지수는 -0.80%(장중)로 아직 힘이 약함\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 엔비디아가 흔들리면 반도체 전체 분위기가 같이 흔들림. 삼성전자·SK하이닉스도 엔비디아 뉴스에 같이 출렁이는 경우가 많음\n→ 오늘 새벽엔 FOMC(금리 결정)까지 겹쳐 있어서 뉴스 하나에 변동이 커질 수 있는 구간임\n\n개미 입장에선 악재가 다 나왔다고 섣불리 판단하기보다, 보고서 제출과 수사 흐름이 정리되는 걸 확인하고 움직여도 늦지 않을 듯\n단, 기소는 혐의 단계라 회사 자체 책임 여부는 아직 정해진 게 아님\n\n📌 투자 권유 아님. 정보 정리용이며 판단과 책임은 본인에게 있음",
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html"
+   },
+   {
+    "name": "Reuters (Investing.com)",
+    "url": "https://www.investing.com/news/stock-market-news/three-people-charged-with-conspiring-to-divert-nvidia-technology-to-china-justice-department-says-5074274"
+   },
+   {
+    "name": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories"
+   },
+   {
+    "name": "WSJ",
+    "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-rise-as-ai-trade-steadies-9c00a546?mod=rss_markets_main"
+   },
+   {
+    "name": "Nasdaq",
+    "url": "https://www.nasdaq.com/articles/nvidia-supposed-submit-its-10-q-filing-dec-9-heres-what-would-happen-if-it-misses-deadline"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://content-media.investing.com/trkd-images/LYNXMPEMB71I4_L.jpg",
+    "source": "Investing.com (Reuters)"
+   },
+   {
+    "url": "https://images.mktw.net/im-82187961",
+    "source": "MarketWatch"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 엔비디아 칩 중국 빼돌리기, 드디어 형사재판까지 감 👀 ② 엔비디아 칩 밀반출, 첫 수갑 채워졌다 😱 ③ 엔비디아 이번 주 숙제 2개, 하나는 법원에 감 🔥",
+   "해외 단독 보도(CNBC·Reuters·MarketWatch): 피고인 이름·구체 혐의 내용은 제목·요약 범위만 반영, 기사 본문 확인 필요",
+   "'첫 기소'는 CNBC 표현('first known prosecution') 기준",
+   "10-Q 제출 여부는 현지 12/9 이후 결과 확인 후 수정 필요",
+   "지수는 장중 수치(12/9 03:27 KST), 마감 후 갱신 필요",
+   "WSJ는 유료 기사로 제목·요약만 사용"
+  ],
+  "videos": [],
+  "status": "draft"
+ },
+ {
+  "id": "20261209-0330-2",
+  "createdAt": "2026-12-08T18:30:00.000Z",
+  "date": "2026-12-09",
+  "slot": "03시",
+  "category": "코인",
+  "topic": "美 노동부, 401(k) 퇴직연금 암호화폐 등 대체투자 평가 규정 확정 — 운용 책임자 평가 기준 제시, 기업에 의무 제공은 아님(Cointelegraph·CoinDesk) / BTC 47,384달러(-0.04%)·공포탐욕 7",
+  "imageTitle": "미국 퇴직연금에 코인 문 열림",
+  "imageHighlight": "퇴직연금",
+  "imageData": "비트코인 47,384달러 (-0.04%) · 공포·탐욕 지수 7 (극단적 공포)",
+  "body": "비트코인 바닥권인데, 미국에선 퇴직연금 규칙이 바뀜 👀\n\n1) 미국 노동부가 401(k) 퇴직연금에서 암호화폐 같은 대체투자를 어떻게 다룰지 규칙을 확정했음\n2) 핵심은 퇴직연금 운용 책임자가 코인 같은 자산을 넣을 때 어떤 기준으로 평가해야 하는지 정리했다는 것\n3) 다만 회사가 코인 상품을 꼭 넣어야 한다는 의무는 아님. 넣을 수 있는 길과 기준을 정한 것임\n\n401(k)가 뭐냐면!\n→ 미국 직장인이 월급 일부를 떼서 굴리는 대표 퇴직연금 계좌임. 미국 개인 자금이 가장 많이 모여 있는 통로 중 하나\n\n4) 타이밍이 묘함. 비트코인은 47,384달러(-0.04%)로 바닥권이고, 공포·탐욕 지수는 7로 '극단적 공포'\n5) 같은 날 SEC(미국 증권 당국)도 증권사가 코인을 직접 보관할 수 있게 하는 개정안을 내놨음. 제도권 연결이 한쪽에선 계속 진행 중\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 가격은 얼어붙었는데 제도는 넓어지는 중. 퇴직연금은 한 번 들어오면 꾸준히 들어오는 성격의 돈이라, 길게 보면 수요 기반이 넓어지는 쪽의 소식임\n→ 다만 실제로 회사들이 상품을 넣고 돈이 들어오기까진 시간이 걸림. 당장 가격을 올리는 재료로 보긴 어려움\n\n개미 입장에선 제도 호재만 보고 바닥을 맞히려 하기보다, 오늘 새벽 FOMC 이후 방향이 확인되는 걸 보고 나눠서 대응하는 게 안정적일 듯\n\n📌 투자 권유 아님. 정보 정리용이며 판단과 책임은 본인에게 있음",
+  "sources": [
+   {
+    "name": "Cointelegraph",
+    "url": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   },
+   {
+    "name": "CoinDesk",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPLUZUV3BwOGk1MmJBdkNiU1JvakVzTENRYl9RendiSjhGd09fQllnVWY1QXNBZ0d1Z3B3bHkyOGJRbnpIVnRRdXdzMS03cEh3YnhQMkFwdFRjeld3aWExMUlfSXB0MW1WVTF3YmVqaWdCSWthSlRpdTgyRHoxQXJNRlpuR2xFcE9UTEJ0UEpLUHZzZDlOWjVkbFpKVTVWclBlX3JQZ2ZKYVg1eW1pdE8wUE91TjVxRHZaSVdrcDBfbFZyakJyUjZR?oc=5"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B64XCZ0QVXB43RPCR34Q1P/hi-how-330m-was-stolen-without-hacking-the-dark-power-of-social-engineering.png",
+    "source": "Cointelegraph"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 비트코인 바닥권인데, 미국에선 퇴직연금 규칙이 바뀜 👀 ② 미국 직장인 퇴직연금에 코인이 들어간다? 🔥 ③ 공포지수 7인데 제도는 한 발 더 나감 😱",
+   "해외 보도(Cointelegraph) 기준: 규정 시행일·세부 조건은 기사 본문 확인 필요",
+   "'운용 책임자(fiduciary) 평가 기준, 기업 의무 아님'은 Cointelegraph 요약 기준",
+   "SEC 증권사 코인 수탁 개정안은 이전 게시글(20261209-0130-2)과 겹치므로 한 줄로만 언급",
+   "비트코인 가격·공포탐욕 지수는 12/9 03:27 KST 기준, 올리기 전 갱신"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
