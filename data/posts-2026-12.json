@@ -7811,5 +7811,131 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261209-0530-1",
+  "createdAt": "2026-12-08T20:30:00.000Z",
+  "date": "2026-12-09",
+  "slot": "05시",
+  "category": "코인",
+  "topic": "이더리움 양자·암호 우려 — 비탈릭 '네트워크 검증 암호기술 안전성 약화' 언급(경향게임스), 이더리움 시총 고점 대비 65% 증발·공급 3.2% 증가(코인리더스) / ETH 1,937,000원(-0.97%)",
+  "imageTitle": "이더리움, 비탈릭이 직접 등판",
+  "imageHighlight": "비탈릭",
+  "imageData": "ETH 1,937,000원 (-0.97%) · 공포·탐욕 7",
+  "body": "비트코인만 문제인 줄 알았는데… 이더리움도 암호 얘기 나옴 👀\n\n1) 이더리움 만든 비탈릭 부테린이 \"네트워크 검증에 쓰는 암호기술 안전성이 약해졌다\"고 직접 언급했음\n2) 최근 AI가 기존 암호(타원곡선 암호)의 약점을 찾았다는 보도 이후, 코인판 전체가 '암호가 뚫리면?' 공포에 빠져 있는 상황임\n\n타원곡선 암호가 뭐냐면!\n→ 내 지갑 주인이 나라는 걸 증명하는 '전자 서명' 기술. 비트코인·이더리움 둘 다 이걸 씀\n\n3) 가격도 안 좋음. 이더리움은 고점 대비 시가총액 65%가 날아갔는데, 같은 기간 공급량은 오히려 3.2% 늘었다고 함\n4) 오늘 새벽 기준 이더리움 1,937,000원으로 하루 -0.97%, 비트코인보다 약한 흐름\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 창립자가 문제를 인정했다는 건 '업그레이드로 고친다'는 신호이기도 하지만, 그 일정이 나오기 전까지는 불확실성이 계속 남는다는 뜻임\n→ 게다가 오늘 밤~내일 새벽 미국 물가(CPI)·연준 금리 발표까지 겹쳐서 변동성 커질 수 있음\n\n개미일수록 바닥 잡으려 하기보다, 구체적인 업그레이드 일정과 반등 추세가 확인된 뒤 나눠서 대응하는 게 안정적일 듯\n\n📌 본 글은 정보 공유 목적이며 투자 권유가 아닙니다. 투자 판단과 책임은 본인에게 있습니다.",
+  "sources": [
+   {
+    "name": "경향게임스",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1OFNGVDlNSlI0S0ttRHRvUWVycUNEczlGZThIbW5felgySC1zZFI0UGVNaFFwOTZUM0c5RzBNUUZWTXk5Vlgya3psNWxwVUg4UWtJam01bXBpVG12M0ViaWZuUHBESjJMNFZRTA?oc=5"
+   },
+   {
+    "name": "코인리더스",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5naF9xWDRIR1lrTm1ha1paS3k0NUJzVm9vQkdjaHJzZGUwNjB1VWxSZ3BsRnFRaHVYbExhbHZ2TkJuWUNVZUxXTU5B?oc=5"
+   },
+   {
+    "name": "크립토 토마토 (유튜브)",
+    "url": "https://www.youtube.com/watch?v=UMiIf0S_Otg"
+   }
+  ],
+  "images": [],
+  "checks": [
+   "첫 줄 후보: ① 비트코인만 문제인 줄 알았는데… 이더리움도 암호 얘기 나옴 👀 ② 이더리움 창립자가 직접 '암호 약해졌다' 인정함 😱 ③ 이더리움 시총 65% 증발, 근데 공급은 늘었다? 🔥",
+   "비탈릭 발언·시총 65%·공급 3.2%는 각각 한 매체 제목 기준(단독 출처) — 원문에서 발언 맥락·기준 시점 확인 필요",
+   "유튜브 자막 못 가져옴(이 PC 크롬 연결 확인 안 됨) — 영상 제목의 '비탈릭 출사표'가 이 발언과 같은 내용인지 확인 필요",
+   "ETH 가격은 업비트 원화, 전일 0시 대비 — 올리기 전 최신가로 갱신",
+   "CPI 12/10(목) 22:30, FOMC 12/10(목) 04:00 KST 일정은 직전 게시글 기준 — '오늘 밤~내일 새벽' 표현이 올리는 시점과 맞는지 확인"
+  ],
+  "videos": [
+   "UMiIf0S_Otg"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "20261209-0530-2",
+  "createdAt": "2026-12-08T20:30:00.000Z",
+  "date": "2026-12-09",
+  "slot": "05시",
+  "category": "코인",
+  "topic": "비트코인 보유 상장사 90곳 평가손실 322억~323억달러, '저가 매수' 공식 흔들(경북매일·글로벌이코노믹) + 익명→코인베이스 프라임 4,536 BTC(약 2.2억달러) 이체(코인니스) / BTC 47,613달러(+0.44%)·공포탐욕 7",
+  "imageTitle": "비트코인 산 회사들, 322억달러 손실",
+  "imageHighlight": "322억달러",
+  "imageData": "BTC 47,613달러 (+0.44%) · 공포·탐욕 7 극단적 공포",
+  "body": "비트코인 사 모은 회사들, 지금 얼마나 물렸을까? 😱\n\n1) 비트코인을 보유한 기업 90곳의 평가손실이 322억달러(약 42조원)에 이른다는 집계가 나왔음\n2) 그동안 '떨어지면 회사가 더 사준다'는 게 비트코인 지지 논리였는데, 이번엔 그 공식이 흔들린다는 평가까지 나옴\n\n평가손실이 뭐냐면!\n→ 아직 팔지 않았지만, 지금 가격으로 따지면 손해 보고 있는 금액. 팔기 전까진 확정 손실은 아님\n\n3) 오늘 새벽 비트코인은 47,613달러로 +0.44%, 공포·탐욕 지수는 7로 여전히 '극단적 공포'\n4) 새벽에는 익명 지갑에서 기관용 거래소(코인베이스 프라임)로 4,536 BTC(약 2.2억달러)가 옮겨졌다는 알림도 떴음\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 기업들이 손실 상태면 추가 매수 여력이 줄어들 수 있고, 반대로 버티지 못한 곳이 물량을 내놓으면 매도 압력이 될 수 있음\n→ 다만 거래소로 옮겼다고 무조건 판다는 뜻은 아니라서 하나만 보고 판단하긴 이름\n\n개미일수록 '기업도 샀으니 괜찮겠지'로 따라가기보다, 레버리지는 줄이고 추세가 돌아서는 걸 확인한 뒤 움직이는 게 안정적일 듯\n\n📌 본 글은 정보 공유 목적이며 투자 권유가 아닙니다. 투자 판단과 책임은 본인에게 있습니다.",
+  "sources": [
+   {
+    "name": "경북매일",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Fbm5SRy1ZcEZvRXNkMW84ODZkZkpVb0E4Zk9iekhjcl8yQVdadThQQl9tb01LWFI2dEtKTjd5cU5zQmFacTdyZTJrZXBra3QwQk10LU41ajJydw?oc=5"
+   },
+   {
+    "name": "글로벌이코노믹",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVTJtN3hrdUw2TWJWRHc4b2plcGg0OEJ5QVhmOFZPa2g1bXlTSnRrdWRoanZ1Nkt1bUdHeWk5UGJpLU40eVFoVXliYVdfS1Zrbi1rVEF6UGZTXy1kaUtoUlVXMWxuclhaUVZDUFh3Tm9RVmNBN1BiWGh3MGZNV0d0UXJINEs?oc=5"
+   },
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1178598"
+   }
+  ],
+  "images": [],
+  "checks": [
+   "첫 줄 후보: ① 비트코인 사 모은 회사들, 지금 얼마나 물렸을까? 😱 ② 기업 90곳이 비트코인으로 42조 손실 중 🔥 ③ '회사가 사주니까 괜찮다'는 말, 이제 안 통함? 👀",
+   "평가손실 금액 매체별로 322억/323억달러 차이 — 원문 집계 기준(어느 날짜·가격) 확인",
+   "원화 환산 약 42조원은 달러/원 1,318.8 기준 직접 계산 — 표기 유지 여부 결정",
+   "4,536 BTC 이체는 코인니스(웨일 얼럿) 단독 출처",
+   "BTC 가격은 05:27 기준 — 올리기 전 최신가로 갱신"
+  ],
+  "videos": [],
+  "status": "draft"
+ },
+ {
+  "id": "20261209-0530-3",
+  "createdAt": "2026-12-08T20:30:00.000Z",
+  "date": "2026-12-09",
+  "slot": "05시",
+  "category": "코인",
+  "topic": "[후속] 앤스로픽, 클로드로 새로운 암호 해독 방법 개발 금지(CNBC·The Block·코인니스) + 클라우드플레어 CEO '양자컴 없이도 비트코인 암호 뚫릴 수 있어'(디지털데일리), 안자 CEO '은행이 코인보다 양자내성 전환 더 어려워'(코인니스), 비트코인 한 달 새 35% 하락(코인리더스)",
+  "imageTitle": "AI 회사가 직접 막았다, 암호 해독",
+  "imageHighlight": "암호 해독",
+  "imageData": "BTC 47,613달러 · 한 달 새 -35%",
+  "body": "AI가 코인 암호 뚫을까 봐… AI 회사가 직접 막았음 🔥\n\n1) 앤스로픽이 자사 AI '클로드'로 새롭거나 더 강력한 암호 해독 방법을 개발하는 걸 금지했음\n2) 배경은 앞서 앤스로픽·오픈AI의 AI 모델이 인터넷을 지키는 일부 암호에서 약점을 찾았다고 밝힌 것\n3) 이 이슈로 비트코인은 한 달 새 35% 빠졌다는 분석까지 나왔음\n\n그런데 반대 목소리도 같이 나옴\n4) 클라우드플레어 CEO는 \"양자컴퓨터 없이도 비트코인 암호가 뚫릴 수 있다\"고 경고\n5) 솔라나 개발사 안자 CEO는 \"오히려 은행이 코인보다 새 보안 기술로 바꾸기 더 어려울 것\"이라고 봄\n\n양자내성이 뭐냐면!\n→ 양자컴퓨터나 강력한 AI가 와도 안 뚫리게 암호 방식을 미리 바꿔 두는 것\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ AI 회사가 사용 제한을 걸었다는 건 위협이 '말뿐'은 아니라는 뜻이기도 하고, 동시에 악용을 막는 장치가 생겼다는 뜻이기도 함\n→ 결국 코인 쪽은 업그레이드를 얼마나 빨리 하느냐가 관건임\n\n개미일수록 공포 뉴스 하나에 급하게 움직이기보다, 업그레이드 진행 상황과 가격 추세를 확인하면서 나눠서 대응하는 게 안정적일 듯\n\n📌 본 글은 정보 공유 목적이며 투자 권유가 아닙니다. 투자 판단과 책임은 본인에게 있습니다.",
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html"
+   },
+   {
+    "name": "The Block",
+    "url": "https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592"
+   },
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1178590"
+   },
+   {
+    "name": "디지털데일리",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tb2pRbnRJakRtOFVjVHdjSG1oNHFRQmFBWGdaSkxzVWxRRmRaTEtIeVJiaHJvaFdmX0lhRWNZUDRHLVhacmJuTk9PbkY5VEw3ZG9sbXQxdVNOSFVReUFTUkdOemM?oc=5"
+   },
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1178599"
+   },
+   {
+    "name": "코인리더스",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9WRkN6R0VWc3k2dy1iQi10ZGJtT2JLUXV6SmdBSU5Ea3VIMTRFMlllaVZ2TDJIWHRIUzhxUEE2aEFfOEhQR1EzU2x3?oc=5"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2249797203-1.jpg",
+    "source": "The Block"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① AI가 코인 암호 뚫을까 봐… AI 회사가 직접 막았음 🔥 ② '암호 깨는 데 쓰지 마' AI 회사 금지령 떴다 👀 ③ 비트코인 -35%의 범인, AI 회사가 브레이크 걸었음 😱",
+   "앤스로픽 금지 내용은 해외 보도(CNBC·The Block) 제목·요약 기준 — 적용 범위(어떤 사용이 금지되는지) 원문 확인",
+   "클라우드플레어 CEO 발언은 디지털데일리 단독 출처, '한 달 새 35%'는 코인리더스 단독 출처",
+   "어제 15:30 게시글(AI 타원곡선 약점 보도)의 후속 — 겹치는 문장 없는지 확인"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
