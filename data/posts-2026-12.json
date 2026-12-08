@@ -7164,5 +7164,51 @@
    "YNSHazut9B8"
   ],
   "status": "draft"
+ },
+ {
+  "id": "20261208-1130-1",
+  "createdAt": "2026-12-08T02:30:00.000Z",
+  "date": "2026-12-08",
+  "slot": "11시",
+  "category": "국내 증시",
+  "topic": "[후속] 코스피 2.11% 하락 출발(5,113.64) → 5,200선 회복·5,246.55(+0.43%, 장중) 플러스 전환, 코스닥 695.84 출발→707.60(장중) 700선 회복(이투데이·뉴시안·연합뉴스TV) + 다올투자증권 내년 코스피 4,710~6,850 상저하고(연합뉴스)",
+  "imageTitle": "코스피 -2%→플러스 전환",
+  "imageHighlight": "플러스",
+  "imageData": "코스피 5,113.64 출발 → 5,246.55 (+0.43%, 장중) · 코스닥 707.60 (장중)",
+  "body": "코스피, 아침에 -2% 맞고 시작했는데 지금은 플러스임 👀\n\n1) 오늘 코스피는 5,113.64로 2.11% 급락 출발했음\n간밤 미국 필라델피아 반도체지수 -3.96%, 테슬라 -10% 충격이 그대로 넘어온 것\n\n2) 그런데 장 초반부터 낙폭을 줄이더니 5,200선을 다시 회복함\n11시 기준 5,246.55(+0.43%, 장중)로 플러스 전환!\n\n3) 코스닥도 695.84로 700선 깨고 출발했다가 707.60(장중)으로 700선 되찾았음\n\n4) 다만 증권가 시선은 아직 조심스러움\n한 증권사는 내년 코스피 범위를 4,710~6,850으로 보면서 \"반도체만으로 끌어올리긴 어렵다\", 상반기 약하고 하반기 강한 '상저하고' 흐름을 예상했음\n\n상저하고가 뭐냐면!\n한 해 중 상반기엔 지수가 약하고 하반기에 오른다는 전망을 말함\n\n그래서 우리랑 무슨 상관이냐 ⭐\n미국 반도체 급락에도 국장이 하루 만에 버틴 건 의미 있지만,\n이번 주 목요일 새벽 FOMC(미국 금리 결정)와 밤 CPI(소비자물가)가 남아 있어서 오후·이번 주 흔들림은 아직 열려 있음\n\n개미일수록 장중 V자 반등 보고 급하게 따라붙기보다, 종가로 5,200선 지키는지 확인하고 나눠서 대응하는 게 안정적일 듯\n\n📌 본 글은 투자 권유가 아닌 정보 공유 목적입니다. 투자 판단과 책임은 본인에게 있습니다.",
+  "sources": [
+   {
+    "name": "이투데이",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZRS1EYWRQV3dBQk4yOE84ckFNSTE1T0pEM0dlVEYydVhkaXFnbEpGV0lXRWhsM1B2aHVUd3hiNVV2b0hHWXo1ZUlsR3IxUDZFTllBUg?oc=5"
+   },
+   {
+    "name": "뉴시안",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OZm5abmhQb2RXMmMzTmhSSGMwbzU4a1QzdC1sdEdmaGNmbl9LdnRSQTIwYmdiSHZ5UDdzNzlwbjZnNmJCOHcxaVhuM3E2ZUU1dk1rSVNLYTAzS2xySDlFS1FJQzJtZzJDUzVMSA?oc=5"
+   },
+   {
+    "name": "연합뉴스TV",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Ydm0zT3B4c2hLb01BZk54bFhSZ1Fhbm5wSEFsTFdEbUVHdzI2S3FtZVRlU2haODRnS0NJT0R2anB1U2IyLVRWVmZ4T1g2M2ZBTjRhQVlhVGhxNUdxR3FKWWM4TUw4eDQ?oc=5"
+   },
+   {
+    "name": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261208030300008"
+   },
+   {
+    "name": "한국경제",
+    "url": "https://www.hankyung.com/article/202612085695i"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://img.yna.co.kr/photo/yna/YH/2026/12/07/PYH2026120715190001300_P2.jpg",
+    "source": "연합뉴스"
+   }
+  ],
+  "checks": [
+   "코스피·코스닥 수치는 11:07 장중 기준 — 올릴 때 최신 지수로 갱신(재하락 가능)",
+   "첫 줄 후보 ① 코스피, 아침에 -2% 맞고 시작했는데 지금은 플러스임 👀 ② 미국 반도체 -4%였는데 국장은 버텼다고? 🔥 ③ 오늘 아침 파랗게 질렸던 분들, 지금 지수 봤음? 👀"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
