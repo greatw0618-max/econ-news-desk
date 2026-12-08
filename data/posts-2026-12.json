@@ -7481,5 +7481,58 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261208-1930-1",
+  "createdAt": "2026-12-08T10:30:00.000Z",
+  "date": "2026-12-08",
+  "slot": "19시",
+  "category": "코인",
+  "topic": "미국 비트코인 현물 ETF 월요일 2.14억달러 순유입 전환(피델리티 +3.4억·IBIT -1.2억, Cointelegraph) + BTC 48,000달러 일시 상회·전체 보유자 평단가 51,700달러 하회·미실현손실 1,770억달러 역대 최대(글래스노드)·청산 구간 49,056/46,081달러(코인글래스) / BTC 47,538달러(+0.28%)·공포탐욕 7",
+  "imageTitle": "비트코인 ETF, 다시 돈 들어왔다",
+  "imageHighlight": "다시",
+  "imageData": "美 BTC ETF 순유입 +2.14억달러(12/7) · BTC 47,538달러 · 공포탐욕 7",
+  "body": "비트코인 ETF에 다시 돈이 들어왔다?! 👀\n\n1) 미국 비트코인 현물 ETF, 월요일(현지 12/7) 하루 2.14억달러 순유입으로 돌아섰음\n\n2) 피델리티 펀드에만 약 3.4억달러가 들어오면서, 블랙록 IBIT에서 빠진 1.2억달러를 메웠다고 함\n\n3) 비트코인은 오늘 저녁 48,000달러를 잠깐 넘었다가 지금 47,538달러(+0.28%) 근처\n\n4) 그런데 온체인 지표는 아직 차가움. 전체 보유자 평단가(약 51,700달러) 아래에 있고, 미실현 손실은 지난 토요일 기준 1,770억달러로 역대 최대라고 함\n\n평단가(실현가격)가 뭐냐면! 코인이 마지막으로 옮겨질 때 가격을 평균 낸 값. 시장 전체의 '평균 매입가' 같은 개념임\n\n5) 선물 쪽은 위아래로 청산이 대기 중. 49,056달러를 넘으면 숏 약 3.5억달러, 46,081달러를 깨면 롱 약 2.4억달러가 강제 청산되는 구간이라고 함\n\n6) 공포·탐욕 지수는 7, 여전히 극단적 공포\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ ETF 자금이 하루 플러스로 돌아선 건 반가운 신호지만, 하루 유입만으로 추세가 바뀌었다고 보긴 이름\n→ 목요일 새벽 4시 FOMC 금리 결정, 같은 날 밤 10시 30분 미국 소비자물가(CPI)까지 몰려 있어서 위아래 청산 구간 사이에서 크게 흔들릴 수 있음\n\n개미일수록 하루 유입에 바로 따라붙기보다, ETF 유입이 며칠 이어지는지 확인한 뒤 움직이는 게 안정적일 듯. 청산 구간이 위아래로 붙어 있을 땐 레버리지 특히 조심!\n\n📌 이 글은 정보 제공용이며 투자 권유가 아닙니다. 투자 판단과 책임은 본인에게 있습니다.",
+  "sources": [
+   {
+    "name": "Cointelegraph",
+    "url": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump"
+   },
+   {
+    "name": "코인니스(글래스노드)",
+    "url": "https://coinness.com/news/1178506"
+   },
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1178501"
+   },
+   {
+    "name": "코인니스(코인글래스)",
+    "url": "https://coinness.com/news/1178492"
+   },
+   {
+    "name": "코인리더스",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5JZmpnejBSQThfME5iR1JJd1VoRUR3YXFnMWE5a2FPdXBlVDc2WExEVGpteHhHWFVPNWpnM0NUSWVEc2hMcGFaQ3ZB?oc=5"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3BNHNN1HMXCX6AA83T10V84/bitcoin-etf-5.jpg",
+    "source": "Cointelegraph"
+   },
+   {
+    "url": "https://asset.coinness.com/news-content/01a25520-1463-71ad-a5e3-1b2b99648fd4.webp",
+    "source": "코인니스"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 비트코인 ETF에 다시 돈이 들어왔다?! 👀 ② 블랙록은 빠졌는데 피델리티가 채웠음 🔥 ③ 공포지수 7인데 ETF는 플러스?! 😱",
+   "ETF 순유입 2.14억달러·피델리티 3.4억·IBIT -1.2억달러는 해외 단독 보도(Cointelegraph), 올리기 전 다른 집계(파사이드 등)와 대조",
+   "평단가 51,700달러·미실현손실 1,770억달러는 글래스노드 인용 단독 출처(코인니스)",
+   "청산 구간 49,056/46,081달러는 코인글래스 17시대 데이터, 올리기 전 갱신 확인",
+   "BTC 47,538달러·공포탐욕 7은 19:27 기준, 올리기 전 최신 가격으로 갱신"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
