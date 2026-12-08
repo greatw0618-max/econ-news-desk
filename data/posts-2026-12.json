@@ -7370,5 +7370,116 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261208-1730-1",
+  "createdAt": "2026-12-08T08:40:00.000Z",
+  "date": "2026-12-08",
+  "slot": "17시",
+  "category": "거시경제·금리",
+  "topic": "FOMC(12/10 04:00 KST) 인상 이후 '추가 인상 몇 번' 경로가 핵심 — 시장 금리에 내년 상반기 추가 인상 반영(영상), 일부 대형 운용사 3년 만에 美국채 듀레이션 중립 상향(영상), WSJ '예상된 인상 이후 경로 고민'·달러 되돌림 가능성 / 美10년물 5.004%(-0.018)·달러인덱스 104.69·WTI 82달러대, 같은 날 22:30 CPI",
+  "imageTitle": "미국 금리, 끝이 보일까",
+  "imageHighlight": "끝",
+  "imageData": "美10년물 5.004% · 달러인덱스 104.69 · FOMC 12/10(목) 04:00",
+  "body": "미국 금리, 이번 주는 '얼마나 더 올리냐'가 진짜 핵심임 👀\n\n1) 이번 주 목요일 새벽 4시(한국시간) 미국 FOMC(연방공개시장위원회) 금리 결정\n→ 12월 인상은 시장에서 사실상 기정사실로 보는 분위기\n\n2) 문제는 그 다음!\n→ 시장 금리에는 내년 상반기까지 추가 인상이 더 있다는 기대가 이미 꽤 반영돼 있음\n→ 이번 회의에서 '앞으로 몇 번 더'에 대한 힌트가 나오느냐가 진짜 변수\n\n3) 근데 분위기가 살짝 바뀌는 조짐도 있음\n→ 일부 대형 운용사가 3년 만에 미국 국채 비중을 '축소'에서 '중립'으로 올렸다고 함\n→ 금리가 오를 만큼 거의 올랐다고 보기 시작했다는 신호로 해석됨\n\n듀레이션이 뭐냐면!\n금리가 움직일 때 채권 가격이 얼마나 크게 출렁이는지 나타내는 숫자임. 듀레이션을 늘린다 = 금리가 내려갈 때 이득 보는 쪽으로 움직인다는 뜻\n\n4) 지표는 아직 '숨 고르기'\n→ 미 10년물 국채 금리 5.004%로 소폭 하락, 달러인덱스 104.69로 보합\n→ 국제유가(WTI)는 82달러대, 공급 과잉 우려에 내림세\n\n5) 같은 날 밤 10시 30분엔 미국 11월 소비자물가(CPI) 발표\n→ 금리 결정 + 물가 발표가 하루에 다 몰려 있음\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ '추가 인상은 거의 끝'이라는 신호가 나오면 달러·금리가 꺾이면서 주식·코인엔 숨통\n→ 반대로 '더 올린다'는 쪽이면 위험자산은 버티는 시간이 길어질 수 있음\n\n개미일수록 발표 직후 급변동에 바로 뛰어들기보다, 방향이 확인된 뒤 대응하는 게 안정적일 듯\n\n📌 투자 권유가 아닌 정보 공유 목적이며, 투자 판단과 책임은 본인에게 있습니다.",
+  "sources": [
+   {
+    "name": "WSJ",
+    "url": "https://www.wsj.com/economy/central-banking/u-s-treasury-yields-little-changed-as-market-ponders-feds-rate-path-beyond-expected-hike-2eca4ee6?mod=rss_markets_main"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html"
+   },
+   {
+    "name": "WSJ",
+    "url": "https://www.wsj.com/finance/currencies/aussie-dollar-down-but-not-out-as-rba-looms-f47bd335?mod=rss_markets_main"
+   },
+   {
+    "name": "머니투데이",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vVzNmNzlPdjNscmlhTlJwbk1YU2ZITTkyREVpZjhMNm1NT3p3c2NMZ0tycDVzY2tkX2NhYUZoaThiMU4xUHhWQWNMU0o3RU1LbHVDVHJOdUxEWFRJUWNVbUR4cFJsYU9D0gFuQVVfeXFMTXVUdUhrZ1BCaGZPN2t4MzIxUUFkQktpWXF1MnhMODI3ejRFSmFoX0pCRjdwRVhBYi1vbXZGSlpvWFJtYnRlZ0pCd05paW1JMjBBSGtGRm5hM2kydFpOQVlHZ0xpTmI1RUFvZ0FlbFE?oc=5"
+   },
+   {
+    "name": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmNEeHY1a2F2X2d6SWcwYVp3N1lBZk0xdDFabHBPYzI5Y1JNdlFFUEpXQXVoTmdFT3h1N1lua0hhVmNRdm5wLWhSRHdDSDRxUFdnbzlDUUM1bWM2SUVmUDVaalRzVUxxalltRlBHVmRLNWd6VG5QQ0JxREVTRFMtdUFxRllfeDhKejJaMmpPVnNmc0IwY3FMWjNPdmxGNGo3Z2tqdHo2TnZIMXkzTVFtVFdzb05Gam9GR1E?oc=5"
+   },
+   {
+    "name": "크립토tv (유튜브)",
+    "url": "https://www.youtube.com/watch?v=wl8kbLGNUYs"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://images.wsj.net/im-94424669",
+    "source": "WSJ"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 미국 금리, 이번 주는 '얼마나 더 올리냐'가 진짜 핵심임 👀 ② 금리 인상, 이제 끝이 보이는 걸까? 🤔 ③ 목요일 새벽 4시, 다 여기 걸려 있음 🔥",
+   "'내년 상반기 추가 인상 반영(1월·4월 72%, 6월까지 90%)'은 영상 출처 수치, 기사 확인 필요",
+   "'대형 운용사 3년 만에 미 국채 듀레이션 축소→중립(모건스탠리 짐 캐론 CIO)'은 영상 출처, 기사 확인 필요",
+   "WSJ는 유료 기사라 제목·요약 범위만 반영",
+   "10년물·달러인덱스는 17시 기준 시세(변동 가능)"
+  ],
+  "videos": [
+   "wl8kbLGNUYs"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "20261208-1730-2",
+  "createdAt": "2026-12-08T08:40:00.000Z",
+  "date": "2026-12-08",
+  "slot": "17시",
+  "category": "국내 증시",
+  "topic": "[후속·마감] 코스피 5,328.41(+2.00%)·코스닥 729.53(+3.15%) 3거래일 만에 반등, 외국인 1.1조 순매도·기관/기타법인 매수·거래대금 바닥(연합뉴스·전자신문·뉴스1) + JP모간 내년 코스피 7,200 목표치 42% 하향(머니투데이)·'8000도 못 간다' 술렁(한국경제)·메모리 정점론(경향) vs '산타는 저점에서' 내년초 랠리론(한국경제)",
+  "imageTitle": "내년 코스피 눈높이 '뚝'",
+  "imageHighlight": "뚝",
+  "imageData": "코스피 5,328.41 (+2.00%) · JP모간 내년 7,200",
+  "body": "코스피는 2% 올랐는데, 내년 전망은 오히려 내려가는 중 😱\n\n1) 오늘 코스피 5,328.41(+2.00%) 마감\n→ 장 초반 -2%에서 뒤집어 3거래일 만에 반등, 코스닥도 729.53(+3.15%)\n\n2) 근데 속을 보면\n→ 외국인은 약 1.1조원 순매도\n→ 기관·기타법인(자사주 매입 포함)이 받쳐 준 반등이고, 거래대금도 바닥 수준이었음\n\n3) 내년 전망은 눈높이가 낮아지는 중\n→ JP모간, 내년 코스피 전망을 7,200으로 제시(기존 목표치 대비 42% 하향)\n→ \"만스피는커녕 8000도 못 간다니\" 반응까지 나옴\n\n4) 배경엔 '메모리 정점론'\n→ 반도체 이익이 정점을 지난 게 아니냐는 우려가 계속 따라붙는 중\n\n5) 반대 의견도 있음\n→ \"산타는 저점에서 출발한다\", 연말 저점 이후 내년 초 랠리 가능성을 보는 시각도 나옴\n→ 참고로 7,200도 지금 지수보다는 높은 숫자임\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 목표치 하향은 '폭락 예고'라기보다 너무 높았던 기대를 현실로 되돌리는 과정에 가까움\n→ 대신 외국인이 계속 파는 동안엔 반등이 나와도 힘이 약할 수 있음\n\n개미일수록 하루 반등에 들뜨기보다, 외국인 수급이 돌아서는지 확인하고 나눠서 대응하는 게 안정적일 듯\n\n📌 투자 권유가 아닌 정보 공유 목적이며, 투자 판단과 책임은 본인에게 있습니다.",
+  "sources": [
+   {
+    "name": "머니투데이",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PSGdrLUN1M0d1SHZtY0l3REhKNzYtV0NCVkpDR1RlQTFPbG5TSjJWVlZKTVhJV2RPM3VVSlBQVnNIdEl1SXVldnRGUW5jSWxRS3lEWmowTm9pMDFERzBQTkZ1NVhQUTZC0gFuQVVfeXFMT1dUTU1FbDFPZVRUSF94RnRZNnQ1b2Vadk16dzNsS0tzZW42dE15TnRCMkMyUjFqaG5zYko1U2k3UVJHTFBhUU55Mkt3M1RWQnZuQXRGV2JSVmFpQmF4dFlCWk5lQzluSUZCT0lHeHc?oc=5"
+   },
+   {
+    "name": "한국경제",
+    "url": "https://www.hankyung.com/article/2026120867436"
+   },
+   {
+    "name": "한국경제",
+    "url": "https://www.hankyung.com/article/2026120858841"
+   },
+   {
+    "name": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261208146600008"
+   },
+   {
+    "name": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261208136500008"
+   },
+   {
+    "name": "전자신문",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE85MGhXcGFVRjJ3RGdjSmY5NHRvYmsxWThUTHVhZUREdm1TUFp0RUJuZG1lQ0JDRzJ3S2dNcXBsTUlTaU5DTTFsR25VU1ZUQQ?oc=5"
+   },
+   {
+    "name": "경향신문",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80WmRaOThGcWNZTjAtOWFGRnhVTzBTZGRPRGhGQUU1dXBuZmR2YlhsV3lqQzM3SGl4QTA2UmFzRHBjaUV4YVc3ZlpmNWJtWkVrOG5JSF84OGM3dw?oc=5"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://img.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120816330001300_P2.jpg",
+    "source": "연합뉴스"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 코스피는 2% 올랐는데, 내년 전망은 오히려 내려가는 중 😱 ② JP모간이 내년 코스피 숫자를 확 낮췄음 👀 ③ 오늘 반등, 마냥 웃을 수 없는 이유 🔥",
+   "JP모간 7,200·42% 하향은 머니투데이 단독 보도(제목 기준), 본문 확인 필요",
+   "외국인 순매도 1.1조원은 전자신문 기준(뉴스1·뉴시안은 '1조원'으로 표기)",
+   "15:30 게시글(5,300 탈환, 장중)의 마감 후속"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
