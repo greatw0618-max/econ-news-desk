@@ -7534,5 +7534,54 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261208-2130-1",
+  "createdAt": "2026-12-08T12:30:00.000Z",
+  "date": "2026-12-08",
+  "slot": "21시",
+  "category": "거시경제·금리",
+  "topic": "한은 신현송 총재 \"물가 2% 확신 때까지 긴축 유지\"·내년 추가 인상 시사(서울경제)·반도체 호황에도 K자형 경제(연합뉴스) + 美 설문 12월 인상 후 봄 추가 인상(CNBC), 환율 1,320원대 2년2개월 최저 후 반등(세계일보) / 달러/원 1,319.6·美10년물 5.004%",
+  "imageTitle": "한은도 \"긴축 유지\" 못 박았다",
+  "imageHighlight": "긴축",
+  "imageData": "달러/원 1,319.6원 · 美10년물 5.004% · FOMC 12/10(목) 04:00",
+  "body": "미국만 금리 올리는 줄 알았는데, 한국도 같은 방향임 👀\n\n1) 신현송 한국은행 총재가 오늘(8일) \"물가 2%에 확신이 들 때까지 긴축을 유지하겠다\"고 밝혔음\n2) 내년 추가 금리 인상 가능성까지 열어둔 발언으로 해석되고 있음\n3) 이유로 짚은 건 'K자형 경제'. 반도체는 AI 붐으로 호황인데, 그 온기가 가계·내수로는 퍼지지 않고 있다는 것\n\nK자형 경제가 뭐냐면!\n→ 잘되는 쪽(반도체·대기업)은 계속 오르고, 안 되는 쪽(내수·서민 가계)은 계속 내려가서 그래프가 K처럼 벌어지는 모양을 말함\n\n4) 장기금리가 오르는 건 \"성장을 반영한 것\"이라고도 했음\n5) 마침 미국은 목요일 새벽 4시(한국시간) FOMC에서 인상이 유력하고, 미국 쪽 설문에서도 '봄까지 한 번 더' 전망이 나옴\n6) 원/달러 환율은 오늘 장중 1,320원대로 2년 2개월 만에 최저를 찍었다가 반등, 지금 1,319.6원 수준\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 한·미 둘 다 '금리 내리기'가 아니라 '높게 오래' 쪽이라는 신호임\n→ 대출 금리 부담은 쉽게 안 줄고, 빚투·레버리지는 더 조심해야 하는 환경\n\n개미일수록 금리 이벤트 직후 급변동에 바로 올라타기보다, 발표가 끝나고 방향이 확인된 뒤 나눠서 대응하는 게 안정적일 듯\n\n📌 투자 권유 아님. 정보 정리용이며 판단과 책임은 본인에게 있음.",
+  "sources": [
+   {
+    "name": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261208186300002"
+   },
+   {
+    "name": "서울경제",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9mZUUtV2NmMUN6eVJiNlduRU1kbnl0YmRFUzA4M2RIWFNoN1ZHTkh4WWV3bVJQSFVpS3I3eEFHSDhLWlF3SVU5MmRNUFpVMGd2SlHSAVNBVV95cUxNRzBTTjJNV29YRTNVSG5fMzVTTnJKRVNTdkV3cUpmQ1UxNlNWdVEwVVRLLUJMZXJnb0hYNFU2LVVoTHZqWVktVHh6MS11ZHZuX2tlSQ?oc=5"
+   },
+   {
+    "name": "연합인포맥스",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBELUlraW9fc29DLWN4b2Rpc3BvVmdOcl9iVk1iMkVUN2VlWEdBWGxfeFZoODJzQXFhdThMR2RsU3JnU3VCdHp5bUxYc3g3a19Nc0dVUDZJN0hTZGxKNkVNQ1BDMzhGRGZRRUpKX2FuQlY?oc=5"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html"
+   },
+   {
+    "name": "세계일보",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15SHJiLXhOR2xsaWVLVEZQbUVWSkhyQ3F3ejBXWVlUUUplTUdrbXJyWXlmRjdoSlFMdzdfMHMzVHI3dHJneGd5ak9wanhfNnJiMWFtNzY2SlfSAVRBVV95cUxQbnQtcV82N2NObE5TRENYMkl5ZmhjUzM3QmgycEM3UW9qTl9sTElzQUp0akJfNTBXQWFlTmRpYTdaSEVLV0R4ZkhHSnBuLUloQ3VGcHc?oc=5"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://img.yna.co.kr/photo/yna/YH/2026/11/26/PYH2026112611410001300_P2.jpg",
+    "source": "연합뉴스"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ①미국만 금리 올리는 줄 알았는데, 한국도 같은 방향임 👀 ②한은 총재 입에서 '긴축 유지'가 나왔음 🔥 ③반도체는 호황인데 한은은 왜 안 풀어줄까? 🤔",
+   "'내년 추가 인상 시사'는 서울경제 제목 기준 — 발언 원문 확인 필요",
+   "환율 2년 2개월 최저(1,320.2원)는 세계일보 단독 보도",
+   "美 '봄까지 추가 인상' 설문은 해외 단독 보도(CNBC)",
+   "환율은 야후 기준 1,319.6원 — 기사 시점과 몇 원 차이 가능"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
