@@ -8194,5 +8194,53 @@
    "rVzmkTqFvg0"
   ],
   "status": "draft"
+ },
+ {
+  "id": "20261209-1330-1",
+  "createdAt": "2026-12-09T04:30:00.000Z",
+  "date": "2026-12-09",
+  "slot": "13시",
+  "category": "거시경제·금리",
+  "topic": "[후속] FOMC(12/10 04:00 KST) 하루 전 트럼프 보좌관 내털리 하프가 연준 이사들에게 금리 인하 요구 이메일(CNBC·파이낸셜뉴스·KB Think) + 트럼프 \"美 금리 세계 최저여야\"(연합뉴스 등 8곳), 시장은 0.25%p 인상(4.00~4.25%) 예상 / 달러/원 1,319.3(+7.6)·美10년물 5.004%",
+  "imageTitle": "연준 이사들에게 온 이메일",
+  "imageHighlight": "이메일",
+  "imageData": "FOMC 12/10 04:00 · 예상 0.25%p 인상(4.00~4.25%) · 美10년물 5.004%",
+  "body": "금리 결정 하루 전, 연준에 이메일이 한 통 날아갔음 👀\n\n1) 트럼프 대통령의 최측근 보좌관이 연준 이사들에게 직접 이메일을 보냈다고 함\n→ 내용은 \"금리를 내려야 한다\"는 대통령 생각을 전달한 것\n\n2) 트럼프 본인도 같은 날 공개 압박\n→ \"미국 금리는 세계에서 가장 낮아야 한다\"는 주장\n\n3) 근데 시장 예상은 정반대임\n→ 내일(12/10) 새벽 4시 FOMC에서 0.25%p 인상(4.00~4.25%)이 유력\n\nFOMC가 뭐냐면!\n미국 기준금리를 정하는 연준 회의. 여기서 정한 금리가 전 세계 돈값의 기준이 됨\n\n4) 압박 강도는 세지는 중\n→ 공개 발언을 넘어, 이사들에게 직접 연락하는 단계까지 감\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 연준이 압박에도 올리면 \"물가 잡기가 우선\"이라는 신호 → 달러 강세·위험자산 부담\n→ 반대로 발언이 누그러지면 \"정치 압박에 흔들린다\"는 해석 → 달러 신뢰·장기금리 쪽이 출렁일 수 있음\n→ 원/달러는 오늘 1,319원대로 다시 올라오는 중\n\n개미일수록 새벽 발표 직후 급변동에 바로 올라타지 말고, 아침에 방향 확인하고 대응하는 게 안정적일 듯\n단, 같은 날 밤 10시 30분 미국 소비자물가(CPI)까지 있어서 하루에 두 번 흔들릴 수 있음\n\n📌 투자 권유 아님. 정보 공유 목적이며 투자 판단과 책임은 본인에게 있음",
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html"
+   },
+   {
+    "name": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261209053500071"
+   },
+   {
+    "name": "파이낸셜뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKNThpc2pRbDVfOThZRmxBcTNwdVJFSFF2SmdiWGJUMmdjUi1pMnlVZFZKTkFSeHhEZ0xoQWlHczhTVi1qNTlkLU5KZER2clVfWm84ak1nbHF2dw?oc=5"
+   },
+   {
+    "name": "연합인포맥스",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xc05RYWVEUTFoQXRpLTM0UkM5RFZhSjhXN1QzSnNJYy1DdUdPeWdUSVRLdkJGTnRKbHUtZzVhM3FMY1BteHFHSXpNa1dZVGM2MDRJQ0RfSmZ4TXZadV9PTEtLQUtUQnE3Yzg4elA3cnA?oc=5"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://img.yna.co.kr/photo/ap/2026/12/04/PAP20261204227701009_P2.jpg",
+    "source": "연합뉴스"
+   }
+  ],
+  "checks": [
+   "보좌관(Natalie Harp) 이메일 내용은 CNBC 보도 기준 — 해외 보도(CNBC), 국내는 인용 보도",
+   "인상 폭·범위(0.25%p, 4.00~4.25%)는 시장 예상치(CNBC). 발표 후 실제 결과로 수정",
+   "원/달러 1,319.3원은 13:27 장중 수치(야후 기준, 기사 시점과 몇 원 차이 가능)",
+   "첫 줄 후보: ① 금리 결정 하루 전, 연준에 이메일이 한 통 날아갔음 👀 ② 대통령은 내리라는데, 시장은 올린다고 봄 🔥 ③ 연준 이사들 메일함, 지금 불났음 😱"
+  ],
+  "videos": [],
+  "status": "draft"
  }
 ]
