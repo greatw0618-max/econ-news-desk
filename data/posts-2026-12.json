@@ -8242,5 +8242,186 @@
   ],
   "videos": [],
   "status": "draft"
+ },
+ {
+  "id": "20261222-1130-1",
+  "createdAt": "2026-12-22T02:17:16.272Z",
+  "date": "2026-12-22",
+  "slot": "11시",
+  "status": "draft",
+  "category": "국내 증시",
+  "topic": "美 하원, 대중 반도체 수출통제 강화법 331-0 가결(상원도 통과, 대통령 서명만 남음) → 코스피 5,218.05(-1.37%, 장중)·한때 5,200선 붕괴, 외국인 13거래일째 매도, 삼성전자·SK하이닉스 동반 약세 / 기존 중국 공장 예외 가능성",
+  "imageTitle": "331 대 0, 반도체 규제 통과",
+  "imageHighlight": "331 대 0",
+  "imageData": "코스피 5,218.05 (-1.37%, 장중 10:52) · 외국인 13거래일째 매도",
+  "body": "미국 하원 표결 결과가 331 대 0. 그 여파가 오늘 코스피로 왔음 😱\n\n1) 미국 의회가 중국으로 가는 반도체를 더 세게 막는 법안을 통과시킴\n→ 상원은 만장일치, 하원은 찬성 331 · 반대 0\n→ 이제 트럼프 대통령 서명만 남은 상태\n\n2) 내용을 쉽게 풀면!\n→ AI 칩·장비의 중국 수출 규제를 정부 재량이 아니라 \"법\"으로 정함\n→ 고성능 칩에는 위치를 추적하는 보안 장치 의무화\n→ 일본·네덜란드 같은 동맹국에도 비슷한 수준의 장비 통제를 요구\n\n3) 코스피는 바로 반응함\n→ 5,261선에서 하락 출발 → 장중 한때 5,200선 붕괴\n→ 오전 10시 52분 5,218.05 (-1.37%, 장중)\n\n4) 삼성전자·SK하이닉스도 같이 밀림\n→ 오전 9시 29분 기준 삼성전자 -2.21%, SK하이닉스 -2.57% (장중)\n→ 이후 낙폭이 더 커졌다는 보도도 나옴\n\n5) 외국인은 13거래일째 파는 중\n→ 오전 9시 36분까지 코스피에서만 4,468억원 순매도 (장중)\n→ 그 물량을 받은 건 개인. 5,649억원 순매수\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 삼성전자와 SK하이닉스는 중국에 공장이 있음. 장비 반입이나 공정 업그레이드가 막히면 길게 부담이 될 수 있음\n→ 단, 기존 공장은 예외로 두는 조항이 있어서 당장 추가 부담은 제한적일 수 있다는 분석도 있음\n→ 그래서 볼 건 2가지. 대통령 서명 시점, 그리고 예외가 어디까지 인정되는지\n\n개미일수록 뉴스 첫날 낙폭만 보고 급하게 움직이기보다, 외국인 매도가 멈추는지 확인하고 나눠서 대응하는 게 안정적일 듯\n\n📌 투자 권유 아님. 정보 공유 목적이며 투자 판단과 책임은 본인에게 있음",
+  "sources": [
+   {
+    "name": "한국경제",
+    "url": "https://www.hankyung.com/article/202612224560i"
+   },
+   {
+    "name": "한국경제",
+    "url": "https://www.hankyung.com/article/2026122246096"
+   },
+   {
+    "name": "한국경제",
+    "url": "https://www.hankyung.com/article/202612224589i"
+   },
+   {
+    "name": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261222040651008"
+   },
+   {
+    "name": "머니투데이",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SRV9aQUNqRWk4SFNMVEpXYS1UVmxZMFA3cEh3OE9vZm5xOGtCVkpmQXBwa19jVmhJcTdmUGpXMGxPeU9sTDBfckxRdThxUVEwRE1WVVFnYVY3SGFuY0R4ZjYxZThwQTRY0gFuQVVfeXFMTUNtVEJmN2JjOFVlclp6RnFhU2dLVHk0LXotRnA0LXBTN25pT2xScTItQ1hsUXp3RmZYLWd5VGlYY2RGT3hoaHBGRWNtQjZrLUpaRmhaWnhnSHRnWGo4RkxQQWMxUTd0VTQzZUpQQ0E?oc=5"
+   },
+   {
+    "name": "뉴시스",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QUndMcElYTmhQQ0NoRWxvY0MyaG5HZDZrNThONHlsQU9QMjNENWFYTGhPVHZwT1VPaU1DdW51QkhRR0JuUHVKNk5FYk9jY0pqUVpVaThUazlKZDFhbW9ma9IBeEFVX3lxTFBhaDJWU1pKZzREbE1lUDh1R3AySGhWQWRnSjZUR2JuNEwzVjMtR3Z6ZGEwbGJkTTFrR250Zml2SmRuMlZuUGpzQVB2dk5JRU81N3pWWnNoRWREZ2lCbHljUDU3cXh3S1JnX0FYdjFfSjNWcFRZSVk5VA?oc=5"
+   },
+   {
+    "name": "Reuters (Investing.com)",
+    "url": "https://www.investing.com/news/economy-news/asian-shares-drift-as-us-chip-curb-sours-ai-mood-5099298"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122203550001300_P2.jpg",
+    "source": "연합뉴스"
+   }
+  ],
+  "checks": [
+   "코스피 등락률: 수집 시세 표에는 +1.31%로 나왔지만 전일 종가가 잘못 잡힌 값임. 기사(28.71p 내린 5,261.63 출발)로 역산한 전일 종가 5,290.34 기준 -1.37%로 고쳐 씀",
+   "지수·종목·수급은 모두 장중 수치(각각 10:52, 09:29, 09:36). 마감 뒤에 올리면 종가로 교체",
+   "삼성전자 -2.96%, SK하이닉스 3%대 하락이라는 보도도 있음(10시대). 올리기 직전 시세 확인",
+   "표결 결과(331-0)와 예외 조항은 한국경제 기사 기준. 대통령 서명 여부와 발효 시점은 올리기 전 다시 확인",
+   "첫 줄 후보: ① 미국 하원 표결 결과가 331 대 0. 그 여파가 오늘 코스피로 왔음 😱 ② 반대표 0표, 이 법 하나에 코스피가 흔들림 👀 ③ 미국 증시는 4일째 올랐는데 코스피만 빠지는 이유 🔥"
+  ],
+  "videos": []
+ },
+ {
+  "id": "20261222-1130-2",
+  "createdAt": "2026-12-22T02:17:16.272Z",
+  "date": "2026-12-22",
+  "slot": "11시",
+  "status": "draft",
+  "category": "코인",
+  "topic": "이번 주 비트코인 체크포인트 3가지 — 美 11월 PCE 물가(12/23 22:30 KST), 크리스마스 옵션 만기 약 100억달러(12/25 17:00 KST, 4만5천달러 행사가 풋 집중), 이란 해상봉쇄 돌파 예고·유가 + 30일 실현손실 139만 BTC 2011년 이후 최대 / BTC 45,053달러·공포탐욕 12",
+  "imageTitle": "비트코인, 이번 주 변수 3가지",
+  "imageHighlight": "변수 3가지",
+  "imageData": "비트코인 45,053달러 · 공포탐욕 12 · 물가 12/23 22:30 · 옵션 만기 12/25 17:00",
+  "body": "비트코인 4만 5천 달러 턱걸이 중. 이번 주에 볼 건 딱 3가지임 👀\n\n지금 가격은 45,053달러 (오전 11시 12분)\n공포·탐욕 지수는 12로 \"극단적 공포\" 구간\n\n1) 첫 번째, 미국 PCE 물가\n→ 12/23(수) 밤 10시 30분 발표\nPCE가 뭐냐면!\n미국 사람들이 실제로 쓴 돈으로 재는 물가. 연준이 금리 정할 때 가장 중요하게 보는 지표임\n→ 지난번 10월 수치는 전년 대비 3.8%, 연준 목표는 2%\n\n2) 두 번째, 크리스마스 옵션 만기\n→ 12/25(금) 오후 5시, 약 100억 달러 규모\n→ 4만 5천 달러 가격대에 하락 대비 계약(풋옵션)이 많이 몰려 있음. 지금 가격이 딱 그 근처\n→ 연휴라 거래가 얇아서 위든 아래든 평소보다 크게 움직일 수 있음\n\n3) 세 번째, 이란과 유가\n→ 이란이 미국의 해상 봉쇄를 돌파하겠다고 예고함\n→ 유가가 오르면 물가 걱정 → 금리 부담 → 코인 같은 위험자산에 부담\n→ WTI는 현재 81달러대, 미국 10년물 금리는 5.01%\n\n4) 분위기는 이미 많이 지쳐 있음\n→ 최근 30일간 손해 보고 옮겨진 비트코인이 약 139만 개. 2011년 이후 월간 최대라는 분석이 나옴\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 3일 안에 물가, 옵션 만기, 연휴가 한꺼번에 겹침\n→ 방향보다 \"변동 폭\"이 커질 수 있는 주간이라고 보면 됨\n→ 단, 손절이 많이 나왔다고 바닥이 확인된 건 아님\n\n개미일수록 발표 직후 급등락에 올라타지 말고, 방향이 확인된 뒤 나눠서 대응하는 게 안정적일 듯. 이런 주간에 레버리지는 특히 조심\n\n📌 투자 권유 아님. 정보 공유 목적이며 투자 판단과 책임은 본인에게 있음",
+  "sources": [
+   {
+    "name": "뉴스1",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ncWlUbXM5Y3VuUFRWYzBlVEhoeF9YS24wOUVReUZGbUl2eXZzX0ZCOEhJYmZ3LVZsejRXREprd1QwWmhNX2QzMFEyUlN6V1doT29VVFFwaENJQUl1NG1zVVY4ajVhZw?oc=5"
+   },
+   {
+    "name": "블록미디어",
+    "url": "https://www.blockmedia.co.kr/archives/1179849"
+   },
+   {
+    "name": "블록미디어",
+    "url": "https://www.blockmedia.co.kr/archives/1178642"
+   },
+   {
+    "name": "미국 경제분석국(BEA) 일정",
+    "url": "https://www.bea.gov/news/schedule"
+   },
+   {
+    "name": "MTN",
+    "url": "https://news.mtn.co.kr/article/2026112523221265175"
+   },
+   {
+    "name": "블루밍비트",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1oWHAwZ0xmU2JQeDdRSHdrYkF2UHlGVG5KYTRiTVpxa0lXZTlHQzF1ZGJKYXNaN0xaQ3JyYTlhVkhaV2U2TnlNS3ZlbHhfZjk5?oc=5"
+   },
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1180255"
+   },
+   {
+    "name": "크립토 토마토 (유튜브)",
+    "url": "https://www.youtube.com/watch?v=ysdorqScZqM"
+   },
+   {
+    "name": "크립토tv (유튜브)",
+    "url": "https://www.youtube.com/watch?v=HV6gd1GZ6l8"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://asset.coinness.com/news-content/01a29b09-b88f-761f-86eb-05f6dbfa0ea8.webp",
+    "source": "코인니스"
+   }
+  ],
+  "checks": [
+   "비트코인 가격은 11:12 기준. 올리기 직전 확인. 시세 표의 하루 변동률(-2.92%)은 기준일이 어긋났을 수 있어 본문에서 뺌",
+   "옵션 만기 규모는 집계마다 다름: 데리비트 약 98억달러(12/15 기준), 4개 거래소 합산 약 122억달러(12/14 기준), 뉴스1 제목은 100억달러. 4만5천달러 풋 집중도 12/15 기준이라 지금은 달라졌을 수 있음",
+   "PCE 발표일(12/23 8:30 AM)은 BEA 일정표에서 확인, 한국 시간 22:30은 미국 동부시각으로 보고 환산. 10월 PCE 3.8%는 MTN 검색 결과 기준이라 기사 본문 확인 필요",
+   "30일 실현손실 139만 BTC는 크립토퀀트 기고문을 코인니스가 전한 것(단독 출처)",
+   "이란 봉쇄 돌파 예고는 블루밍비트·디지털투데이 제목 기준. 새 전개가 있는지 확인",
+   "첫 줄 후보: ① 비트코인 4만 5천 달러 턱걸이 중. 이번 주에 볼 건 딱 3가지임 👀 ② 크리스마스에 100억 달러가 한꺼번에 만기됨 😱 ③ 산타 랠리 기다리기 전에 이 날짜 2개부터 적어두자 🔥"
+  ],
+  "videos": [
+   "ysdorqScZqM",
+   "HV6gd1GZ6l8"
+  ]
+ },
+ {
+  "id": "20261222-1130-3",
+  "createdAt": "2026-12-22T02:17:16.272Z",
+  "date": "2026-12-22",
+  "slot": "11시",
+  "status": "draft",
+  "category": "코인",
+  "topic": "국내 비트코인 매집 상장사 비트맥스, 보유 551.5 BTC 전량 매각 공시(12/21) → 주가 상한가(+29.98%, 1,214원 장중), 460억원 유상증자도 추진 / 반대로 비트마인은 이더리움 6,548개 추가 매입해 공급량 5% 확보",
+  "imageTitle": "비트코인 다 팔자 상한가",
+  "imageHighlight": "상한가",
+  "imageData": "비트맥스 551.5 BTC 전량 매각 발표 → 주가 +29.98% (장중)",
+  "body": "비트코인을 사 모으던 회사가 전부 팔겠다고 하자, 주가가 상한가를 감 🔥\n\n1) 주인공은 국내 상장사 비트맥스\n→ 비트코인을 회사 자산으로 쌓아 온 곳임\n→ 21일 공시에서 보유 중인 551.5개를 전량 매각하겠다고 발표\n\n2) 그다음 날 주가는 상한가\n→ 오늘 오전 1,214원, +29.98% (장중)\n\n3) 원래 이런 회사를 DAT라고 부름\nDAT가 뭐냐면!\n회사 돈으로 코인을 사서 쌓아 두는 상장사. 코인이 오르면 주가가 더 크게 오르는 걸 노리는 구조임\n\n4) 문제는 코인이 빠질 때\n→ 비트코인은 지금 4만 5천 달러 근처\n→ 보유 자산 가치가 줄면 주가도 같이 눌림\n→ 그래서 이번엔 \"들고 있기\"보다 \"정리하기\"에 시장이 반응한 모양새\n\n5) 근데 같이 봐야 할 게 하나 더 있음\n→ 460억원 규모 유상증자도 함께 추진 중\n→ 유상증자는 새 주식을 찍어 돈을 받는 것. 주식 수가 늘어 기존 주주 몫이 줄어들 수 있음\n\n6) 반대로 계속 사는 회사도 있음\n→ 미국 비트마인은 이더리움 6,548개를 더 사서 전체 공급량의 5%를 확보함\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ \"코인 많이 가진 회사 = 좋은 회사\"라는 공식이 흔들리는 중\n→ 이런 종목은 코인 가격, 평균 매입 단가, 증자 계획 3가지를 같이 봐야 함\n\n개미일수록 상한가 뉴스만 보고 따라붙기보다, 공시 원문에서 판 돈을 어디에 쓰는지부터 확인하는 게 안정적일 듯\n\n📌 투자 권유 아님. 정보 공유 목적이며 투자 판단과 책임은 본인에게 있음",
+  "sources": [
+   {
+    "name": "코인니스",
+    "url": "https://coinness.com/news/1180266"
+   },
+   {
+    "name": "블루밍비트",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBuNnp0Q18ybkg5dmRGbGtnSmNRN2sycEtyc1dHZnhnSlBRaUFqeTRCUjF2cm9hWmtEandXb0dHbEp5V1dtNmlkWTg4b2VqNWNf?oc=5"
+   },
+   {
+    "name": "디지털애셋",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wTDloYngtWmFnR0tKNFFad2R2ZDJSTFR2UWdkSDFubU9WZU5DTW9hWU1BRi1Qc005OTlXZG5Cem1pZ0l6TWFoUExweHk0MUJvZnduSkUyOHUwd2piWVNwdHlTZS1aYWlRamZmSUlyVHhnUQ?oc=5"
+   },
+   {
+    "name": "파이낸셜뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14S05IcUw0T1dpRUFnWV9YVzZXMllwcXF6WHEwU2ttek4tYkcyam95QkJtZlpWNW54b2tZMkhYblRsQXpWVVE5elpIUEJYLUdBUnQyYmpHWU1iUQ?oc=5"
+   },
+   {
+    "name": "뉴스핌",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1iUjBxNWVZdlN0MlNTSDhicTZjcjVHbmhMaVh4aElIWmZGY0xEVFAwaGctanIxUXlIeXB6SjlDT3Nlb2p0Z3hSMkJ1c0ZmOEtYYjVDNkVuQmJJYlpu?oc=5"
+   },
+   {
+    "name": "디지털투데이",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ZcHl2YmF5M3RoczI4NnVKTEg2QkV0WlJWdlFKaHVLMGJQVGlyU1VjYTg5b3lRSWtSZ2p2ZEliTGN0emUzV3RIZXVFcC1NN1hpSmcxVzhyQko5WUxTSWhkZkF3OExiSjRRN0lCN2ZxZnkxVXc?oc=5"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://asset.coinness.com/news-content/01a29b63-376e-773a-af83-4091dbb34eb7.webp",
+    "source": "코인니스"
+   }
+  ],
+  "checks": [
+   "주가 1,214원·+29.98%는 10:35 코인니스 기준 장중 수치. 마감 때 상한가가 유지됐는지 확인",
+   "460억원 유상증자는 블루밍비트 제목 기준. 전자공시(DART)에서 금액·방식·일정 확인",
+   "매각 대금을 테더로 바꾼다는 보도(파이낸셜뉴스 제목)와 신사업 추진 보도(뉴스핌 제목)가 있음. 공시 원문 확인 전이라 본문에서 뺌",
+   "상한가 이유를 비트코인 매각으로만 단정하지 않기(신사업·증자 소식이 같이 나옴)",
+   "첫 줄 후보: ① 비트코인을 사 모으던 회사가 전부 팔겠다고 하자, 주가가 상한가를 감 🔥 ② 비트코인 551개 전량 매각, 그런데 주가는 +30% 👀 ③ 코인 쌓던 회사가 코인을 버리자 벌어진 일 😱"
+  ],
+  "videos": [
+   "ysdorqScZqM"
+  ]
  }
 ]
