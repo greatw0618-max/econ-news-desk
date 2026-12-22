@@ -8927,5 +8927,106 @@
    "1.03달러(미즈호), 1달러 이하(ABN암로, 르펜 후보 당선과 프랑스 EU 탈퇴 우려 시), 1.15달러(골드만삭스)는 각 은행의 환율 전망이며 확정된 사실이 아님",
    "PCE 발표 시각(12/23 22:30 KST)은 오늘 11시 회차 게시글에 적은 일정 기준"
   ]
+ },
+ {
+  "id": "20261223-0129-1",
+  "createdAt": "2026-12-22T16:29:08.793Z",
+  "date": "2026-12-23",
+  "slot": "01시",
+  "videos": [],
+  "status": "draft",
+  "category": "거시경제·금리",
+  "topic": "미국 12월 소비자신뢰지수 92.2로 한 달 새 10.2포인트 급락(11월 102.4, 예상 103.3) — 기대지수 73.8로 80 아래, 일자리 풍부 응답 30.1→26.3% / 1월 연준 인상 확률 85%, 12/23 22:30 PCE 물가(예상 전년비 3.7%)",
+  "imageTitle": "미국 소비심리 10p 급락",
+  "imageHighlight": "급락",
+  "imageData": "미국 소비자신뢰지수: 11월 102.4 → 12월 92.2 (시장 예상 103.3)",
+  "body": "크리스마스 대목인데 미국 사람들 마음은 확 얼어붙었음 😱\n\n1) 미국 12월 소비자신뢰지수가 92.2로 나옴\n→ 11월 102.4에서 한 달 만에 10.2포인트 하락\n→ 시장 예상은 103.3. 오를 줄 알았는데 반대로 크게 빠짐\n\n소비자신뢰지수가 뭐냐면!\n\"요즘 경기 어때요? 일자리는요? 앞으로는요?\"를 물어서 숫자로 만든 것. 높을수록 사람들이 경기를 좋게 본다는 뜻\n\n2) 앞으로에 대한 걱정이 큼\n→ 6개월 뒤를 묻는 기대지수는 73.8\n→ 보통 80 아래면 경기침체를 조심하라는 신호로 봄\n\n3) 일자리 체감도 나빠짐\n→ \"일자리가 많다\" 30.1% → 26.3%\n→ \"일자리 구하기 어렵다\" 17.9% → 20.4%\n\n4) 그런데 금리는 오히려 올릴 분위기\n→ 시장은 1월 미국 기준금리 인상 확률을 85%로 봄\n→ 미국 10년물 국채 금리도 5.018%(장중)로 5% 위\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 미국은 소비가 경제를 끌고 가는 나라. 지갑이 닫히면 한국의 자동차·가전·반도체 수출에도 부담이 될 수 있음\n→ 경기는 식는데 물가 때문에 금리를 못 내리는 그림이 주식시장엔 제일 까다로움\n→ 그래서 오늘(12/23) 밤 10시 30분 미국 PCE 물가가 중요. 예상은 1년 전보다 3.7% 상승\n→ 단, 설문은 마음을 물어본 것. 실제 소비가 줄었는지는 소비 지표로 따로 확인해야 함\n\n개미일수록 발표 직후 출렁임에 바로 뛰어들기보다, 방향이 잡히는 걸 확인하고 나눠서 대응하는 게 안정적일 듯\n\n📌 투자 권유 아님. 정보 공유 목적이며 투자 판단과 책임은 본인에게 있음",
+  "sources": [
+   {
+    "name": "콘퍼런스보드",
+    "url": "https://www.conference-board.org/topics/consumer-confidence"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html"
+   },
+   {
+    "name": "마켓인",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44cGd6V1dESDlRZXhqX3hMVVQxSzNndGdFQkwxUjk5WUU4YnlKZWJPNTdiZ2FLSnBidDBCQlUxc3NFNU5Kb2RGamFVTkN2ZXBETTAzSkFHV1BkTnNXMWlhb2tfYTI1UkVfVV9Ba2tTbkZmVFk?oc=5"
+   },
+   {
+    "name": "KB Think",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1GcHlBSndjWDA0cWxrQmdFNmFoUDROcm9zSHl2ekpIS2NTM0h6aV9hbElVd3RjQmxPOU1zaFZYR1VXclVKTU94d1JFTm5aQmZJSk1OMjFUTkNEaTdELVdQMVBIdDhMQUpTMjhXdmxiX3poZw?oc=5"
+   }
+  ],
+  "images": [],
+  "checks": [
+   "첫 줄 후보: ① 크리스마스 대목인데 미국 사람들 마음은 확 얼어붙었음 😱 ② 오를 줄 알았던 미국 소비심리, 한 달 새 10포인트 빠짐 👀 ③ 경기는 불안한데 금리는 올린다? 지금 미국 상황 🔥",
+   "기대지수 73.8과 일자리 응답 비율은 콘퍼런스보드 홈페이지 기준. 올리기 전 원문에서 한 번 더 확인",
+   "해외 단독 보도(CNBC): 시장 예상 103.3, PCE 예상 전년비 3.7%, 1월 인상 확률 85%",
+   "\"80 아래면 경기침체 신호\"는 통상적인 해석이며 이번 수집 기사에는 없는 설명. 침체가 확정됐다는 뜻이 아님",
+   "10년물 금리 5.018%는 12/23 01:12 KST 장중 수치. 올리기 직전 갱신",
+   "PCE 발표 시각(12/23 22:30 KST)은 전날 게시글 일정 기준. 발표 뒤에 올리면 해당 줄을 실제 결과로 교체",
+   "마켓인·KB Think 기사는 제목만 확인"
+  ]
+ },
+ {
+  "id": "20261223-0129-2",
+  "createdAt": "2026-12-22T16:29:08.793Z",
+  "date": "2026-12-23",
+  "slot": "01시",
+  "videos": [],
+  "status": "draft",
+  "category": "미국 증시",
+  "topic": "[후속] 美 반도체 수출통제법 여파 정규장 — 필라델피아 반도체지수 -5.69%(장중 01:27), 나스닥 -1.52%로 5거래일 만에 하락, AMD 약 -7%·엔비디아 약 -4% / 중국 반도체협회 맞대응 촉구 성명 냈다가 삭제 / 세부 규정 마련 최장 240일",
+  "imageTitle": "美 반도체지수 -5.7%",
+  "imageHighlight": "-5.7%",
+  "imageData": "12/23 01:27 장중: 반도체지수 -5.69% · 나스닥 -1.52% · S&P500 -0.75% · 다우 -0.23%",
+  "body": "미국 반도체지수가 하루에 5% 넘게 빠지는 중. 근데 다우는 거의 멀쩡함 👀\n\n1) 지금 미국장 상황 (새벽 1시 27분, 장중)\n→ 필라델피아 반도체지수 -5.69%\n→ 나스닥 -1.52%, S&P500 -0.75%\n→ 다우는 -0.23%. 시장 전체보다 반도체에 충격이 몰림\n\n필라델피아 반도체지수가 뭐냐면!\n엔비디아, AMD, 마이크론 같은 대표 반도체 회사들을 묶은 지수. 삼성전자·SK하이닉스 투자자도 많이 참고함\n\n2) 종목별로는 (장중)\n→ AMD 약 -7%, 마이크론 약 -5%, 엔비디아 약 -4%\n→ 나스닥은 5거래일 만에 하락\n\n3) 이유는 중국행 반도체 수출을 더 조이는 법\n→ 미국 상·하원을 모두 통과하고 대통령 서명을 앞둔 상태\n\n4) 중국 쪽 반응도 나옴\n→ 중국 반도체협회가 \"강력한 맞대응\"을 정부에 촉구\n→ 미국산 반도체 관세를 다시 따져보자는 내용도 있었음\n→ 그런데 이 성명, 홈페이지에 올라왔다가 내려감\n\n5) 단, 당장 내일부터 막히는 건 아님\n→ 미국 상무부가 세부 규정을 만드는 데 150일, 90일 더 연장 가능\n→ 길면 약 8개월. 그동안 어떤 제품이 얼마나 막힐지가 계속 변수\n\n그래서 우리랑 무슨 상관이냐 ⭐\n→ 어제 삼성전자 -3.34%, SK하이닉스 -5.17%로 이미 먼저 맞음\n→ 오늘 아침 코스피는 두 가지가 부딪힐 수 있음. \"미국 반도체가 더 빠졌다\" vs \"어제 미리 반영했다\"\n→ 볼 건 미국장 마감 숫자, 대통령 서명, 중국 정부의 공식 대응\n\n개미일수록 아침 시초가에 급하게 움직이기보다, 장 초반 방향이 확인된 뒤 나눠서 대응하는 게 안정적일 듯. 이런 날 레버리지는 특히 조심\n\n📌 투자 권유 아님. 정보 공유 목적이며 투자 판단과 책임은 본인에게 있음",
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-rises-for-4th-consecutive-session-5099206"
+   },
+   {
+    "name": "Reuters (Investing.com)",
+    "url": "https://www.investing.com/news/economy-news/chinese-semiconductor-body-calls-for-countermeasures-against-us-action-5100472"
+   },
+   {
+    "name": "한국경제",
+    "url": "https://www.hankyung.com/article/202612236515i"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://content-media.investing.com/news/LYNXMPEM4J1W2_1200_L.jpg",
+    "source": "Investing.com"
+   },
+   {
+    "url": "https://content-media.investing.com/trkd-images/LYNXMPEMBL14N_L.jpg",
+    "source": "Reuters (Investing.com)"
+   }
+  ],
+  "checks": [
+   "첫 줄 후보: ① 미국 반도체지수가 하루에 5% 넘게 빠지는 중. 근데 다우는 거의 멀쩡함 👀 ② 삼성전자·하이닉스 가진 사람은 아침에 이 숫자부터 봐야 함 🔥 ③ 5% 넘게 빠진 미국 반도체, 오늘 코스피는 괜찮을까 😱",
+   "지수는 모두 12/23 01:27 KST 장중 수치. 아침에 올릴 때는 반드시 종가로 바꾸고 이미지 제목과 \"빠지는 중\" 표현도 수정",
+   "종목 등락률은 CNBC 00:58 KST 무렵 장중 수치라 지수와 기준 시각이 다름. 종가로 교체",
+   "해외 단독 보도(Reuters): 중국 반도체협회 성명과 삭제. 협회 의견이며 중국 정부의 공식 조치가 아님",
+   "규정 마련 기간(150일+90일)은 한국경제 기사 기준. 대통령 서명 여부는 올리기 직전 확인",
+   "삼성전자·SK하이닉스 12/22 등락률은 CNBC 기준. 국내 시세로 확인. 수집 시세 표의 코스피 변동률(+0.45%)은 기사 마감치(-2.21%)와 달라 본문에 쓰지 않음",
+   "어제 23시 회차 \"엔비디아, 개장 전 -5%\"의 후속 글. 둘 중 하나만 올린다면 최신인 이 글"
+  ]
  }
 ]
