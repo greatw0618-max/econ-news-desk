@@ -4,25 +4,25 @@
   {
    "name": "코스피",
    "price": 5223.44,
-   "changePct": -1.264566090759477,
+   "changePct": 0.97,
    "decimals": 2
   },
   {
    "name": "코스닥",
    "price": 740.53,
-   "changePct": -2.457883057126591,
+   "changePct": -0.5,
    "decimals": 2
   },
   {
    "name": "S&P 500",
-   "price": 7349.16,
-   "changePct": 0.6550850511237631,
+   "price": 7318.07,
+   "changePct": -0.423,
    "decimals": 2
   },
   {
    "name": "나스닥",
    "price": 24745.98,
-   "changePct": -0.5713543107028424,
+   "changePct": -1.0844,
    "decimals": 2
   },
   {
@@ -34,7 +34,7 @@
   {
    "name": "미 10년물 금리",
    "price": 5.011,
-   "changePct": 0.6426974866209806,
+   "changePct": 0.01996,
    "decimals": 3
   },
   {
@@ -46,7 +46,7 @@
   {
    "name": "비트코인($)",
    "price": 47247.75,
-   "changePct": -1.5333796654303753,
+   "changePct": null,
    "decimals": 0
   },
   {
