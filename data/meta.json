@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T22:26:50.427Z",
+ "updatedAt": "2026-12-27T00:26:50.514Z",
  "market": [
   {
    "name": "코스피",
@@ -39,25 +39,25 @@
   },
   {
    "name": "비트코인(원)",
-   "price": 66316000,
-   "changePct": -1.3932464,
+   "price": 66737000,
+   "changePct": 0.24333459,
    "decimals": 0
   },
   {
    "name": "비트코인($)",
-   "price": 49064.32,
-   "changePct": -1.5881876985253434,
+   "price": 49373.92,
+   "changePct": -0.9672008574046184,
    "decimals": 0
   },
   {
    "name": "이더리움(원)",
-   "price": 2122000,
-   "changePct": -0.9799346699999999,
+   "price": 2137000,
+   "changePct": 0.23452158,
    "decimals": 0
   },
   {
    "name": "코인 공포·탐욕 지수",
-   "price": 15,
+   "price": 16,
    "changePct": null,
    "decimals": 0
   }
