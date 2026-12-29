@@ -1,16 +1,16 @@
 {
- "updatedAt": "2026-12-28T22:27:36.101Z",
+ "updatedAt": "2026-12-29T00:27:37.922Z",
  "market": [
   {
    "name": "코스피",
-   "price": 5139.09,
-   "changePct": -1.6148350962668718,
+   "price": 5205.39,
+   "changePct": -0.7822495374226218,
    "decimals": 2
   },
   {
    "name": "코스닥",
-   "price": 737.7,
-   "changePct": -0.38216266524154807,
+   "price": 747.53,
+   "changePct": 1.397124344387209,
    "decimals": 2
   },
   {
@@ -27,8 +27,8 @@
   },
   {
    "name": "달러/원",
-   "price": 1338.71,
-   "changePct": 0.1840972871842871,
+   "price": 1337.11,
+   "changePct": 0.28951809488092256,
    "decimals": 1
   },
   {
@@ -39,25 +39,25 @@
   },
   {
    "name": "비트코인(원)",
-   "price": 65608000,
-   "changePct": -1.14364066,
+   "price": 65986000,
+   "changePct": -0.12260280999999999,
    "decimals": 0
   },
   {
    "name": "비트코인($)",
-   "price": 48550.73,
-   "changePct": -1.393786064513072,
+   "price": 48930.98,
+   "changePct": -0.6215008105329793,
    "decimals": 0
   },
   {
    "name": "이더리움(원)",
-   "price": 2099000,
-   "changePct": -1.31640809,
+   "price": 2119000,
+   "changePct": 0,
    "decimals": 0
   },
   {
    "name": "코인 공포·탐욕 지수",
-   "price": 13,
+   "price": 12,
    "changePct": null,
    "decimals": 0
   }
