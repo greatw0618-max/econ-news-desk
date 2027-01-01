@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T18:27:03.491Z",
+ "updatedAt": "2027-01-01T20:27:04.153Z",
  "market": [
   {
    "name": "코스피",
@@ -39,20 +39,20 @@
   },
   {
    "name": "비트코인(원)",
-   "price": 66244000,
-   "changePct": -0.7550788,
+   "price": 66092000,
+   "changePct": -0.98280098,
    "decimals": 0
   },
   {
    "name": "비트코인($)",
-   "price": 49004.56,
-   "changePct": -0.645999409506943,
+   "price": 48919.27,
+   "changePct": -0.8189201073024797,
    "decimals": 0
   },
   {
    "name": "이더리움(원)",
-   "price": 2179000,
-   "changePct": 0.73971336,
+   "price": 2170000,
+   "changePct": 0.3236246,
    "decimals": 0
   },
   {
